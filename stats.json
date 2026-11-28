@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T21:53:41.801285+00:00",
+  "generated_at": "2026-11-28T21:54:15.308365+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 36958,
-  "progress_pct": 3.6958,
+  "current_count": 36960,
+  "progress_pct": 3.696,
   "num_players": 1377,
-  "total_messages": 50894,
+  "total_messages": 50896,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1795902809.0,
+  "last_count_ts": 1795902842.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -78,15 +78,15 @@
       "id": "efeced9c0950",
       "name": "Finn",
       "anon_phone": "+49 176 •••• 42",
-      "points": 414,
-      "pct": 1.12,
-      "last24h": 4,
+      "points": 416,
+      "pct": 1.13,
+      "last24h": 6,
       "longest_streak": 4,
       "assists_given": 3,
       "assists_received": 0,
       "night_counts": 65,
       "early_counts": 3,
-      "last_ts": 1795902809.0,
+      "last_ts": 1795902842.0,
       "first_ts": 1781373213.0,
       "rank": 5
     },
@@ -22307,7 +22307,7 @@
     "current_streak": {
       "id": "efeced9c0950",
       "name": "Finn",
-      "value": 1
+      "value": 3
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23203,8 +23203,8 @@
     },
     {
       "date": "2026-11-28",
-      "count": 49,
-      "total": 36958
+      "count": 51,
+      "total": 36960
     }
   ],
   "hour_histogram": [
@@ -23230,10 +23230,22 @@
     3139,
     3611,
     3540,
-    2759,
+    2761,
     1895
   ],
   "recent": [
+    {
+      "n": 36960,
+      "id": "efeced9c0950",
+      "name": "Finn",
+      "ts": 1795902842.0
+    },
+    {
+      "n": 36959,
+      "id": "efeced9c0950",
+      "name": "Finn",
+      "ts": 1795902825.0
+    },
     {
       "n": 36958,
       "id": "efeced9c0950",
@@ -23341,18 +23353,6 @@
       "id": "29ed47d0d01c",
       "name": "Philipp",
       "ts": 1795890953.0
-    },
-    {
-      "n": 36937,
-      "id": "b4c5dace35d9",
-      "name": "Crazy #.",
-      "ts": 1795890388.0
-    },
-    {
-      "n": 36936,
-      "id": "7a2e949e25b3",
-      "name": "Johnny",
-      "ts": 1795890319.0
     }
   ],
   "speed_samples": [
@@ -23415,6 +23415,14 @@
     [
       1795902809,
       36958
+    ],
+    [
+      1795902825,
+      36959
+    ],
+    [
+      1795902842,
+      36960
     ]
   ]
 }
