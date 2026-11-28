@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T20:01:26.383398+00:00",
+  "generated_at": "2026-11-28T20:22:00.045383+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 36941,
-  "progress_pct": 3.6941,
+  "current_count": 36942,
+  "progress_pct": 3.6942,
   "num_players": 1377,
-  "total_messages": 50874,
+  "total_messages": 50875,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1795896053.0,
+  "last_count_ts": 1795897287.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -304,7 +304,7 @@
       "anon_phone": "+49 176 •••• 96",
       "points": 207,
       "pct": 0.56,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 5,
       "assists_given": 0,
       "assists_received": 0,
@@ -1467,6 +1467,22 @@
       "rank": 91
     },
     {
+      "id": "5e4e6db7ee18",
+      "name": "Hansi",
+      "anon_phone": "+49 172 •••• 54",
+      "points": 64,
+      "pct": 0.17,
+      "last24h": 2,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 10,
+      "early_counts": 6,
+      "last_ts": 1795897287.0,
+      "first_ts": 1781369637.0,
+      "rank": 92
+    },
+    {
       "id": "926048ba30b0",
       "name": "Jessi💕",
       "anon_phone": "+49 159 •••• 50",
@@ -1480,7 +1496,7 @@
       "early_counts": 0,
       "last_ts": 1794946398.0,
       "first_ts": 1781349533.0,
-      "rank": 92
+      "rank": 93
     },
     {
       "id": "4b68beda9a45",
@@ -1496,22 +1512,6 @@
       "early_counts": 1,
       "last_ts": 1786733866.0,
       "first_ts": 1781894983.0,
-      "rank": 93
-    },
-    {
-      "id": "5e4e6db7ee18",
-      "name": "Hansi",
-      "anon_phone": "+49 172 •••• 54",
-      "points": 63,
-      "pct": 0.17,
-      "last24h": 2,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 10,
-      "early_counts": 6,
-      "last_ts": 1795817441.0,
-      "first_ts": 1781369637.0,
       "rank": 94
     },
     {
@@ -22078,15 +22078,15 @@
       "efeced9c0950",
       "7a2e949e25b3",
       "29a1c5fbe7db",
-      "5e4e6db7ee18",
-      "553637e3d2b4",
       "fdc8244e9d09",
       "a5f77afeecc6",
       "5f45182377dd",
+      "5e4e6db7ee18",
       "067056ac234a",
       "df6424fbdeef",
       "7f5c521dadcb",
-      "6548cd1b6eae"
+      "6548cd1b6eae",
+      "553637e3d2b4"
     ],
     "longest_streak": [
       {
@@ -22305,8 +22305,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "b4c5dace35d9",
-      "name": "Crazy #.",
+      "id": "5e4e6db7ee18",
+      "name": "Hansi",
       "value": 1
     },
     "biggest_message": {
@@ -23203,8 +23203,8 @@
     },
     {
       "date": "2026-11-28",
-      "count": 32,
-      "total": 36941
+      "count": 33,
+      "total": 36942
     }
   ],
   "hour_histogram": [
@@ -23229,11 +23229,17 @@
     2387,
     3139,
     3611,
-    3533,
+    3534,
     2752,
     1895
   ],
   "recent": [
+    {
+      "n": 36942,
+      "id": "5e4e6db7ee18",
+      "name": "Hansi",
+      "ts": 1795897287.0
+    },
     {
       "n": 36941,
       "id": "b4c5dace35d9",
@@ -23347,27 +23353,9 @@
       "id": "7f5c521dadcb",
       "name": "Michael Ö.",
       "ts": 1795826732.0
-    },
-    {
-      "n": 36920,
-      "id": "75792023a2f8",
-      "name": "Sibi",
-      "ts": 1795826543.0
     }
   ],
   "speed_samples": [
-    [
-      1795889069,
-      36932
-    ],
-    [
-      1795889191,
-      36933
-    ],
-    [
-      1795889494,
-      36934
-    ],
     [
       1795890319,
       36936
@@ -23391,6 +23379,10 @@
     [
       1795896053,
       36941
+    ],
+    [
+      1795897287,
+      36942
     ]
   ]
 }
