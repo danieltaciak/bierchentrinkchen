@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T20:05:08.099322+00:00",
+  "generated_at": "2026-12-01T20:12:39.163465+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37088,
-  "progress_pct": 3.7088,
+  "current_count": 37092,
+  "progress_pct": 3.7092,
   "num_players": 1379,
-  "total_messages": 50999,
+  "total_messages": 51000,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796155471.0,
+  "last_count_ts": 1796155946.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -31,7 +31,7 @@
       "name": "Nico",
       "anon_phone": "+49 160 •••• 36",
       "points": 625,
-      "pct": 1.69,
+      "pct": 1.68,
       "last24h": 2,
       "longest_streak": 5,
       "assists_given": 2,
@@ -126,15 +126,15 @@
       "id": "06ef1dbdad22",
       "name": "Selin",
       "anon_phone": "+49 151 •••• 00",
-      "points": 315,
-      "pct": 0.85,
-      "last24h": 0,
+      "points": 319,
+      "pct": 0.86,
+      "last24h": 4,
       "longest_streak": 7,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 39,
       "early_counts": 2,
-      "last_ts": 1796063797.0,
+      "last_ts": 1796155946.0,
       "first_ts": 1786728676.0,
       "rank": 8
     },
@@ -895,7 +895,7 @@
       "name": "Fabiii",
       "anon_phone": "+49 157 •••• 76",
       "points": 102,
-      "pct": 0.28,
+      "pct": 0.27,
       "last24h": 0,
       "longest_streak": 8,
       "assists_given": 0,
@@ -22107,6 +22107,7 @@
       "dafe080ee1cf",
       "a532151749cc",
       "a5f77afeecc6",
+      "06ef1dbdad22",
       "9bf6383c58eb",
       "8c8f9ee31367",
       "5a2eed501fe1",
@@ -22117,8 +22118,7 @@
       "ec4ff4bae258",
       "fb2fe35b5239",
       "386a9d7ba368",
-      "5e4e6db7ee18",
-      "b24539a93d86"
+      "5e4e6db7ee18"
     ],
     "longest_streak": [
       {
@@ -22337,9 +22337,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8561b6020a64",
-      "name": "Daniel W.",
-      "value": 1
+      "id": "06ef1dbdad22",
+      "name": "Selin",
+      "value": 4
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23250,8 +23250,8 @@
     },
     {
       "date": "2026-12-01",
-      "count": 33,
-      "total": 37088
+      "count": 37,
+      "total": 37092
     }
   ],
   "hour_histogram": [
@@ -23276,11 +23276,35 @@
     2398,
     3154,
     3627,
-    3541,
+    3545,
     2764,
     1899
   ],
   "recent": [
+    {
+      "n": 37092,
+      "id": "06ef1dbdad22",
+      "name": "Selin",
+      "ts": 1796155946.0
+    },
+    {
+      "n": 37091,
+      "id": "06ef1dbdad22",
+      "name": "Selin",
+      "ts": 1796155946.0
+    },
+    {
+      "n": 37090,
+      "id": "06ef1dbdad22",
+      "name": "Selin",
+      "ts": 1796155946.0
+    },
+    {
+      "n": 37089,
+      "id": "06ef1dbdad22",
+      "name": "Selin",
+      "ts": 1796155946.0
+    },
     {
       "n": 37088,
       "id": "8561b6020a64",
@@ -23376,37 +23400,9 @@
       "id": "5e4e6db7ee18",
       "name": "Hansi",
       "ts": 1796148336.0
-    },
-    {
-      "n": 37071,
-      "id": "dafe080ee1cf",
-      "name": "Lukas",
-      "ts": 1796147729.0
-    },
-    {
-      "n": 37070,
-      "id": "dafe080ee1cf",
-      "name": "Lukas",
-      "ts": 1796147729.0
-    },
-    {
-      "n": 37069,
-      "id": "a532151749cc",
-      "name": "Isabel",
-      "ts": 1796147464.0
-    },
-    {
-      "n": 37068,
-      "id": "a532151749cc",
-      "name": "Isabel",
-      "ts": 1796147464.0
     }
   ],
   "speed_samples": [
-    [
-      1796148336,
-      37072
-    ],
     [
       1796148890,
       37073
@@ -23466,6 +23462,22 @@
     [
       1796155471,
       37088
+    ],
+    [
+      1796155946,
+      37089
+    ],
+    [
+      1796155946,
+      37090
+    ],
+    [
+      1796155946,
+      37091
+    ],
+    [
+      1796155946,
+      37092
     ]
   ]
 }
