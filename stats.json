@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T22:03:43.802889+00:00",
+  "generated_at": "2026-12-01T22:11:53.645743+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37099,
-  "progress_pct": 3.7099,
+  "current_count": 37100,
+  "progress_pct": 3.71,
   "num_players": 1380,
-  "total_messages": 51004,
+  "total_messages": 51005,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796162605.0,
+  "last_count_ts": 1796163100.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -3003,6 +3003,22 @@
       "rank": 187
     },
     {
+      "id": "386a9d7ba368",
+      "name": "Andreas",
+      "anon_phone": "+49 160 •••• 44",
+      "points": 32,
+      "pct": 0.09,
+      "last24h": 2,
+      "longest_streak": 3,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 0,
+      "early_counts": 1,
+      "last_ts": 1796163100.0,
+      "first_ts": 1781974920.0,
+      "rank": 188
+    },
+    {
       "id": "e55afc11c48c",
       "name": "C3m",
       "anon_phone": "+49 172 •••• 37",
@@ -3016,7 +3032,7 @@
       "early_counts": 1,
       "last_ts": 1788131041.0,
       "first_ts": 1784367168.0,
-      "rank": 188
+      "rank": 189
     },
     {
       "id": "dddf65049b69",
@@ -3032,7 +3048,7 @@
       "early_counts": 0,
       "last_ts": 1790788360.0,
       "first_ts": 1781353482.0,
-      "rank": 189
+      "rank": 190
     },
     {
       "id": "89763f334df3",
@@ -3048,7 +3064,7 @@
       "early_counts": 0,
       "last_ts": 1790884244.0,
       "first_ts": 1781207302.0,
-      "rank": 190
+      "rank": 191
     },
     {
       "id": "8765134dcaf1",
@@ -3064,7 +3080,7 @@
       "early_counts": 2,
       "last_ts": 1788276081.0,
       "first_ts": 1781977160.0,
-      "rank": 191
+      "rank": 192
     },
     {
       "id": "7f5c521dadcb",
@@ -3080,7 +3096,7 @@
       "early_counts": 0,
       "last_ts": 1795886098.0,
       "first_ts": 1782427573.0,
-      "rank": 192
+      "rank": 193
     },
     {
       "id": "7e68c8905d5b",
@@ -3096,22 +3112,6 @@
       "early_counts": 0,
       "last_ts": 1783357731.0,
       "first_ts": 1781364311.0,
-      "rank": 193
-    },
-    {
-      "id": "386a9d7ba368",
-      "name": "Andreas",
-      "anon_phone": "+49 160 •••• 44",
-      "points": 31,
-      "pct": 0.08,
-      "last24h": 1,
-      "longest_streak": 3,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 0,
-      "early_counts": 1,
-      "last_ts": 1796146571.0,
-      "first_ts": 1781974920.0,
       "rank": 194
     },
     {
@@ -22127,13 +22127,13 @@
       "3ce6f8806201",
       "9bf6383c58eb",
       "8c8f9ee31367",
+      "386a9d7ba368",
       "21ec0c195e45",
       "62f4f2be10a0",
       "aa0156afe213",
       "6548cd1b6eae",
       "ec4ff4bae258",
       "fb2fe35b5239",
-      "386a9d7ba368",
       "5e4e6db7ee18"
     ],
     "longest_streak": [
@@ -22353,9 +22353,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "a5f77afeecc6",
-      "name": "Nico",
-      "value": 2
+      "id": "386a9d7ba368",
+      "name": "Andreas",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23266,8 +23266,8 @@
     },
     {
       "date": "2026-12-01",
-      "count": 44,
-      "total": 37099
+      "count": 45,
+      "total": 37100
     }
   ],
   "hour_histogram": [
@@ -23294,9 +23294,15 @@
     3627,
     3546,
     2768,
-    1901
+    1902
   ],
   "recent": [
+    {
+      "n": 37100,
+      "id": "386a9d7ba368",
+      "name": "Andreas",
+      "ts": 1796163100.0
+    },
     {
       "n": 37099,
       "id": "a5f77afeecc6",
@@ -23410,19 +23416,9 @@
       "id": "a5f77afeecc6",
       "name": "Nico",
       "ts": 1796151920.0
-    },
-    {
-      "n": 37079,
-      "id": "b24539a93d86",
-      "name": "Dany",
-      "ts": 1796151390.0
     }
   ],
   "speed_samples": [
-    [
-      1796155471,
-      37088
-    ],
     [
       1796155946,
       37089
@@ -23466,6 +23462,10 @@
     [
       1796162605,
       37099
+    ],
+    [
+      1796163100,
+      37100
     ]
   ]
 }
