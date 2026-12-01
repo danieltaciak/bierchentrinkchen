@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T17:55:42.108391+00:00",
+  "generated_at": "2026-12-01T18:05:56.056982+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37071,
-  "progress_pct": 3.7071,
+  "current_count": 37072,
+  "progress_pct": 3.7072,
   "num_players": 1379,
-  "total_messages": 50983,
+  "total_messages": 50984,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796147729.0,
+  "last_count_ts": 1796148336.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -63,7 +63,7 @@
       "name": "Johnny",
       "anon_phone": "+49 152 •••• 46",
       "points": 443,
-      "pct": 1.2,
+      "pct": 1.19,
       "last24h": 0,
       "longest_streak": 6,
       "assists_given": 35,
@@ -1470,15 +1470,15 @@
       "id": "5e4e6db7ee18",
       "name": "Hansi",
       "anon_phone": "+49 172 •••• 54",
-      "points": 64,
-      "pct": 0.17,
-      "last24h": 0,
+      "points": 65,
+      "pct": 0.18,
+      "last24h": 1,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 10,
       "early_counts": 6,
-      "last_ts": 1795897287.0,
+      "last_ts": 1796148336.0,
       "first_ts": 1781369637.0,
       "rank": 92
     },
@@ -22337,9 +22337,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "dafe080ee1cf",
-      "name": "Lukas",
-      "value": 2
+      "id": "5e4e6db7ee18",
+      "name": "Hansi",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23250,8 +23250,8 @@
     },
     {
       "date": "2026-12-01",
-      "count": 16,
-      "total": 37071
+      "count": 17,
+      "total": 37072
     }
   ],
   "hour_histogram": [
@@ -23274,13 +23274,19 @@
     1346,
     1813,
     2398,
-    3146,
+    3147,
     3620,
     3540,
     2764,
     1899
   ],
   "recent": [
+    {
+      "n": 37072,
+      "id": "5e4e6db7ee18",
+      "name": "Hansi",
+      "ts": 1796148336.0
+    },
     {
       "n": 37071,
       "id": "dafe080ee1cf",
@@ -23394,12 +23400,6 @@
       "id": "5a2eed501fe1",
       "name": "DaStiefl",
       "ts": 1796072700.0
-    },
-    {
-      "n": 37051,
-      "id": "a5f77afeecc6",
-      "name": "Nico",
-      "ts": 1796068068.0
     }
   ],
   "speed_samples": [
@@ -23446,6 +23446,10 @@
     [
       1796147729,
       37071
+    ],
+    [
+      1796148336,
+      37072
     ]
   ]
 }
