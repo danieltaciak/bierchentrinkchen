@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T14:07:14.983192+00:00",
+  "generated_at": "2026-12-02T15:08:17.482827+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37114,
-  "progress_pct": 3.7114,
+  "current_count": 37115,
+  "progress_pct": 3.7115,
   "num_players": 1380,
-  "total_messages": 51016,
+  "total_messages": 51019,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796220416.0,
+  "last_count_ts": 1796224068.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -32,7 +32,7 @@
       "anon_phone": "+49 160 •••• 36",
       "points": 627,
       "pct": 1.69,
-      "last24h": 4,
+      "last24h": 3,
       "longest_streak": 5,
       "assists_given": 2,
       "assists_received": 2,
@@ -1616,7 +1616,7 @@
       "anon_phone": "+49 151 •••• 55",
       "points": 59,
       "pct": 0.16,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
@@ -1883,6 +1883,22 @@
       "rank": 117
     },
     {
+      "id": "08510cd25776",
+      "name": "Christoph H.",
+      "anon_phone": "+49 170 •••• 03",
+      "points": 47,
+      "pct": 0.13,
+      "last24h": 2,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 3,
+      "early_counts": 0,
+      "last_ts": 1796224068.0,
+      "first_ts": 1783107081.0,
+      "rank": 118
+    },
+    {
       "id": "d0612e2d2cb6",
       "name": "Jakob",
       "anon_phone": "+49 157 •••• 45",
@@ -1896,7 +1912,7 @@
       "early_counts": 0,
       "last_ts": 1785693647.0,
       "first_ts": 1781279012.0,
-      "rank": 118
+      "rank": 119
     },
     {
       "id": "cea7a80a166b",
@@ -1912,7 +1928,7 @@
       "early_counts": 3,
       "last_ts": 1794078269.0,
       "first_ts": 1781273370.0,
-      "rank": 119
+      "rank": 120
     },
     {
       "id": "73b18d345917",
@@ -1928,22 +1944,6 @@
       "early_counts": 0,
       "last_ts": 1792881313.0,
       "first_ts": 1781356018.0,
-      "rank": 120
-    },
-    {
-      "id": "08510cd25776",
-      "name": "Christoph H.",
-      "anon_phone": "+49 170 •••• 03",
-      "points": 46,
-      "pct": 0.12,
-      "last24h": 1,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 3,
-      "early_counts": 0,
-      "last_ts": 1796220416.0,
-      "first_ts": 1783107081.0,
       "rank": 121
     },
     {
@@ -22123,15 +22123,15 @@
       "dafe080ee1cf",
       "a532151749cc",
       "a5f77afeecc6",
-      "9bf6383c58eb",
       "06ef1dbdad22",
       "386a9d7ba368",
       "3ce6f8806201",
+      "9bf6383c58eb",
       "8c8f9ee31367",
       "21ec0c195e45",
       "a12a9752d04f",
       "c67fb77b340e",
-      "aa0156afe213",
+      "08510cd25776",
       "6548cd1b6eae",
       "ec4ff4bae258",
       "fb2fe35b5239"
@@ -22355,7 +22355,7 @@
     "current_streak": {
       "id": "08510cd25776",
       "name": "Christoph H.",
-      "value": 1
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23271,8 +23271,8 @@
     },
     {
       "date": "2026-12-02",
-      "count": 11,
-      "total": 37114
+      "count": 12,
+      "total": 37115
     }
   ],
   "hour_histogram": [
@@ -23292,7 +23292,7 @@
     766,
     920,
     956,
-    1346,
+    1347,
     1813,
     2398,
     3154,
@@ -23302,6 +23302,12 @@
     1905
   ],
   "recent": [
+    {
+      "n": 37115,
+      "id": "08510cd25776",
+      "name": "Christoph H.",
+      "ts": 1796224068.0
+    },
     {
       "n": 37114,
       "id": "08510cd25776",
@@ -23415,22 +23421,16 @@
       "id": "3ce6f8806201",
       "name": "Simon S.",
       "ts": 1796159683.0
-    },
-    {
-      "n": 37093,
-      "id": "a5f77afeecc6",
-      "name": "Nico",
-      "ts": 1796156424.0
     }
   ],
   "speed_samples": [
     [
-      1796214194,
-      37113
-    ],
-    [
       1796220416,
       37114
+    ],
+    [
+      1796224068,
+      37115
     ]
   ]
 }
