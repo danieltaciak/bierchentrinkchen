@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T20:47:26.958699+00:00",
+  "generated_at": "2026-12-03T20:50:45.593989+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37158,
-  "progress_pct": 3.7158,
+  "current_count": 37159,
+  "progress_pct": 3.7159,
   "num_players": 1380,
-  "total_messages": 51067,
+  "total_messages": 51068,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796330834.0,
+  "last_count_ts": 1796331033.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -254,15 +254,15 @@
       "id": "3ce6f8806201",
       "name": "Simon S.",
       "anon_phone": "+49 152 •••• 84",
-      "points": 215,
+      "points": 216,
       "pct": 0.58,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 4,
       "assists_given": 16,
       "assists_received": 11,
       "night_counts": 9,
       "early_counts": 5,
-      "last_ts": 1796329184.0,
+      "last_ts": 1796331033.0,
       "first_ts": 1781289501.0,
       "rank": 16
     },
@@ -22125,11 +22125,11 @@
       "5f45182377dd",
       "6701615ce207",
       "abdd765c9df5",
+      "3ce6f8806201",
       "cf6f68a02620",
       "ec4ff4bae258",
       "560a153374c5",
       "b78c86671efc",
-      "3ce6f8806201",
       "386a9d7ba368",
       "df6424fbdeef",
       "e0ccca3f241a"
@@ -22351,8 +22351,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "e0ccca3f241a",
-      "name": "Markus",
+      "id": "3ce6f8806201",
+      "name": "Simon S.",
       "value": 1
     },
     "biggest_message": {
@@ -23274,8 +23274,8 @@
     },
     {
       "date": "2026-12-03",
-      "count": 17,
-      "total": 37158
+      "count": 18,
+      "total": 37159
     }
   ],
   "hour_histogram": [
@@ -23300,11 +23300,17 @@
     2406,
     3159,
     3631,
-    3559,
+    3560,
     2773,
     1905
   ],
   "recent": [
+    {
+      "n": 37159,
+      "id": "3ce6f8806201",
+      "name": "Simon S.",
+      "ts": 1796331033.0
+    },
     {
       "n": 37158,
       "id": "e0ccca3f241a",
@@ -23418,12 +23424,6 @@
       "id": "9bf6383c58eb",
       "name": "Nico",
       "ts": 1796246152.0
-    },
-    {
-      "n": 37138,
-      "id": "6701615ce207",
-      "name": "K L.",
-      "ts": 1796246074.0
     }
   ],
   "speed_samples": [
@@ -23450,6 +23450,10 @@
     [
       1796330834,
       37158
+    ],
+    [
+      1796331033,
+      37159
     ]
   ]
 }
