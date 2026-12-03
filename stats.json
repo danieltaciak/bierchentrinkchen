@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T22:27:39.012716+00:00",
+  "generated_at": "2026-12-03T22:35:07.635984+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37170,
-  "progress_pct": 3.717,
+  "current_count": 37171,
+  "progress_pct": 3.7171,
   "num_players": 1380,
-  "total_messages": 51081,
+  "total_messages": 51084,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796336842.0,
+  "last_count_ts": 1796337274.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -2235,6 +2235,22 @@
       "rank": 139
     },
     {
+      "id": "e60f4ff1e69a",
+      "name": "Emil",
+      "anon_phone": "+49 151 •••• 79",
+      "points": 41,
+      "pct": 0.11,
+      "last24h": 1,
+      "longest_streak": 5,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 0,
+      "early_counts": 0,
+      "last_ts": 1796337274.0,
+      "first_ts": 1781895201.0,
+      "rank": 140
+    },
+    {
       "id": "98b8d64d4fd0",
       "name": "gigelschwamm",
       "anon_phone": "+49 178 •••• 06",
@@ -2248,7 +2264,7 @@
       "early_counts": 2,
       "last_ts": 1791059749.0,
       "first_ts": 1781378594.0,
-      "rank": 140
+      "rank": 141
     },
     {
       "id": "47ee9c28ac01",
@@ -2264,7 +2280,7 @@
       "early_counts": 0,
       "last_ts": 1795365382.0,
       "first_ts": 1789801639.0,
-      "rank": 141
+      "rank": 142
     },
     {
       "id": "dd185fef1dba",
@@ -2280,7 +2296,7 @@
       "early_counts": 0,
       "last_ts": 1788977723.0,
       "first_ts": 1782241260.0,
-      "rank": 142
+      "rank": 143
     },
     {
       "id": "ddbb3a52a83e",
@@ -2296,22 +2312,6 @@
       "early_counts": 3,
       "last_ts": 1786824881.0,
       "first_ts": 1785084299.0,
-      "rank": 143
-    },
-    {
-      "id": "e60f4ff1e69a",
-      "name": "Emil",
-      "anon_phone": "+49 151 •••• 79",
-      "points": 40,
-      "pct": 0.11,
-      "last24h": 0,
-      "longest_streak": 5,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 0,
-      "early_counts": 0,
-      "last_ts": 1795283622.0,
-      "first_ts": 1781895201.0,
       "rank": 144
     },
     {
@@ -22132,7 +22132,8 @@
       "560a153374c5",
       "b78c86671efc",
       "06ef1dbdad22",
-      "73a69bdc1f9e"
+      "73a69bdc1f9e",
+      "e60f4ff1e69a"
     ],
     "longest_streak": [
       {
@@ -22351,8 +22352,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "e0ccca3f241a",
-      "name": "Markus",
+      "id": "e60f4ff1e69a",
+      "name": "Emil",
       "value": 1
     },
     "biggest_message": {
@@ -23274,8 +23275,8 @@
     },
     {
       "date": "2026-12-03",
-      "count": 29,
-      "total": 37170
+      "count": 30,
+      "total": 37171
     }
   ],
   "hour_histogram": [
@@ -23302,9 +23303,15 @@
     3631,
     3561,
     2777,
-    1909
+    1910
   ],
   "recent": [
+    {
+      "n": 37171,
+      "id": "e60f4ff1e69a",
+      "name": "Emil",
+      "ts": 1796337274.0
+    },
     {
       "n": 37170,
       "id": "e0ccca3f241a",
@@ -23418,23 +23425,9 @@
       "id": "560a153374c5",
       "name": "jakob_burger",
       "ts": 1796319308.0
-    },
-    {
-      "n": 37148,
-      "id": "9bf6383c58eb",
-      "name": "Nico",
-      "ts": 1796318942.0
     }
   ],
   "speed_samples": [
-    [
-      1796329683,
-      37155
-    ],
-    [
-      1796330014,
-      37156
-    ],
     [
       1796330834,
       37158
@@ -23478,6 +23471,10 @@
     [
       1796336842,
       37170
+    ],
+    [
+      1796337274,
+      37171
     ]
   ]
 }
