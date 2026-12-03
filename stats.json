@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T22:13:23.462306+00:00",
+  "generated_at": "2026-12-03T22:21:37.216448+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37166,
-  "progress_pct": 3.7166,
+  "current_count": 37168,
+  "progress_pct": 3.7168,
   "num_players": 1380,
-  "total_messages": 51075,
+  "total_messages": 51078,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796335984.0,
+  "last_count_ts": 1796336483.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -158,15 +158,15 @@
       "id": "df6424fbdeef",
       "name": "Daniel",
       "anon_phone": "+49 163 •••• 57",
-      "points": 274,
+      "points": 275,
       "pct": 0.74,
-      "last24h": 2,
+      "last24h": 3,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 12,
       "early_counts": 1,
-      "last_ts": 1796333901.0,
+      "last_ts": 1796336483.0,
       "first_ts": 1781452642.0,
       "rank": 10
     },
@@ -22123,9 +22123,9 @@
       "9bf6383c58eb",
       "5f45182377dd",
       "3ce6f8806201",
+      "df6424fbdeef",
       "abdd765c9df5",
       "386a9d7ba368",
-      "df6424fbdeef",
       "cf6f68a02620",
       "ec4ff4bae258",
       "560a153374c5",
@@ -22351,8 +22351,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "3ce6f8806201",
-      "name": "Simon S.",
+      "id": "df6424fbdeef",
+      "name": "Daniel",
       "value": 1
     },
     "biggest_message": {
@@ -23274,8 +23274,8 @@
     },
     {
       "date": "2026-12-03",
-      "count": 25,
-      "total": 37166
+      "count": 27,
+      "total": 37168
     }
   ],
   "hour_histogram": [
@@ -23302,9 +23302,15 @@
     3631,
     3561,
     2777,
-    1907
+    1908
   ],
   "recent": [
+    {
+      "n": 37168,
+      "id": "df6424fbdeef",
+      "name": "Daniel",
+      "ts": 1796336483.0
+    },
     {
       "n": 37166,
       "id": "3ce6f8806201",
@@ -23418,23 +23424,9 @@
       "id": "abdd765c9df5",
       "name": "Ernesto",
       "ts": 1796318914.0
-    },
-    {
-      "n": 37146,
-      "id": "5f45182377dd",
-      "name": "Helle",
-      "ts": 1796318702.0
     }
   ],
   "speed_samples": [
-    [
-      1796329184,
-      37153
-    ],
-    [
-      1796329261,
-      37154
-    ],
     [
       1796329683,
       37155
@@ -23478,6 +23470,10 @@
     [
       1796335984,
       37166
+    ],
+    [
+      1796336483,
+      37168
     ]
   ]
 }
