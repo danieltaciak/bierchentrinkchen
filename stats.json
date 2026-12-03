@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T22:10:40.522137+00:00",
+  "generated_at": "2026-12-03T22:13:23.462306+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37165,
-  "progress_pct": 3.7165,
+  "current_count": 37166,
+  "progress_pct": 3.7166,
   "num_players": 1380,
-  "total_messages": 51074,
+  "total_messages": 51075,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796335817.0,
+  "last_count_ts": 1796335984.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -254,15 +254,15 @@
       "id": "3ce6f8806201",
       "name": "Simon S.",
       "anon_phone": "+49 152 •••• 84",
-      "points": 216,
+      "points": 217,
       "pct": 0.58,
-      "last24h": 2,
+      "last24h": 3,
       "longest_streak": 4,
       "assists_given": 16,
       "assists_received": 11,
       "night_counts": 9,
       "early_counts": 5,
-      "last_ts": 1796331033.0,
+      "last_ts": 1796335984.0,
       "first_ts": 1781289501.0,
       "rank": 16
     },
@@ -22122,8 +22122,8 @@
     "last_24h": [
       "9bf6383c58eb",
       "5f45182377dd",
-      "abdd765c9df5",
       "3ce6f8806201",
+      "abdd765c9df5",
       "386a9d7ba368",
       "df6424fbdeef",
       "cf6f68a02620",
@@ -22351,8 +22351,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "9bf6383c58eb",
-      "name": "Nico",
+      "id": "3ce6f8806201",
+      "name": "Simon S.",
       "value": 1
     },
     "biggest_message": {
@@ -23274,8 +23274,8 @@
     },
     {
       "date": "2026-12-03",
-      "count": 24,
-      "total": 37165
+      "count": 25,
+      "total": 37166
     }
   ],
   "hour_histogram": [
@@ -23302,9 +23302,15 @@
     3631,
     3561,
     2777,
-    1906
+    1907
   ],
   "recent": [
+    {
+      "n": 37166,
+      "id": "3ce6f8806201",
+      "name": "Simon S.",
+      "ts": 1796335984.0
+    },
     {
       "n": 37165,
       "id": "9bf6383c58eb",
@@ -23418,12 +23424,6 @@
       "id": "5f45182377dd",
       "name": "Helle",
       "ts": 1796318702.0
-    },
-    {
-      "n": 37145,
-      "id": "5f45182377dd",
-      "name": "Helle",
-      "ts": 1796308735.0
     }
   ],
   "speed_samples": [
@@ -23474,6 +23474,10 @@
     [
       1796335817,
       37165
+    ],
+    [
+      1796335984,
+      37166
     ]
   ]
 }
