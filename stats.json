@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T21:38:01.231619+00:00",
+  "generated_at": "2026-12-03T21:38:34.198337+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37161,
-  "progress_pct": 3.7161,
+  "current_count": 37162,
+  "progress_pct": 3.7162,
   "num_players": 1380,
-  "total_messages": 51070,
+  "total_messages": 51071,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796333861.0,
+  "last_count_ts": 1796333901.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -158,15 +158,15 @@
       "id": "df6424fbdeef",
       "name": "Daniel",
       "anon_phone": "+49 163 •••• 57",
-      "points": 273,
-      "pct": 0.73,
-      "last24h": 1,
+      "points": 274,
+      "pct": 0.74,
+      "last24h": 2,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 12,
       "early_counts": 1,
-      "last_ts": 1796330014.0,
+      "last_ts": 1796333901.0,
       "first_ts": 1781452642.0,
       "rank": 10
     },
@@ -22125,12 +22125,12 @@
       "5f45182377dd",
       "abdd765c9df5",
       "3ce6f8806201",
+      "df6424fbdeef",
       "cf6f68a02620",
       "ec4ff4bae258",
       "560a153374c5",
       "b78c86671efc",
       "386a9d7ba368",
-      "df6424fbdeef",
       "e0ccca3f241a"
     ],
     "longest_streak": [
@@ -22350,8 +22350,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "06ef1dbdad22",
-      "name": "Selin",
+      "id": "df6424fbdeef",
+      "name": "Daniel",
       "value": 1
     },
     "biggest_message": {
@@ -23273,8 +23273,8 @@
     },
     {
       "date": "2026-12-03",
-      "count": 20,
-      "total": 37161
+      "count": 21,
+      "total": 37162
     }
   ],
   "hour_histogram": [
@@ -23300,10 +23300,16 @@
     3159,
     3631,
     3561,
-    2774,
+    2775,
     1905
   ],
   "recent": [
+    {
+      "n": 37162,
+      "id": "df6424fbdeef",
+      "name": "Daniel",
+      "ts": 1796333901.0
+    },
     {
       "n": 37161,
       "id": "06ef1dbdad22",
@@ -23417,12 +23423,6 @@
       "id": "cf6f68a02620",
       "name": "Mandy",
       "ts": 1796259963.0
-    },
-    {
-      "n": 37141,
-      "id": "06ef1dbdad22",
-      "name": "Selin",
-      "ts": 1796247611.0
     }
   ],
   "speed_samples": [
@@ -23461,6 +23461,10 @@
     [
       1796333861,
       37161
+    ],
+    [
+      1796333901,
+      37162
     ]
   ]
 }
