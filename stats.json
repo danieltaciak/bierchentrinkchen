@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T18:19:36.361411+00:00",
+  "generated_at": "2026-12-04T18:27:10.064351+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37200,
-  "progress_pct": 3.72,
+  "current_count": 37201,
+  "progress_pct": 3.7201,
   "num_players": 1380,
-  "total_messages": 51114,
+  "total_messages": 51115,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796408364.0,
+  "last_count_ts": 1796408817.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -334,15 +334,15 @@
       "id": "2e95be7bb9ea",
       "name": "Luis",
       "anon_phone": "+49 152 •••• 13",
-      "points": 197,
+      "points": 198,
       "pct": 0.53,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 7,
       "early_counts": 2,
-      "last_ts": 1795819865.0,
+      "last_ts": 1796408817.0,
       "first_ts": 1781200389.0,
       "rank": 21
     },
@@ -22353,8 +22353,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "764f33f39eb0",
-      "name": "Maxi",
+      "id": "2e95be7bb9ea",
+      "name": "Luis",
       "value": 1
     },
     "biggest_message": {
@@ -23281,8 +23281,8 @@
     },
     {
       "date": "2026-12-04",
-      "count": 28,
-      "total": 37200
+      "count": 29,
+      "total": 37201
     }
   ],
   "hour_histogram": [
@@ -23305,13 +23305,19 @@
     1347,
     1816,
     2413,
-    3164,
+    3165,
     3631,
     3561,
     2777,
     1911
   ],
   "recent": [
+    {
+      "n": 37201,
+      "id": "2e95be7bb9ea",
+      "name": "Luis",
+      "ts": 1796408817.0
+    },
     {
       "n": 37200,
       "id": "764f33f39eb0",
@@ -23425,19 +23431,9 @@
       "id": "06ef1dbdad22",
       "name": "Selin",
       "ts": 1796345921.0
-    },
-    {
-      "n": 37180,
-      "id": "06ef1dbdad22",
-      "name": "Selin",
-      "ts": 1796342984.0
     }
   ],
   "speed_samples": [
-    [
-      1796401206,
-      37186
-    ],
     [
       1796401767,
       37187
@@ -23489,6 +23485,10 @@
     [
       1796408364,
       37200
+    ],
+    [
+      1796408817,
+      37201
     ]
   ]
 }
