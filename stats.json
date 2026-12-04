@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T19:51:37.890559+00:00",
+  "generated_at": "2026-12-04T19:52:27.467827+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37221,
-  "progress_pct": 3.7221,
+  "current_count": 37222,
+  "progress_pct": 3.7222,
   "num_players": 1380,
-  "total_messages": 51138,
+  "total_messages": 51139,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796413892.0,
+  "last_count_ts": 1796413922.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -1344,7 +1344,7 @@
       "anon_phone": "+49 175 •••• 06",
       "points": 70,
       "pct": 0.19,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 5,
       "assists_given": 0,
       "assists_received": 0,
@@ -1707,6 +1707,22 @@
       "rank": 106
     },
     {
+      "id": "c69a12d636b1",
+      "name": "Christ M.",
+      "anon_phone": "+49 160 •••• 43",
+      "points": 55,
+      "pct": 0.15,
+      "last24h": 1,
+      "longest_streak": 5,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 8,
+      "early_counts": 0,
+      "last_ts": 1796413922.0,
+      "first_ts": 1781457379.0,
+      "rank": 107
+    },
+    {
       "id": "db2701741420",
       "name": "Daniel",
       "anon_phone": "+49 176 •••• 45",
@@ -1720,7 +1736,7 @@
       "early_counts": 1,
       "last_ts": 1786725413.0,
       "first_ts": 1780944311.0,
-      "rank": 107
+      "rank": 108
     },
     {
       "id": "f52c8ea2e6d2",
@@ -1736,22 +1752,6 @@
       "early_counts": 0,
       "last_ts": 1796405120.0,
       "first_ts": 1789764564.0,
-      "rank": 108
-    },
-    {
-      "id": "c69a12d636b1",
-      "name": "Christ M.",
-      "anon_phone": "+49 160 •••• 43",
-      "points": 54,
-      "pct": 0.15,
-      "last24h": 0,
-      "longest_streak": 5,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 8,
-      "early_counts": 0,
-      "last_ts": 1790333827.0,
-      "first_ts": 1781457379.0,
       "rank": 109
     },
     {
@@ -22353,9 +22353,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "ff8a86710b38",
-      "name": "TK",
-      "value": 2
+      "id": "c69a12d636b1",
+      "name": "Christ M.",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23281,8 +23281,8 @@
     },
     {
       "date": "2026-12-04",
-      "count": 49,
-      "total": 37221
+      "count": 50,
+      "total": 37222
     }
   ],
   "hour_histogram": [
@@ -23306,12 +23306,18 @@
     1816,
     2413,
     3173,
-    3642,
+    3643,
     3561,
     2777,
     1911
   ],
   "recent": [
+    {
+      "n": 37222,
+      "id": "c69a12d636b1",
+      "name": "Christ M.",
+      "ts": 1796413922.0
+    },
     {
       "n": 37221,
       "id": "ff8a86710b38",
@@ -23425,12 +23431,6 @@
       "id": "ff8a86710b38",
       "name": "TK",
       "ts": 1796409152.0
-    },
-    {
-      "n": 37201,
-      "id": "2e95be7bb9ea",
-      "name": "Luis",
-      "ts": 1796408817.0
     }
   ],
   "speed_samples": [
@@ -23537,6 +23537,10 @@
     [
       1796413892,
       37221
+    ],
+    [
+      1796413922,
+      37222
     ]
   ]
 }
