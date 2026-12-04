@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T19:44:55.788985+00:00",
+  "generated_at": "2026-12-04T19:46:38.109662+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37218,
-  "progress_pct": 3.7218,
+  "current_count": 37219,
+  "progress_pct": 3.7219,
   "num_players": 1380,
-  "total_messages": 51134,
+  "total_messages": 51135,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796413475.0,
+  "last_count_ts": 1796413561.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -446,15 +446,15 @@
       "id": "b24539a93d86",
       "name": "Dany",
       "anon_phone": "+49 160 •••• 83",
-      "points": 172,
+      "points": 173,
       "pct": 0.46,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 2,
       "assists_given": 13,
       "assists_received": 11,
       "night_counts": 10,
       "early_counts": 0,
-      "last_ts": 1796411657.0,
+      "last_ts": 1796413561.0,
       "first_ts": 1781804661.0,
       "rank": 28
     },
@@ -22134,7 +22134,7 @@
       "764f33f39eb0",
       "a84987d66bdc",
       "a5f77afeecc6",
-      "b78c86671efc"
+      "b24539a93d86"
     ],
     "longest_streak": [
       {
@@ -22353,8 +22353,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "efeced9c0950",
-      "name": "Finn",
+      "id": "b24539a93d86",
+      "name": "Dany",
       "value": 1
     },
     "biggest_message": {
@@ -23281,8 +23281,8 @@
     },
     {
       "date": "2026-12-04",
-      "count": 46,
-      "total": 37218
+      "count": 47,
+      "total": 37219
     }
   ],
   "hour_histogram": [
@@ -23306,12 +23306,18 @@
     1816,
     2413,
     3173,
-    3639,
+    3640,
     3561,
     2777,
     1911
   ],
   "recent": [
+    {
+      "n": 37219,
+      "id": "b24539a93d86",
+      "name": "Dany",
+      "ts": 1796413561.0
+    },
     {
       "n": 37218,
       "id": "efeced9c0950",
@@ -23425,12 +23431,6 @@
       "id": "cec25393509e",
       "name": "Michl",
       "ts": 1796408054.0
-    },
-    {
-      "n": 37198,
-      "id": "ea324bf7d29c",
-      "name": "Berno",
-      "ts": 1796407726.0
     }
   ],
   "speed_samples": [
@@ -23525,6 +23525,10 @@
     [
       1796413475,
       37218
+    ],
+    [
+      1796413561,
+      37219
     ]
   ]
 }
