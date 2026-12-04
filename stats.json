@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T19:46:38.109662+00:00",
+  "generated_at": "2026-12-04T19:51:37.890559+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37219,
-  "progress_pct": 3.7219,
+  "current_count": 37221,
+  "progress_pct": 3.7221,
   "num_players": 1380,
-  "total_messages": 51135,
+  "total_messages": 51138,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796413561.0,
+  "last_count_ts": 1796413892.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -350,15 +350,15 @@
       "id": "ff8a86710b38",
       "name": "TK",
       "anon_phone": "+49 157 •••• 67",
-      "points": 191,
-      "pct": 0.51,
-      "last24h": 4,
+      "points": 193,
+      "pct": 0.52,
+      "last24h": 6,
       "longest_streak": 6,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 9,
       "early_counts": 0,
-      "last_ts": 1796409173.0,
+      "last_ts": 1796413892.0,
       "first_ts": 1781390565.0,
       "rank": 22
     },
@@ -22122,8 +22122,8 @@
     "last_24h": [
       "06ef1dbdad22",
       "73a69bdc1f9e",
-      "9bf6383c58eb",
       "ff8a86710b38",
+      "9bf6383c58eb",
       "3ce6f8806201",
       "386a9d7ba368",
       "df6424fbdeef",
@@ -22353,9 +22353,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "b24539a93d86",
-      "name": "Dany",
-      "value": 1
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23281,8 +23281,8 @@
     },
     {
       "date": "2026-12-04",
-      "count": 47,
-      "total": 37219
+      "count": 49,
+      "total": 37221
     }
   ],
   "hour_histogram": [
@@ -23306,12 +23306,24 @@
     1816,
     2413,
     3173,
-    3640,
+    3642,
     3561,
     2777,
     1911
   ],
   "recent": [
+    {
+      "n": 37221,
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "ts": 1796413892.0
+    },
+    {
+      "n": 37220,
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "ts": 1796413870.0
+    },
     {
       "n": 37219,
       "id": "b24539a93d86",
@@ -23419,18 +23431,6 @@
       "id": "2e95be7bb9ea",
       "name": "Luis",
       "ts": 1796408817.0
-    },
-    {
-      "n": 37200,
-      "id": "764f33f39eb0",
-      "name": "Maxi",
-      "ts": 1796408364.0
-    },
-    {
-      "n": 37199,
-      "id": "cec25393509e",
-      "name": "Michl",
-      "ts": 1796408054.0
     }
   ],
   "speed_samples": [
@@ -23529,6 +23529,14 @@
     [
       1796413561,
       37219
+    ],
+    [
+      1796413870,
+      37220
+    ],
+    [
+      1796413892,
+      37221
     ]
   ]
 }
