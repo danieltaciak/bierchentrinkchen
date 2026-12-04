@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T20:09:31.997906+00:00",
+  "generated_at": "2026-12-04T20:19:41.518573+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37225,
-  "progress_pct": 3.7225,
+  "current_count": 37227,
+  "progress_pct": 3.7227,
   "num_players": 1380,
-  "total_messages": 51144,
+  "total_messages": 51145,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796414941.0,
+  "last_count_ts": 1796415542.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -78,15 +78,15 @@
       "id": "efeced9c0950",
       "name": "Finn",
       "anon_phone": "+49 176 •••• 42",
-      "points": 417,
+      "points": 418,
       "pct": 1.12,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 4,
       "assists_given": 3,
       "assists_received": 0,
       "night_counts": 65,
       "early_counts": 3,
-      "last_ts": 1796413475.0,
+      "last_ts": 1796415542.0,
       "first_ts": 1781373213.0,
       "rank": 5
     },
@@ -22353,9 +22353,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "21ec0c195e45",
-      "name": "Karlotta",
-      "value": 2
+      "id": "efeced9c0950",
+      "name": "Finn",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23281,8 +23281,8 @@
     },
     {
       "date": "2026-12-04",
-      "count": 53,
-      "total": 37225
+      "count": 55,
+      "total": 37227
     }
   ],
   "hour_histogram": [
@@ -23307,11 +23307,17 @@
     2413,
     3173,
     3643,
-    3564,
+    3565,
     2777,
     1911
   ],
   "recent": [
+    {
+      "n": 37227,
+      "id": "efeced9c0950",
+      "name": "Finn",
+      "ts": 1796415542.0
+    },
     {
       "n": 37225,
       "id": "21ec0c195e45",
@@ -23425,19 +23431,9 @@
       "id": "8561b6020a64",
       "name": "Daniel W.",
       "ts": 1796409301.0
-    },
-    {
-      "n": 37205,
-      "id": "ff8a86710b38",
-      "name": "TK",
-      "ts": 1796409173.0
     }
   ],
   "speed_samples": [
-    [
-      1796408054,
-      37199
-    ],
     [
       1796408364,
       37200
@@ -23537,6 +23533,10 @@
     [
       1796414941,
       37225
+    ],
+    [
+      1796415542,
+      37227
     ]
   ]
 }
