@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T19:32:17.765907+00:00",
+  "generated_at": "2026-12-04T19:35:01.887417+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37215,
-  "progress_pct": 3.7215,
+  "current_count": 37216,
+  "progress_pct": 3.7216,
   "num_players": 1380,
-  "total_messages": 51129,
+  "total_messages": 51132,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796412703.0,
+  "last_count_ts": 1796412892.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -590,15 +590,15 @@
       "id": "82afa8eefe9c",
       "name": "Tom S.",
       "anon_phone": "+49 151 •••• 31",
-      "points": 142,
+      "points": 143,
       "pct": 0.38,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 3,
       "assists_given": 23,
       "assists_received": 8,
       "night_counts": 23,
       "early_counts": 0,
-      "last_ts": 1795210948.0,
+      "last_ts": 1796412892.0,
       "first_ts": 1781382766.0,
       "rank": 37
     },
@@ -22353,8 +22353,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "cec25393509e",
-      "name": "Michl",
+      "id": "82afa8eefe9c",
+      "name": "Tom S.",
       "value": 1
     },
     "biggest_message": {
@@ -23281,8 +23281,8 @@
     },
     {
       "date": "2026-12-04",
-      "count": 43,
-      "total": 37215
+      "count": 44,
+      "total": 37216
     }
   ],
   "hour_histogram": [
@@ -23306,12 +23306,18 @@
     1816,
     2413,
     3173,
-    3636,
+    3637,
     3561,
     2777,
     1911
   ],
   "recent": [
+    {
+      "n": 37216,
+      "id": "82afa8eefe9c",
+      "name": "Tom S.",
+      "ts": 1796412892.0
+    },
     {
       "n": 37215,
       "id": "cec25393509e",
@@ -23425,12 +23431,6 @@
       "id": "6991a68ec57a",
       "name": "Tizian",
       "ts": 1796407323.0
-    },
-    {
-      "n": 37195,
-      "id": "a139ed03a13e",
-      "name": "Manu",
-      "ts": 1796406806.0
     }
   ],
   "speed_samples": [
@@ -23525,6 +23525,10 @@
     [
       1796412703,
       37215
+    ],
+    [
+      1796412892,
+      37216
     ]
   ]
 }
