@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T18:34:17.778244+00:00",
+  "generated_at": "2026-12-05T18:40:45.103027+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37270,
-  "progress_pct": 3.727,
+  "current_count": 37272,
+  "progress_pct": 3.7272,
   "num_players": 1381,
-  "total_messages": 51185,
+  "total_messages": 51186,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796495645.0,
+  "last_count_ts": 1796496012.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -416,7 +416,7 @@
       "anon_phone": "+49 171 •••• 23",
       "points": 176,
       "pct": 0.47,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
@@ -1931,6 +1931,22 @@
       "rank": 120
     },
     {
+      "id": "3882d176c29e",
+      "name": "moritz",
+      "anon_phone": "+49 152 •••• 53",
+      "points": 47,
+      "pct": 0.13,
+      "last24h": 1,
+      "longest_streak": 3,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 1,
+      "early_counts": 0,
+      "last_ts": 1796496012.0,
+      "first_ts": 1782503394.0,
+      "rank": 121
+    },
+    {
       "id": "73b18d345917",
       "name": "Severin",
       "anon_phone": "+49 176 •••• 12",
@@ -1944,7 +1960,7 @@
       "early_counts": 0,
       "last_ts": 1792881313.0,
       "first_ts": 1781356018.0,
-      "rank": 121
+      "rank": 122
     },
     {
       "id": "af005e9bda68",
@@ -1960,7 +1976,7 @@
       "early_counts": 0,
       "last_ts": 1796493141.0,
       "first_ts": 1784136851.0,
-      "rank": 122
+      "rank": 123
     },
     {
       "id": "521def43c8ab",
@@ -1976,7 +1992,7 @@
       "early_counts": 3,
       "last_ts": 1788340624.0,
       "first_ts": 1780951557.0,
-      "rank": 123
+      "rank": 124
     },
     {
       "id": "fb2fe35b5239",
@@ -1992,22 +2008,6 @@
       "early_counts": 1,
       "last_ts": 1796143888.0,
       "first_ts": 1789242148.0,
-      "rank": 124
-    },
-    {
-      "id": "3882d176c29e",
-      "name": "moritz",
-      "anon_phone": "+49 152 •••• 53",
-      "points": 46,
-      "pct": 0.12,
-      "last24h": 0,
-      "longest_streak": 3,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 1,
-      "early_counts": 0,
-      "last_ts": 1794755827.0,
-      "first_ts": 1782503394.0,
       "rank": 125
     },
     {
@@ -22141,7 +22141,6 @@
       "af005e9bda68",
       "a5f77afeecc6",
       "efeced9c0950",
-      "8561b6020a64",
       "cec25393509e",
       "b24539a93d86",
       "82afa8eefe9c",
@@ -22150,6 +22149,7 @@
       "642fea6fd359",
       "a84987d66bdc",
       "c69a12d636b1",
+      "8561b6020a64",
       "8c19ca275648"
     ],
     "longest_streak": [
@@ -22369,8 +22369,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "29a1c5fbe7db",
-      "name": "Tanja🌺",
+      "id": "3882d176c29e",
+      "name": "moritz",
       "value": 1
     },
     "biggest_message": {
@@ -23302,8 +23302,8 @@
     },
     {
       "date": "2026-12-05",
-      "count": 34,
-      "total": 37270
+      "count": 36,
+      "total": 37272
     }
   ],
   "hour_histogram": [
@@ -23326,13 +23326,19 @@
     1353,
     1821,
     2420,
-    3176,
+    3177,
     3643,
     3566,
     2782,
     1912
   ],
   "recent": [
+    {
+      "n": 37272,
+      "id": "3882d176c29e",
+      "name": "moritz",
+      "ts": 1796496012.0
+    },
     {
       "n": 37270,
       "id": "29a1c5fbe7db",
@@ -23446,19 +23452,9 @@
       "id": "732c638fc2fc",
       "name": "Leander",
       "ts": 1796483950.0
-    },
-    {
-      "n": 37251,
-      "id": "5f45182377dd",
-      "name": "Helle",
-      "ts": 1796482870.0
     }
   ],
   "speed_samples": [
-    [
-      1796488529,
-      37259
-    ],
     [
       1796489271,
       37260
@@ -23502,6 +23498,10 @@
     [
       1796495645,
       37270
+    ],
+    [
+      1796496012,
+      37272
     ]
   ]
 }
