@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T15:01:42.378339+00:00",
+  "generated_at": "2026-12-05T15:19:22.557750+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37251,
-  "progress_pct": 3.7251,
+  "current_count": 37252,
+  "progress_pct": 3.7252,
   "num_players": 1380,
-  "total_messages": 51168,
+  "total_messages": 51169,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796482870.0,
+  "last_count_ts": 1796483950.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -1070,15 +1070,15 @@
       "id": "732c638fc2fc",
       "name": "Leander",
       "anon_phone": "+49 176 •••• 04",
-      "points": 85,
+      "points": 86,
       "pct": 0.23,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 5,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 8,
       "early_counts": 2,
-      "last_ts": 1792684129.0,
+      "last_ts": 1796483950.0,
       "first_ts": 1781204574.0,
       "rank": 67
     },
@@ -22353,8 +22353,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "5f45182377dd",
-      "name": "Helle",
+      "id": "732c638fc2fc",
+      "name": "Leander",
       "value": 1
     },
     "biggest_message": {
@@ -23286,8 +23286,8 @@
     },
     {
       "date": "2026-12-05",
-      "count": 15,
-      "total": 37251
+      "count": 16,
+      "total": 37252
     }
   ],
   "hour_histogram": [
@@ -23307,7 +23307,7 @@
     767,
     920,
     959,
-    1349,
+    1350,
     1816,
     2413,
     3173,
@@ -23317,6 +23317,12 @@
     1912
   ],
   "recent": [
+    {
+      "n": 37252,
+      "id": "732c638fc2fc",
+      "name": "Leander",
+      "ts": 1796483950.0
+    },
     {
       "n": 37251,
       "id": "5f45182377dd",
@@ -23430,12 +23436,6 @@
       "id": "ff8a86710b38",
       "name": "TK",
       "ts": 1796413892.0
-    },
-    {
-      "n": 37220,
-      "id": "ff8a86710b38",
-      "name": "TK",
-      "ts": 1796413870.0
     }
   ],
   "speed_samples": [
@@ -23446,6 +23446,10 @@
     [
       1796482870,
       37251
+    ],
+    [
+      1796483950,
+      37252
     ]
   ]
 }
