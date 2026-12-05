@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T19:01:39.419201+00:00",
+  "generated_at": "2026-12-05T19:08:39.961355+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37276,
-  "progress_pct": 3.7276,
+  "current_count": 37277,
+  "progress_pct": 3.7277,
   "num_players": 1381,
-  "total_messages": 51190,
+  "total_messages": 51191,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1796497269.0,
+  "last_count_ts": 1796497683.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -334,15 +334,15 @@
       "id": "2e95be7bb9ea",
       "name": "Luis",
       "anon_phone": "+49 152 •••• 13",
-      "points": 198,
+      "points": 199,
       "pct": 0.53,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 7,
       "early_counts": 2,
-      "last_ts": 1796408817.0,
+      "last_ts": 1796497683.0,
       "first_ts": 1781200389.0,
       "rank": 21
     },
@@ -22369,8 +22369,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "b4c5dace35d9",
-      "name": "Crazy #.",
+      "id": "2e95be7bb9ea",
+      "name": "Luis",
       "value": 1
     },
     "biggest_message": {
@@ -23302,8 +23302,8 @@
     },
     {
       "date": "2026-12-05",
-      "count": 40,
-      "total": 37276
+      "count": 41,
+      "total": 37277
     }
   ],
   "hour_histogram": [
@@ -23327,12 +23327,18 @@
     1821,
     2420,
     3180,
-    3644,
+    3645,
     3566,
     2782,
     1912
   ],
   "recent": [
+    {
+      "n": 37277,
+      "id": "2e95be7bb9ea",
+      "name": "Luis",
+      "ts": 1796497683.0
+    },
     {
       "n": 37276,
       "id": "b4c5dace35d9",
@@ -23446,12 +23452,6 @@
       "id": "73a69bdc1f9e",
       "name": "Dominikz",
       "ts": 1796488194.0
-    },
-    {
-      "n": 37256,
-      "id": "73a69bdc1f9e",
-      "name": "Dominikz",
-      "ts": 1796488194.0
     }
   ],
   "speed_samples": [
@@ -23514,6 +23514,10 @@
     [
       1796497269,
       37276
+    ],
+    [
+      1796497683,
+      37277
     ]
   ]
 }
