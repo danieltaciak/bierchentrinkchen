@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T20:10:50.636084+00:00",
+  "generated_at": "2026-12-15T20:14:08.105693+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37739,
-  "progress_pct": 3.7739,
+  "current_count": 37740,
+  "progress_pct": 3.774,
   "num_players": 1388,
-  "total_messages": 51731,
+  "total_messages": 51734,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797365439.0,
+  "last_count_ts": 1797365634.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -271,7 +271,7 @@
       "name": "Linus K.",
       "anon_phone": "+49 176 •••• 96",
       "points": 217,
-      "pct": 0.58,
+      "pct": 0.57,
       "last24h": 0,
       "longest_streak": 5,
       "assists_given": 0,
@@ -3675,6 +3675,22 @@
       "rank": 229
     },
     {
+      "id": "85738a0fc79e",
+      "name": "Edwin",
+      "anon_phone": "+49 162 •••• 70",
+      "points": 27,
+      "pct": 0.07,
+      "last24h": 2,
+      "longest_streak": 1,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 2,
+      "early_counts": 0,
+      "last_ts": 1797365634.0,
+      "first_ts": 1782342949.0,
+      "rank": 230
+    },
+    {
       "id": "a85df802ac98",
       "name": "Julius",
       "anon_phone": "+49 176 •••• 66",
@@ -3688,7 +3704,7 @@
       "early_counts": 0,
       "last_ts": 1786042046.0,
       "first_ts": 1781106867.0,
-      "rank": 230
+      "rank": 231
     },
     {
       "id": "685026b373d6",
@@ -3704,7 +3720,7 @@
       "early_counts": 0,
       "last_ts": 1794930616.0,
       "first_ts": 1781808749.0,
-      "rank": 231
+      "rank": 232
     },
     {
       "id": "836683adf488",
@@ -3720,7 +3736,7 @@
       "early_counts": 1,
       "last_ts": 1785509909.0,
       "first_ts": 1781684755.0,
-      "rank": 232
+      "rank": 233
     },
     {
       "id": "79058f8f0c54",
@@ -3736,7 +3752,7 @@
       "early_counts": 0,
       "last_ts": 1787168429.0,
       "first_ts": 1781089671.0,
-      "rank": 233
+      "rank": 234
     },
     {
       "id": "326da965bffa",
@@ -3752,7 +3768,7 @@
       "early_counts": 2,
       "last_ts": 1792933268.0,
       "first_ts": 1782280076.0,
-      "rank": 234
+      "rank": 235
     },
     {
       "id": "2bde967d9281",
@@ -3768,22 +3784,6 @@
       "early_counts": 0,
       "last_ts": 1793483646.0,
       "first_ts": 1782764783.0,
-      "rank": 235
-    },
-    {
-      "id": "85738a0fc79e",
-      "name": "Edwin",
-      "anon_phone": "+49 162 •••• 70",
-      "points": 26,
-      "pct": 0.07,
-      "last24h": 1,
-      "longest_streak": 1,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 2,
-      "early_counts": 0,
-      "last_ts": 1797360774.0,
-      "first_ts": 1782342949.0,
       "rank": 236
     },
     {
@@ -22254,11 +22254,11 @@
       "6701615ce207",
       "29a1c5fbe7db",
       "06ef1dbdad22",
+      "85738a0fc79e",
       "a84987d66bdc",
       "59bdc34c591c",
       "aa0156afe213",
       "c03ae4e7c448",
-      "85738a0fc79e",
       "5f45182377dd",
       "1ecdee4f592b",
       "a68b3a67866a"
@@ -22480,8 +22480,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "a68b3a67866a",
-      "name": "Sebi",
+      "id": "85738a0fc79e",
+      "name": "Edwin",
       "value": 1
     },
     "biggest_message": {
@@ -23463,8 +23463,8 @@
     },
     {
       "date": "2026-12-15",
-      "count": 25,
-      "total": 37739
+      "count": 26,
+      "total": 37740
     }
   ],
   "hour_histogram": [
@@ -23489,11 +23489,17 @@
     2461,
     3222,
     3707,
-    3622,
+    3623,
     2823,
     1937
   ],
   "recent": [
+    {
+      "n": 37740,
+      "id": "85738a0fc79e",
+      "name": "Edwin",
+      "ts": 1797365634.0
+    },
     {
       "n": 37739,
       "id": "a68b3a67866a",
@@ -23607,19 +23613,9 @@
       "id": "8561b6020a64",
       "name": "Daniel W.",
       "ts": 1797358133.0
-    },
-    {
-      "n": 37720,
-      "id": "a5f77afeecc6",
-      "name": "Nico",
-      "ts": 1797356791.0
     }
   ],
   "speed_samples": [
-    [
-      1797358412,
-      37725
-    ],
     [
       1797359453,
       37726
@@ -23675,6 +23671,10 @@
     [
       1797365439,
       37739
+    ],
+    [
+      1797365634,
+      37740
     ]
   ]
 }
