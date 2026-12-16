@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T18:28:46.787875+00:00",
+  "generated_at": "2026-12-16T18:36:20.439648+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37749,
-  "progress_pct": 3.7749,
+  "current_count": 37750,
+  "progress_pct": 3.775,
   "num_players": 1388,
-  "total_messages": 51744,
+  "total_messages": 51746,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797445713.0,
+  "last_count_ts": 1797446162.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -32,7 +32,7 @@
       "anon_phone": "+49 160 •••• 36",
       "points": 662,
       "pct": 1.75,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 5,
       "assists_given": 2,
       "assists_received": 2,
@@ -96,7 +96,7 @@
       "anon_phone": "+49 151 •••• 00",
       "points": 353,
       "pct": 0.94,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 7,
       "assists_given": 0,
       "assists_received": 0,
@@ -144,7 +144,7 @@
       "anon_phone": "+49 171 •••• 23",
       "points": 301,
       "pct": 0.8,
-      "last24h": 3,
+      "last24h": 2,
       "longest_streak": 8,
       "assists_given": 0,
       "assists_received": 0,
@@ -574,15 +574,15 @@
       "id": "8c19ca275648",
       "name": "Henrik H.",
       "anon_phone": "+49 151 •••• 72",
-      "points": 147,
+      "points": 148,
       "pct": 0.39,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 7,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 6,
       "early_counts": 0,
-      "last_ts": 1797009295.0,
+      "last_ts": 1797446162.0,
       "first_ts": 1782321593.0,
       "rank": 36
     },
@@ -22250,15 +22250,16 @@
     "last_24h": [
       "8561b6020a64",
       "a5f77afeecc6",
-      "29a1c5fbe7db",
-      "06ef1dbdad22",
-      "9bf6383c58eb",
       "85738a0fc79e",
+      "29a1c5fbe7db",
       "f0c3051379f9",
       "5f45182377dd",
       "1ecdee4f592b",
+      "06ef1dbdad22",
       "a68b3a67866a",
-      "553637e3d2b4"
+      "9bf6383c58eb",
+      "553637e3d2b4",
+      "8c19ca275648"
     ],
     "longest_streak": [
       {
@@ -22477,8 +22478,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8561b6020a64",
-      "name": "Daniel W.",
+      "id": "8c19ca275648",
+      "name": "Henrik H.",
       "value": 1
     },
     "biggest_message": {
@@ -23465,8 +23466,8 @@
     },
     {
       "date": "2026-12-16",
-      "count": 4,
-      "total": 37749
+      "count": 5,
+      "total": 37750
     }
   ],
   "hour_histogram": [
@@ -23489,13 +23490,19 @@
     1357,
     1849,
     2461,
-    3224,
+    3225,
     3707,
     3625,
     2825,
     1938
   ],
   "recent": [
+    {
+      "n": 37750,
+      "id": "8c19ca275648",
+      "name": "Henrik H.",
+      "ts": 1797446162.0
+    },
     {
       "n": 37749,
       "id": "8561b6020a64",
@@ -23609,12 +23616,6 @@
       "id": "a5f77afeecc6",
       "name": "Nico",
       "ts": 1797362240.0
-    },
-    {
-      "n": 37730,
-      "id": "8561b6020a64",
-      "name": "Daniel W.",
-      "ts": 1797361408.0
     }
   ],
   "speed_samples": [
@@ -23625,6 +23626,10 @@
     [
       1797445713,
       37749
+    ],
+    [
+      1797446162,
+      37750
     ]
   ]
 }
