@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-17T19:52:38.637094+00:00",
+  "generated_at": "2026-12-17T19:53:47.198501+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37800,
-  "progress_pct": 3.78,
+  "current_count": 37802,
+  "progress_pct": 3.7802,
   "num_players": 1388,
-  "total_messages": 51802,
+  "total_messages": 51803,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797537137.0,
+  "last_count_ts": 1797537214.0,
   "players": [
     {
       "id": "a5f77afeecc6",
       "name": "Nico",
       "anon_phone": "+49 170 •••• 40",
-      "points": 768,
-      "pct": 2.03,
-      "last24h": 1,
+      "points": 770,
+      "pct": 2.04,
+      "last24h": 3,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 52,
       "early_counts": 0,
-      "last_ts": 1797530504.0,
+      "last_ts": 1797537214.0,
       "first_ts": 1781292817.0,
       "rank": 1
     },
@@ -22252,6 +22252,7 @@
       "8a6ad087f1ea",
       "c4fe31e13b5a",
       "b0b07cec9753",
+      "a5f77afeecc6",
       "ff8a86710b38",
       "ea324bf7d29c",
       "5f45182377dd",
@@ -22261,8 +22262,7 @@
       "4aa43deef3ce",
       "067056ac234a",
       "ffffb6c4106a",
-      "9bf6383c58eb",
-      "db6d81e90b74"
+      "9bf6383c58eb"
     ],
     "longest_streak": [
       {
@@ -22481,9 +22481,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "4460bcf9c79c",
-      "name": "Lance",
-      "value": 1
+      "id": "a5f77afeecc6",
+      "name": "Nico",
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23474,8 +23474,8 @@
     },
     {
       "date": "2026-12-17",
-      "count": 29,
-      "total": 37800
+      "count": 31,
+      "total": 37802
     }
   ],
   "hour_histogram": [
@@ -23499,12 +23499,24 @@
     1850,
     2464,
     3236,
-    3717,
+    3719,
     3629,
     2830,
     1938
   ],
   "recent": [
+    {
+      "n": 37802,
+      "id": "a5f77afeecc6",
+      "name": "Nico",
+      "ts": 1797537214.0
+    },
+    {
+      "n": 37801,
+      "id": "a5f77afeecc6",
+      "name": "Nico",
+      "ts": 1797537214.0
+    },
     {
       "n": 37800,
       "id": "4460bcf9c79c",
@@ -23612,18 +23624,6 @@
       "id": "8a6ad087f1ea",
       "name": "ich H.",
       "ts": 1797518621.0
-    },
-    {
-      "n": 37782,
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "ts": 1797517276.0
-    },
-    {
-      "n": 37781,
-      "id": "9bf6383c58eb",
-      "name": "Nico",
-      "ts": 1797516798.0
     }
   ],
   "speed_samples": [
@@ -23670,6 +23670,14 @@
     [
       1797537137,
       37800
+    ],
+    [
+      1797537214,
+      37801
+    ],
+    [
+      1797537214,
+      37802
     ]
   ]
 }
