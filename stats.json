@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T19:13:26.692845+00:00",
+  "generated_at": "2026-12-18T19:20:29.839421+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37856,
-  "progress_pct": 3.7856,
+  "current_count": 37857,
+  "progress_pct": 3.7857,
   "num_players": 1389,
-  "total_messages": 51876,
+  "total_messages": 51877,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797621182.0,
+  "last_count_ts": 1797621615.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -222,15 +222,15 @@
       "id": "8a6ad087f1ea",
       "name": "ich H.",
       "anon_phone": "+49 176 •••• 10",
-      "points": 232,
-      "pct": 0.61,
-      "last24h": 4,
+      "points": 233,
+      "pct": 0.62,
+      "last24h": 5,
       "longest_streak": 10,
       "assists_given": 1,
       "assists_received": 0,
       "night_counts": 42,
       "early_counts": 2,
-      "last_ts": 1797619670.0,
+      "last_ts": 1797621615.0,
       "first_ts": 1781470164.0,
       "rank": 14
     },
@@ -22265,10 +22265,10 @@
     ],
     "last_24h": [
       "a5f77afeecc6",
+      "8a6ad087f1ea",
       "06ef1dbdad22",
       "29a1c5fbe7db",
       "73a69bdc1f9e",
-      "8a6ad087f1ea",
       "384e4344b5d8",
       "88cbb286e4a5",
       "f52c8ea2e6d2",
@@ -22497,8 +22497,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "a5f77afeecc6",
-      "name": "Nico",
+      "id": "8a6ad087f1ea",
+      "name": "ich H.",
       "value": 1
     },
     "biggest_message": {
@@ -23495,8 +23495,8 @@
     },
     {
       "date": "2026-12-18",
-      "count": 37,
-      "total": 37856
+      "count": 38,
+      "total": 37857
     }
   ],
   "hour_histogram": [
@@ -23520,12 +23520,18 @@
     1856,
     2468,
     3249,
-    3721,
+    3722,
     3636,
     2836,
     1942
   ],
   "recent": [
+    {
+      "n": 37857,
+      "id": "8a6ad087f1ea",
+      "name": "ich H.",
+      "ts": 1797621615.0
+    },
     {
       "n": 37856,
       "id": "a5f77afeecc6",
@@ -23639,12 +23645,6 @@
       "id": "f52c8ea2e6d2",
       "name": "Kevin R.",
       "ts": 1797615759.0
-    },
-    {
-      "n": 37833,
-      "id": "a5f77afeecc6",
-      "name": "Nico",
-      "ts": 1797611984.0
     }
   ],
   "speed_samples": [
@@ -23723,6 +23723,10 @@
     [
       1797621182,
       37856
+    ],
+    [
+      1797621615,
+      37857
     ]
   ]
 }
