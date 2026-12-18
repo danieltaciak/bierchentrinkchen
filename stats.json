@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T18:29:45.277046+00:00",
+  "generated_at": "2026-12-18T18:36:03.437817+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37847,
-  "progress_pct": 3.7847,
+  "current_count": 37848,
+  "progress_pct": 3.7848,
   "num_players": 1389,
-  "total_messages": 51864,
+  "total_messages": 51866,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797618573.0,
+  "last_count_ts": 1797618947.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -79,7 +79,7 @@
       "name": "Finn",
       "anon_phone": "+49 176 •••• 42",
       "points": 422,
-      "pct": 1.12,
+      "pct": 1.11,
       "last24h": 0,
       "longest_streak": 4,
       "assists_given": 3,
@@ -750,15 +750,15 @@
       "id": "40e609fa336e",
       "name": "Max S.",
       "anon_phone": "+49 151 •••• 54",
-      "points": 116,
+      "points": 117,
       "pct": 0.31,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 5,
       "early_counts": 2,
-      "last_ts": 1796579619.0,
+      "last_ts": 1797618947.0,
       "first_ts": 1781290891.0,
       "rank": 47
     },
@@ -22497,9 +22497,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "value": 2
+      "id": "40e609fa336e",
+      "name": "Max S.",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23495,8 +23495,8 @@
     },
     {
       "date": "2026-12-18",
-      "count": 28,
-      "total": 37847
+      "count": 29,
+      "total": 37848
     }
   ],
   "hour_histogram": [
@@ -23519,13 +23519,19 @@
     1362,
     1856,
     2468,
-    3244,
+    3245,
     3719,
     3636,
     2836,
     1942
   ],
   "recent": [
+    {
+      "n": 37848,
+      "id": "40e609fa336e",
+      "name": "Max S.",
+      "ts": 1797618947.0
+    },
     {
       "n": 37847,
       "id": "8a6ad087f1ea",
@@ -23639,19 +23645,9 @@
       "id": "73a69bdc1f9e",
       "name": "Dominikz",
       "ts": 1797607549.0
-    },
-    {
-      "n": 37826,
-      "id": "73a69bdc1f9e",
-      "name": "Dominikz",
-      "ts": 1797607549.0
     }
   ],
   "speed_samples": [
-    [
-      1797611698,
-      37832
-    ],
     [
       1797611984,
       37833
@@ -23703,6 +23699,10 @@
     [
       1797618573,
       37847
+    ],
+    [
+      1797618947,
+      37848
     ]
   ]
 }
