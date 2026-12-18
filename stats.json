@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T21:49:22.973858+00:00",
+  "generated_at": "2026-12-18T22:03:19.831493+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37881,
-  "progress_pct": 3.7881,
+  "current_count": 37882,
+  "progress_pct": 3.7882,
   "num_players": 1389,
-  "total_messages": 51905,
+  "total_messages": 51906,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797630527.0,
+  "last_count_ts": 1797631287.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -400,7 +400,7 @@
       "anon_phone": "+49 175 •••• 96",
       "points": 189,
       "pct": 0.5,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
@@ -734,15 +734,15 @@
       "id": "dc330d40fb11",
       "name": "Aaron",
       "anon_phone": "+49 151 •••• 20",
-      "points": 118,
+      "points": 119,
       "pct": 0.31,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 13,
       "early_counts": 3,
-      "last_ts": 1795206965.0,
+      "last_ts": 1797631287.0,
       "first_ts": 1781287480.0,
       "rank": 46
     },
@@ -22497,8 +22497,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "fdc8244e9d09",
-      "name": "Luis",
+      "id": "dc330d40fb11",
+      "name": "Aaron",
       "value": 1
     },
     "biggest_message": {
@@ -23495,8 +23495,8 @@
     },
     {
       "date": "2026-12-18",
-      "count": 62,
-      "total": 37881
+      "count": 63,
+      "total": 37882
     }
   ],
   "hour_histogram": [
@@ -23523,9 +23523,15 @@
     3732,
     3645,
     2841,
-    1942
+    1943
   ],
   "recent": [
+    {
+      "n": 37882,
+      "id": "dc330d40fb11",
+      "name": "Aaron",
+      "ts": 1797631287.0
+    },
     {
       "n": 37881,
       "id": "fdc8244e9d09",
@@ -23639,47 +23645,9 @@
       "id": "a84987d66bdc",
       "name": "Fincenths",
       "ts": 1797623898.0
-    },
-    {
-      "n": 37862,
-      "id": "cec25393509e",
-      "name": "Michl",
-      "ts": 1797623422.0
     }
   ],
   "speed_samples": [
-    [
-      1797623422,
-      37862
-    ],
-    [
-      1797623898,
-      37863
-    ],
-    [
-      1797623972,
-      37864
-    ],
-    [
-      1797623972,
-      37865
-    ],
-    [
-      1797623972,
-      37866
-    ],
-    [
-      1797623972,
-      37867
-    ],
-    [
-      1797624078,
-      37868
-    ],
-    [
-      1797624078,
-      37869
-    ],
     [
       1797624282,
       37870
@@ -23727,6 +23695,10 @@
     [
       1797630527,
       37881
+    ],
+    [
+      1797631287,
+      37882
     ]
   ]
 }
