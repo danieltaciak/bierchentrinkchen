@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T19:36:15.495379+00:00",
+  "generated_at": "2026-12-18T19:46:30.397413+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37860,
-  "progress_pct": 3.786,
+  "current_count": 37861,
+  "progress_pct": 3.7861,
   "num_players": 1389,
-  "total_messages": 51882,
+  "total_messages": 51883,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797622561.0,
+  "last_count_ts": 1797623177.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -96,7 +96,7 @@
       "anon_phone": "+49 151 •••• 00",
       "points": 357,
       "pct": 0.94,
-      "last24h": 4,
+      "last24h": 3,
       "longest_streak": 7,
       "assists_given": 0,
       "assists_received": 0,
@@ -144,7 +144,7 @@
       "anon_phone": "+49 171 •••• 23",
       "points": 307,
       "pct": 0.81,
-      "last24h": 4,
+      "last24h": 3,
       "longest_streak": 8,
       "assists_given": 0,
       "assists_received": 0,
@@ -1771,6 +1771,22 @@
       "rank": 110
     },
     {
+      "id": "74ff2108d346",
+      "name": "Martin",
+      "anon_phone": "+49 175 •••• 30",
+      "points": 54,
+      "pct": 0.14,
+      "last24h": 1,
+      "longest_streak": 3,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 0,
+      "early_counts": 0,
+      "last_ts": 1797623177.0,
+      "first_ts": 1790017864.0,
+      "rank": 111
+    },
+    {
       "id": "5a2eed501fe1",
       "name": "DaStiefl",
       "anon_phone": "+49 151 •••• 78",
@@ -1784,7 +1800,7 @@
       "early_counts": 9,
       "last_ts": 1797250764.0,
       "first_ts": 1781460993.0,
-      "rank": 111
+      "rank": 112
     },
     {
       "id": "416d585e4acc",
@@ -1800,22 +1816,6 @@
       "early_counts": 0,
       "last_ts": 1797106900.0,
       "first_ts": 1781184000.0,
-      "rank": 112
-    },
-    {
-      "id": "74ff2108d346",
-      "name": "Martin",
-      "anon_phone": "+49 175 •••• 30",
-      "points": 53,
-      "pct": 0.14,
-      "last24h": 0,
-      "longest_streak": 3,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 0,
-      "early_counts": 0,
-      "last_ts": 1796982182.0,
-      "first_ts": 1790017864.0,
       "rank": 113
     },
     {
@@ -22497,8 +22497,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "b4c5dace35d9",
-      "name": "Crazy #.",
+      "id": "74ff2108d346",
+      "name": "Martin",
       "value": 1
     },
     "biggest_message": {
@@ -23495,8 +23495,8 @@
     },
     {
       "date": "2026-12-18",
-      "count": 41,
-      "total": 37860
+      "count": 42,
+      "total": 37861
     }
   ],
   "hour_histogram": [
@@ -23520,12 +23520,18 @@
     1856,
     2468,
     3249,
-    3725,
+    3726,
     3636,
     2836,
     1942
   ],
   "recent": [
+    {
+      "n": 37861,
+      "id": "74ff2108d346",
+      "name": "Martin",
+      "ts": 1797623177.0
+    },
     {
       "n": 37860,
       "id": "b4c5dace35d9",
@@ -23639,19 +23645,9 @@
       "id": "8a6ad087f1ea",
       "name": "ich H.",
       "ts": 1797617413.0
-    },
-    {
-      "n": 37837,
-      "id": "6df0605a73b7",
-      "name": "Jakob",
-      "ts": 1797616759.0
     }
   ],
   "speed_samples": [
-    [
-      1797615759,
-      37834
-    ],
     [
       1797616137,
       37835
@@ -23739,6 +23735,10 @@
     [
       1797622561,
       37860
+    ],
+    [
+      1797623177,
+      37861
     ]
   ]
 }
