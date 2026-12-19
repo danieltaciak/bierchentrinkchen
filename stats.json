@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T19:39:29.807442+00:00",
+  "generated_at": "2026-12-19T19:43:20.353862+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37978,
-  "progress_pct": 3.7978,
+  "current_count": 37979,
+  "progress_pct": 3.7979,
   "num_players": 1391,
-  "total_messages": 52045,
+  "total_messages": 52048,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797709153.0,
+  "last_count_ts": 1797709369.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -590,15 +590,15 @@
       "id": "82afa8eefe9c",
       "name": "Tom S.",
       "anon_phone": "+49 151 •••• 31",
-      "points": 145,
+      "points": 146,
       "pct": 0.38,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 3,
       "assists_given": 28,
       "assists_received": 8,
       "night_counts": 24,
       "early_counts": 0,
-      "last_ts": 1797542510.0,
+      "last_ts": 1797709369.0,
       "first_ts": 1781382766.0,
       "rank": 37
     },
@@ -22529,8 +22529,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "9bf6383c58eb",
-      "name": "Nico",
+      "id": "82afa8eefe9c",
+      "name": "Tom S.",
       "value": 1
     },
     "biggest_message": {
@@ -23532,8 +23532,8 @@
     },
     {
       "date": "2026-12-19",
-      "count": 81,
-      "total": 37978
+      "count": 82,
+      "total": 37979
     }
   ],
   "hour_histogram": [
@@ -23557,12 +23557,18 @@
     1865,
     2481,
     3261,
-    3741,
+    3742,
     3645,
     2841,
     1958
   ],
   "recent": [
+    {
+      "n": 37979,
+      "id": "82afa8eefe9c",
+      "name": "Tom S.",
+      "ts": 1797709369.0
+    },
     {
       "n": 37978,
       "id": "9bf6383c58eb",
@@ -23676,12 +23682,6 @@
       "id": "570c278c6216",
       "name": "Milo",
       "ts": 1797704493.0
-    },
-    {
-      "n": 37959,
-      "id": "570c278c6216",
-      "name": "Milo",
-      "ts": 1797704493.0
     }
   ],
   "speed_samples": [
@@ -23772,6 +23772,10 @@
     [
       1797709153,
       37978
+    ],
+    [
+      1797709369,
+      37979
     ]
   ]
 }
