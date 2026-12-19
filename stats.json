@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T18:49:24.418220+00:00",
+  "generated_at": "2026-12-19T18:50:49.955482+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37964,
-  "progress_pct": 3.7964,
+  "current_count": 37965,
+  "progress_pct": 3.7965,
   "num_players": 1391,
-  "total_messages": 52025,
+  "total_messages": 52026,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797706118.0,
+  "last_count_ts": 1797706231.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -78,15 +78,15 @@
       "id": "efeced9c0950",
       "name": "Finn",
       "anon_phone": "+49 176 •••• 42",
-      "points": 422,
+      "points": 423,
       "pct": 1.11,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 4,
       "assists_given": 3,
       "assists_received": 0,
       "night_counts": 65,
       "early_counts": 3,
-      "last_ts": 1797025421.0,
+      "last_ts": 1797706231.0,
       "first_ts": 1781373213.0,
       "rank": 5
     },
@@ -22529,8 +22529,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
+      "id": "efeced9c0950",
+      "name": "Finn",
       "value": 1
     },
     "biggest_message": {
@@ -23532,8 +23532,8 @@
     },
     {
       "date": "2026-12-19",
-      "count": 67,
-      "total": 37964
+      "count": 68,
+      "total": 37965
     }
   ],
   "hour_histogram": [
@@ -23556,13 +23556,19 @@
     1377,
     1865,
     2481,
-    3256,
+    3257,
     3732,
     3645,
     2841,
     1958
   ],
   "recent": [
+    {
+      "n": 37965,
+      "id": "efeced9c0950",
+      "name": "Finn",
+      "ts": 1797706231.0
+    },
     {
       "n": 37964,
       "id": "8a6ad087f1ea",
@@ -23676,12 +23682,6 @@
       "id": "aa0156afe213",
       "name": "Til",
       "ts": 1797700515.0
-    },
-    {
-      "n": 37945,
-      "id": "b24539a93d86",
-      "name": "Dany",
-      "ts": 1797700293.0
     }
   ],
   "speed_samples": [
@@ -23784,6 +23784,10 @@
     [
       1797706118,
       37964
+    ],
+    [
+      1797706231,
+      37965
     ]
   ]
 }
