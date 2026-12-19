@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T22:54:16.598975+00:00",
+  "generated_at": "2026-12-19T23:09:57.868007+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38031,
-  "progress_pct": 3.8031,
+  "current_count": 38034,
+  "progress_pct": 3.8034,
   "num_players": 1393,
-  "total_messages": 52104,
+  "total_messages": 52106,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797720829.0,
+  "last_count_ts": 1797721765.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -176,7 +176,7 @@
       "anon_phone": "+49 176 •••• 10",
       "points": 262,
       "pct": 0.69,
-      "last24h": 21,
+      "last24h": 20,
       "longest_streak": 10,
       "assists_given": 1,
       "assists_received": 0,
@@ -251,6 +251,22 @@
       "rank": 15
     },
     {
+      "id": "553637e3d2b4",
+      "name": "Linus K.",
+      "anon_phone": "+49 176 •••• 96",
+      "points": 231,
+      "pct": 0.61,
+      "last24h": 13,
+      "longest_streak": 5,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 34,
+      "early_counts": 0,
+      "last_ts": 1797721765.0,
+      "first_ts": 1782747846.0,
+      "rank": 16
+    },
+    {
       "id": "3ce6f8806201",
       "name": "Simon S.",
       "anon_phone": "+49 152 •••• 84",
@@ -264,22 +280,6 @@
       "early_counts": 5,
       "last_ts": 1797713256.0,
       "first_ts": 1781289501.0,
-      "rank": 16
-    },
-    {
-      "id": "553637e3d2b4",
-      "name": "Linus K.",
-      "anon_phone": "+49 176 •••• 96",
-      "points": 228,
-      "pct": 0.6,
-      "last24h": 10,
-      "longest_streak": 5,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 31,
-      "early_counts": 0,
-      "last_ts": 1797719586.0,
-      "first_ts": 1782747846.0,
       "rank": 17
     },
     {
@@ -22316,8 +22316,8 @@
       "73a69bdc1f9e",
       "cec25393509e",
       "764f33f39eb0",
-      "3ce6f8806201",
       "553637e3d2b4",
+      "3ce6f8806201",
       "bbd3041bdb62",
       "8561b6020a64",
       "74c46f04e647",
@@ -22329,8 +22329,8 @@
     ],
     "last_24h": [
       "8a6ad087f1ea",
-      "73a69bdc1f9e",
       "553637e3d2b4",
+      "73a69bdc1f9e",
       "8561b6020a64",
       "88cbb286e4a5",
       "cec25393509e",
@@ -22561,9 +22561,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "value": 4
+      "id": "553637e3d2b4",
+      "name": "Linus K.",
+      "value": 3
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23566,10 +23566,15 @@
       "date": "2026-12-19",
       "count": 134,
       "total": 38031
+    },
+    {
+      "date": "2026-12-20",
+      "count": 3,
+      "total": 38034
     }
   ],
   "hour_histogram": [
-    1142,
+    1145,
     680,
     363,
     256,
@@ -23595,6 +23600,24 @@
     1974
   ],
   "recent": [
+    {
+      "n": 38034,
+      "id": "553637e3d2b4",
+      "name": "Linus K.",
+      "ts": 1797721765.0
+    },
+    {
+      "n": 38033,
+      "id": "553637e3d2b4",
+      "name": "Linus K.",
+      "ts": 1797721765.0
+    },
+    {
+      "n": 38032,
+      "id": "553637e3d2b4",
+      "name": "Linus K.",
+      "ts": 1797721765.0
+    },
     {
       "n": 38031,
       "id": "8a6ad087f1ea",
@@ -23696,35 +23719,9 @@
       "id": "8a6ad087f1ea",
       "name": "ich H.",
       "ts": 1797716920.0
-    },
-    {
-      "n": 38014,
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "ts": 1797716860.0
-    },
-    {
-      "n": 38013,
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "ts": 1797716840.0
-    },
-    {
-      "n": 38012,
-      "id": "8561b6020a64",
-      "name": "Daniel W.",
-      "ts": 1797716768.0
     }
   ],
   "speed_samples": [
-    [
-      1797714183,
-      37994
-    ],
-    [
-      1797714183,
-      37995
-    ],
     [
       1797714593,
       37996
@@ -23868,6 +23865,18 @@
     [
       1797720829,
       38031
+    ],
+    [
+      1797721765,
+      38032
+    ],
+    [
+      1797721765,
+      38033
+    ],
+    [
+      1797721765,
+      38034
     ]
   ]
 }
