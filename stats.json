@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T19:26:55.009502+00:00",
+  "generated_at": "2026-12-19T19:30:12.847283+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37975,
-  "progress_pct": 3.7975,
+  "current_count": 37977,
+  "progress_pct": 3.7977,
   "num_players": 1391,
-  "total_messages": 52041,
+  "total_messages": 52043,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797708393.0,
+  "last_count_ts": 1797708600.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -32,7 +32,7 @@
       "anon_phone": "+49 160 •••• 36",
       "points": 665,
       "pct": 1.75,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 5,
       "assists_given": 2,
       "assists_received": 2,
@@ -192,7 +192,7 @@
       "anon_phone": "+49 151 •••• 37",
       "points": 253,
       "pct": 0.67,
-      "last24h": 11,
+      "last24h": 10,
       "longest_streak": 6,
       "assists_given": 0,
       "assists_received": 0,
@@ -1419,6 +1419,22 @@
       "rank": 88
     },
     {
+      "id": "5e4e6db7ee18",
+      "name": "Hansi",
+      "anon_phone": "+49 172 •••• 54",
+      "points": 67,
+      "pct": 0.18,
+      "last24h": 1,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 10,
+      "early_counts": 6,
+      "last_ts": 1797708577.0,
+      "first_ts": 1781369637.0,
+      "rank": 89
+    },
+    {
       "id": "aa0156afe213",
       "name": "Til",
       "anon_phone": "+49 151 •••• 55",
@@ -1432,7 +1448,7 @@
       "early_counts": 2,
       "last_ts": 1797700515.0,
       "first_ts": 1781976868.0,
-      "rank": 89
+      "rank": 90
     },
     {
       "id": "6999c63e5d78",
@@ -1448,22 +1464,6 @@
       "early_counts": 0,
       "last_ts": 1794670507.0,
       "first_ts": 1781517991.0,
-      "rank": 90
-    },
-    {
-      "id": "5e4e6db7ee18",
-      "name": "Hansi",
-      "anon_phone": "+49 172 •••• 54",
-      "points": 66,
-      "pct": 0.17,
-      "last24h": 0,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 10,
-      "early_counts": 6,
-      "last_ts": 1797005915.0,
-      "first_ts": 1781369637.0,
       "rank": 91
     },
     {
@@ -1774,15 +1774,15 @@
       "id": "5a2eed501fe1",
       "name": "DaStiefl",
       "anon_phone": "+49 151 •••• 78",
-      "points": 54,
+      "points": 55,
       "pct": 0.14,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 5,
       "early_counts": 9,
-      "last_ts": 1797701746.0,
+      "last_ts": 1797708600.0,
       "first_ts": 1781460993.0,
       "rank": 111
     },
@@ -22529,8 +22529,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "40e609fa336e",
-      "name": "Max S.",
+      "id": "5a2eed501fe1",
+      "name": "DaStiefl",
       "value": 1
     },
     "biggest_message": {
@@ -23532,8 +23532,8 @@
     },
     {
       "date": "2026-12-19",
-      "count": 78,
-      "total": 37975
+      "count": 80,
+      "total": 37977
     }
   ],
   "hour_histogram": [
@@ -23557,12 +23557,24 @@
     1865,
     2481,
     3261,
-    3738,
+    3740,
     3645,
     2841,
     1958
   ],
   "recent": [
+    {
+      "n": 37977,
+      "id": "5a2eed501fe1",
+      "name": "DaStiefl",
+      "ts": 1797708600.0
+    },
+    {
+      "n": 37976,
+      "id": "5e4e6db7ee18",
+      "name": "Hansi",
+      "ts": 1797708577.0
+    },
     {
       "n": 37975,
       "id": "40e609fa336e",
@@ -23670,29 +23682,9 @@
       "id": "570c278c6216",
       "name": "Milo",
       "ts": 1797704493.0
-    },
-    {
-      "n": 37957,
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "ts": 1797702292.0
-    },
-    {
-      "n": 37956,
-      "id": "df6424fbdeef",
-      "name": "Daniel",
-      "ts": 1797701830.0
     }
   ],
   "speed_samples": [
-    [
-      1797701271,
-      37951
-    ],
-    [
-      1797701391,
-      37952
-    ],
     [
       1797701530,
       37953
@@ -23784,6 +23776,14 @@
     [
       1797708393,
       37975
+    ],
+    [
+      1797708577,
+      37976
+    ],
+    [
+      1797708600,
+      37977
     ]
   ]
 }
