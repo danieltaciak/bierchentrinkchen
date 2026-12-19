@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T22:33:40.787735+00:00",
+  "generated_at": "2026-12-19T22:49:58.579896+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38026,
-  "progress_pct": 3.8026,
+  "current_count": 38027,
+  "progress_pct": 3.8027,
   "num_players": 1393,
-  "total_messages": 52097,
+  "total_messages": 52101,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797719586.0,
+  "last_count_ts": 1797720586.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -192,7 +192,7 @@
       "anon_phone": "+49 176 •••• 10",
       "points": 258,
       "pct": 0.68,
-      "last24h": 21,
+      "last24h": 19,
       "longest_streak": 10,
       "assists_given": 1,
       "assists_received": 0,
@@ -539,6 +539,22 @@
       "rank": 33
     },
     {
+      "id": "8c19ca275648",
+      "name": "Henrik H.",
+      "anon_phone": "+49 151 •••• 72",
+      "points": 150,
+      "pct": 0.39,
+      "last24h": 2,
+      "longest_streak": 7,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 6,
+      "early_counts": 0,
+      "last_ts": 1797720586.0,
+      "first_ts": 1782321593.0,
+      "rank": 34
+    },
+    {
       "id": "4cf6b703c434",
       "name": "Tom H.",
       "anon_phone": "+49 151 •••• 05",
@@ -552,7 +568,7 @@
       "early_counts": 5,
       "last_ts": 1797113462.0,
       "first_ts": 1781375272.0,
-      "rank": 34
+      "rank": 35
     },
     {
       "id": "0c322a010ec4",
@@ -568,22 +584,6 @@
       "early_counts": 11,
       "last_ts": 1797718211.0,
       "first_ts": 1782522040.0,
-      "rank": 35
-    },
-    {
-      "id": "8c19ca275648",
-      "name": "Henrik H.",
-      "anon_phone": "+49 151 •••• 72",
-      "points": 149,
-      "pct": 0.39,
-      "last24h": 1,
-      "longest_streak": 7,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 6,
-      "early_counts": 0,
-      "last_ts": 1797691517.0,
-      "first_ts": 1782321593.0,
       "rank": 36
     },
     {
@@ -4144,7 +4144,7 @@
       "anon_phone": "+49 172 •••• 39",
       "points": 24,
       "pct": 0.06,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 1,
       "assists_given": 0,
       "assists_received": 0,
@@ -5296,7 +5296,7 @@
       "anon_phone": "+49 159 •••• 03",
       "points": 18,
       "pct": 0.05,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 1,
       "assists_given": 0,
       "assists_received": 0,
@@ -22561,9 +22561,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "553637e3d2b4",
-      "name": "Linus K.",
-      "value": 3
+      "id": "8c19ca275648",
+      "name": "Henrik H.",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23564,8 +23564,8 @@
     },
     {
       "date": "2026-12-19",
-      "count": 129,
-      "total": 38026
+      "count": 130,
+      "total": 38027
     }
   ],
   "hour_histogram": [
@@ -23592,9 +23592,15 @@
     3745,
     3656,
     2863,
-    1969
+    1970
   ],
   "recent": [
+    {
+      "n": 38027,
+      "id": "8c19ca275648",
+      "name": "Henrik H.",
+      "ts": 1797720586.0
+    },
     {
       "n": 38026,
       "id": "553637e3d2b4",
@@ -23708,51 +23714,9 @@
       "id": "15ea440c5cfb",
       "name": "Tibor",
       "ts": 1797716326.0
-    },
-    {
-      "n": 38007,
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "ts": 1797716118.0
     }
   ],
   "speed_samples": [
-    [
-      1797712596,
-      37985
-    ],
-    [
-      1797712656,
-      37986
-    ],
-    [
-      1797713015,
-      37987
-    ],
-    [
-      1797713139,
-      37988
-    ],
-    [
-      1797713256,
-      37989
-    ],
-    [
-      1797713264,
-      37990
-    ],
-    [
-      1797713284,
-      37991
-    ],
-    [
-      1797713284,
-      37992
-    ],
-    [
-      1797713284,
-      37993
-    ],
     [
       1797714183,
       37994
@@ -23884,6 +23848,10 @@
     [
       1797719586,
       38026
+    ],
+    [
+      1797720586,
+      38027
     ]
   ]
 }
