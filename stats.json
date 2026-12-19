@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T21:33:08.622114+00:00",
+  "generated_at": "2026-12-19T21:35:18.797082+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38004,
-  "progress_pct": 3.8004,
+  "current_count": 38006,
+  "progress_pct": 3.8006,
   "num_players": 1392,
-  "total_messages": 52077,
+  "total_messages": 52078,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797715963.0,
+  "last_count_ts": 1797716092.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -31,7 +31,7 @@
       "name": "Nico",
       "anon_phone": "+49 160 •••• 36",
       "points": 667,
-      "pct": 1.76,
+      "pct": 1.75,
       "last24h": 2,
       "longest_streak": 5,
       "assists_given": 2,
@@ -412,17 +412,17 @@
     },
     {
       "id": "1a6129668ba3",
-      "name": "Christian W.",
+      "name": "Chris",
       "anon_phone": "+49 170 •••• 39",
-      "points": 177,
+      "points": 179,
       "pct": 0.47,
-      "last24h": 0,
+      "last24h": 2,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 21,
       "early_counts": 0,
-      "last_ts": 1793482489.0,
+      "last_ts": 1797716092.0,
       "first_ts": 1781298624.0,
       "rank": 26
     },
@@ -22545,9 +22545,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "value": 4
+      "id": "1a6129668ba3",
+      "name": "Chris",
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23548,8 +23548,8 @@
     },
     {
       "date": "2026-12-19",
-      "count": 107,
-      "total": 38004
+      "count": 109,
+      "total": 38006
     }
   ],
   "hour_histogram": [
@@ -23575,10 +23575,22 @@
     3261,
     3745,
     3656,
-    2852,
+    2854,
     1958
   ],
   "recent": [
+    {
+      "n": 38006,
+      "id": "1a6129668ba3",
+      "name": "Chris",
+      "ts": 1797716092.0
+    },
+    {
+      "n": 38005,
+      "id": "1a6129668ba3",
+      "name": "Chris",
+      "ts": 1797716092.0
+    },
     {
       "n": 38004,
       "id": "8a6ad087f1ea",
@@ -23686,18 +23698,6 @@
       "id": "6b9e5cf641da",
       "name": "Alex",
       "ts": 1797713015.0
-    },
-    {
-      "n": 37986,
-      "id": "9bf6383c58eb",
-      "name": "Nico",
-      "ts": 1797712656.0
-    },
-    {
-      "n": 37985,
-      "id": "21ab33dbbddf",
-      "name": "Jakob",
-      "ts": 1797712596.0
     }
   ],
   "speed_samples": [
@@ -23808,6 +23808,14 @@
     [
       1797715963,
       38004
+    ],
+    [
+      1797716092,
+      38005
+    ],
+    [
+      1797716092,
+      38006
     ]
   ]
 }
