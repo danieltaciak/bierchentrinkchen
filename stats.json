@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T19:52:53.647740+00:00",
+  "generated_at": "2026-12-19T20:02:09.594747+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 37982,
-  "progress_pct": 3.7982,
+  "current_count": 37983,
+  "progress_pct": 3.7983,
   "num_players": 1391,
-  "total_messages": 52052,
+  "total_messages": 52053,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797709942.0,
+  "last_count_ts": 1797710517.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -464,7 +464,7 @@
       "anon_phone": "+49 151 •••• 82",
       "points": 171,
       "pct": 0.45,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 5,
       "assists_given": 10,
       "assists_received": 7,
@@ -1883,6 +1883,22 @@
       "rank": 117
     },
     {
+      "id": "08510cd25776",
+      "name": "Christoph H.",
+      "anon_phone": "+49 170 •••• 03",
+      "points": 49,
+      "pct": 0.13,
+      "last24h": 1,
+      "longest_streak": 3,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 3,
+      "early_counts": 0,
+      "last_ts": 1797710517.0,
+      "first_ts": 1783107081.0,
+      "rank": 118
+    },
+    {
       "id": "cea7a80a166b",
       "name": "michl",
       "anon_phone": "+49 151 •••• 20",
@@ -1896,7 +1912,7 @@
       "early_counts": 3,
       "last_ts": 1797699449.0,
       "first_ts": 1781273370.0,
-      "rank": 118
+      "rank": 119
     },
     {
       "id": "032a270163e4",
@@ -1912,22 +1928,6 @@
       "early_counts": 0,
       "last_ts": 1796237627.0,
       "first_ts": 1781628517.0,
-      "rank": 119
-    },
-    {
-      "id": "08510cd25776",
-      "name": "Christoph H.",
-      "anon_phone": "+49 170 •••• 03",
-      "points": 48,
-      "pct": 0.13,
-      "last24h": 0,
-      "longest_streak": 3,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 3,
-      "early_counts": 0,
-      "last_ts": 1796231759.0,
-      "first_ts": 1783107081.0,
       "rank": 120
     },
     {
@@ -6768,7 +6768,7 @@
       "anon_phone": "+49 173 •••• 88",
       "points": 14,
       "pct": 0.04,
-      "last24h": 4,
+      "last24h": 0,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
@@ -8400,7 +8400,7 @@
       "anon_phone": "+49 176 •••• 95",
       "points": 10,
       "pct": 0.03,
-      "last24h": 6,
+      "last24h": 4,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
@@ -22299,9 +22299,8 @@
       "8a6ad087f1ea",
       "73a69bdc1f9e",
       "88cbb286e4a5",
-      "21ec0c195e45",
       "8561b6020a64",
-      "e0eeeafbeb46",
+      "21ec0c195e45",
       "cec25393509e",
       "6701615ce207",
       "3ce6f8806201",
@@ -22310,7 +22309,8 @@
       "a5f77afeecc6",
       "7a2e949e25b3",
       "db6d81e90b74",
-      "570c278c6216"
+      "570c278c6216",
+      "df6424fbdeef"
     ],
     "longest_streak": [
       {
@@ -22529,8 +22529,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "553637e3d2b4",
-      "name": "Linus K.",
+      "id": "08510cd25776",
+      "name": "Christoph H.",
       "value": 1
     },
     "biggest_message": {
@@ -23532,8 +23532,8 @@
     },
     {
       "date": "2026-12-19",
-      "count": 85,
-      "total": 37982
+      "count": 86,
+      "total": 37983
     }
   ],
   "hour_histogram": [
@@ -23558,11 +23558,17 @@
     2481,
     3261,
     3745,
-    3645,
+    3646,
     2841,
     1958
   ],
   "recent": [
+    {
+      "n": 37983,
+      "id": "08510cd25776",
+      "name": "Christoph H.",
+      "ts": 1797710517.0
+    },
     {
       "n": 37982,
       "id": "553637e3d2b4",
@@ -23676,12 +23682,6 @@
       "id": "8a6ad087f1ea",
       "name": "ich H.",
       "ts": 1797706118.0
-    },
-    {
-      "n": 37963,
-      "id": "6701615ce207",
-      "name": "K L.",
-      "ts": 1797704935.0
     }
   ],
   "speed_samples": [
@@ -23784,6 +23784,10 @@
     [
       1797709942,
       37982
+    ],
+    [
+      1797710517,
+      37983
     ]
   ]
 }
