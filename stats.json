@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T21:14:53.586597+00:00",
+  "generated_at": "2026-12-20T21:28:14.687840+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38097,
-  "progress_pct": 3.8097,
+  "current_count": 38098,
+  "progress_pct": 3.8098,
   "num_players": 1394,
-  "total_messages": 52182,
+  "total_messages": 52183,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797801279.0,
+  "last_count_ts": 1797802081.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -256,7 +256,7 @@
       "anon_phone": "+49 176 •••• 96",
       "points": 231,
       "pct": 0.61,
-      "last24h": 9,
+      "last24h": 6,
       "longest_streak": 5,
       "assists_given": 0,
       "assists_received": 0,
@@ -366,15 +366,15 @@
       "id": "5f45182377dd",
       "name": "Helle",
       "anon_phone": "+49 175 •••• 10",
-      "points": 201,
+      "points": 202,
       "pct": 0.53,
-      "last24h": 2,
+      "last24h": 3,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 1,
       "early_counts": 2,
-      "last_ts": 1797768340.0,
+      "last_ts": 1797802081.0,
       "first_ts": 1784649623.0,
       "rank": 23
     },
@@ -22349,6 +22349,7 @@
       "73a69bdc1f9e",
       "8561b6020a64",
       "40e609fa336e",
+      "5f45182377dd",
       "6e4f4cd00510",
       "c4fe31e13b5a",
       "cec25393509e",
@@ -22356,7 +22357,6 @@
       "9bf6383c58eb",
       "1a6129668ba3",
       "15ea440c5cfb",
-      "5f45182377dd",
       "24c2feda6b33",
       "a5f77afeecc6"
     ],
@@ -22577,8 +22577,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "9bf6383c58eb",
-      "name": "Nico",
+      "id": "5f45182377dd",
+      "name": "Helle",
       "value": 1
     },
     "biggest_message": {
@@ -23585,8 +23585,8 @@
     },
     {
       "date": "2026-12-20",
-      "count": 66,
-      "total": 38097
+      "count": 67,
+      "total": 38098
     }
   ],
   "hour_histogram": [
@@ -23612,10 +23612,16 @@
     3267,
     3747,
     3658,
-    2864,
+    2865,
     1974
   ],
   "recent": [
+    {
+      "n": 38098,
+      "id": "5f45182377dd",
+      "name": "Helle",
+      "ts": 1797802081.0
+    },
     {
       "n": 38097,
       "id": "9bf6383c58eb",
@@ -23729,12 +23735,6 @@
       "id": "f629e5e607db",
       "name": "Jan-Luca",
       "ts": 1797786892.0
-    },
-    {
-      "n": 38071,
-      "id": "a68b3a67866a",
-      "name": "Sebi",
-      "ts": 1797786494.0
     }
   ],
   "speed_samples": [
@@ -23753,6 +23753,10 @@
     [
       1797801279,
       38097
+    ],
+    [
+      1797802081,
+      38098
     ]
   ]
 }
