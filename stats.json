@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T16:15:31.828373+00:00",
+  "generated_at": "2026-12-21T16:17:40.871518+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38112,
-  "progress_pct": 3.8112,
+  "current_count": 38113,
+  "progress_pct": 3.8113,
   "num_players": 1394,
-  "total_messages": 52201,
+  "total_messages": 52202,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797869706.0,
+  "last_count_ts": 1797869829.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -542,15 +542,15 @@
       "id": "8c19ca275648",
       "name": "Henrik H.",
       "anon_phone": "+49 151 •••• 72",
-      "points": 150,
-      "pct": 0.39,
-      "last24h": 0,
+      "points": 151,
+      "pct": 0.4,
+      "last24h": 1,
       "longest_streak": 7,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 6,
       "early_counts": 0,
-      "last_ts": 1797720586.0,
+      "last_ts": 1797869829.0,
       "first_ts": 1782321593.0,
       "rank": 34
     },
@@ -22577,8 +22577,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "a5f77afeecc6",
-      "name": "Nico",
+      "id": "8c19ca275648",
+      "name": "Henrik H.",
       "value": 1
     },
     "biggest_message": {
@@ -23590,8 +23590,8 @@
     },
     {
       "date": "2026-12-21",
-      "count": 11,
-      "total": 38112
+      "count": 12,
+      "total": 38113
     }
   ],
   "hour_histogram": [
@@ -23612,7 +23612,7 @@
     938,
     984,
     1382,
-    1872,
+    1873,
     2490,
     3267,
     3747,
@@ -23621,6 +23621,12 @@
     1975
   ],
   "recent": [
+    {
+      "n": 38113,
+      "id": "8c19ca275648",
+      "name": "Henrik H.",
+      "ts": 1797869829.0
+    },
     {
       "n": 38112,
       "id": "a5f77afeecc6",
@@ -23734,12 +23740,6 @@
       "id": "cec25393509e",
       "name": "Michl",
       "ts": 1797793142.0
-    },
-    {
-      "n": 38084,
-      "id": "ea324bf7d29c",
-      "name": "Berno",
-      "ts": 1797792458.0
     }
   ],
   "speed_samples": [
@@ -23754,6 +23754,10 @@
     [
       1797869706,
       38112
+    ],
+    [
+      1797869829,
+      38113
     ]
   ]
 }
