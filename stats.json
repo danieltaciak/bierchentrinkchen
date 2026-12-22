@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22T17:30:33.777789+00:00",
+  "generated_at": "2026-12-22T17:33:07.339314+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38169,
-  "progress_pct": 3.8169,
+  "current_count": 38171,
+  "progress_pct": 3.8171,
   "num_players": 1396,
-  "total_messages": 52301,
+  "total_messages": 52303,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1797960621.0,
+  "last_count_ts": 1797960767.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -174,15 +174,15 @@
       "id": "8a6ad087f1ea",
       "name": "ich H.",
       "anon_phone": "+49 176 •••• 10",
-      "points": 282,
+      "points": 284,
       "pct": 0.74,
-      "last24h": 10,
+      "last24h": 12,
       "longest_streak": 10,
       "assists_given": 1,
       "assists_received": 0,
       "night_counts": 42,
       "early_counts": 2,
-      "last_ts": 1797960621.0,
+      "last_ts": 1797960767.0,
       "first_ts": 1781470164.0,
       "rank": 11
     },
@@ -22611,7 +22611,7 @@
     "current_streak": {
       "id": "8a6ad087f1ea",
       "name": "ich H.",
-      "value": 1
+      "value": 3
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23627,8 +23627,8 @@
     },
     {
       "date": "2026-12-22",
-      "count": 30,
-      "total": 38169
+      "count": 32,
+      "total": 38171
     }
   ],
   "hour_histogram": [
@@ -23650,7 +23650,7 @@
     990,
     1384,
     1877,
-    2502,
+    2504,
     3269,
     3757,
     3660,
@@ -23658,6 +23658,18 @@
     1977
   ],
   "recent": [
+    {
+      "n": 38171,
+      "id": "8a6ad087f1ea",
+      "name": "ich H.",
+      "ts": 1797960767.0
+    },
+    {
+      "n": 38170,
+      "id": "8a6ad087f1ea",
+      "name": "ich H.",
+      "ts": 1797960753.0
+    },
     {
       "n": 38169,
       "id": "8a6ad087f1ea",
@@ -23765,18 +23777,6 @@
       "id": "abdd765c9df5",
       "name": "Ernesto",
       "ts": 1797949372.0
-    },
-    {
-      "n": 38151,
-      "id": "abdd765c9df5",
-      "name": "Ernesto",
-      "ts": 1797949372.0
-    },
-    {
-      "n": 38150,
-      "id": "ff2a05453c6a",
-      "name": "Tobi",
-      "ts": 1797945817.0
     }
   ],
   "speed_samples": [
@@ -23827,6 +23827,14 @@
     [
       1797960621,
       38169
+    ],
+    [
+      1797960753,
+      38170
+    ],
+    [
+      1797960767,
+      38171
     ]
   ]
 }
