@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T15:44:01.327622+00:00",
+  "generated_at": "2026-12-23T15:54:09.076875+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38239,
-  "progress_pct": 3.8239,
+  "current_count": 38240,
+  "progress_pct": 3.824,
   "num_players": 1397,
-  "total_messages": 52397,
+  "total_messages": 52399,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798040628.0,
+  "last_count_ts": 1798041225.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -160,7 +160,7 @@
       "anon_phone": "+49 176 •••• 10",
       "points": 290,
       "pct": 0.76,
-      "last24h": 15,
+      "last24h": 14,
       "longest_streak": 10,
       "assists_given": 1,
       "assists_received": 0,
@@ -1435,6 +1435,22 @@
       "rank": 89
     },
     {
+      "id": "6999c63e5d78",
+      "name": "Bene.G",
+      "anon_phone": "+49 176 •••• 22",
+      "points": 67,
+      "pct": 0.18,
+      "last24h": 1,
+      "longest_streak": 10,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 2,
+      "early_counts": 0,
+      "last_ts": 1798041225.0,
+      "first_ts": 1781517991.0,
+      "rank": 90
+    },
+    {
       "id": "aa0156afe213",
       "name": "Til",
       "anon_phone": "+49 151 •••• 55",
@@ -1448,22 +1464,6 @@
       "early_counts": 2,
       "last_ts": 1797700515.0,
       "first_ts": 1781976868.0,
-      "rank": 90
-    },
-    {
-      "id": "6999c63e5d78",
-      "name": "Bene.G",
-      "anon_phone": "+49 176 •••• 22",
-      "points": 66,
-      "pct": 0.17,
-      "last24h": 0,
-      "longest_streak": 10,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 2,
-      "early_counts": 0,
-      "last_ts": 1794670507.0,
-      "first_ts": 1781517991.0,
       "rank": 91
     },
     {
@@ -22625,8 +22625,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
+      "id": "6999c63e5d78",
+      "name": "Bene.G",
       "value": 1
     },
     "biggest_message": {
@@ -23648,8 +23648,8 @@
     },
     {
       "date": "2026-12-23",
-      "count": 28,
-      "total": 38239
+      "count": 29,
+      "total": 38240
     }
   ],
   "hour_histogram": [
@@ -23669,7 +23669,7 @@
     785,
     944,
     992,
-    1386,
+    1387,
     1877,
     2516,
     3278,
@@ -23679,6 +23679,12 @@
     1982
   ],
   "recent": [
+    {
+      "n": 38240,
+      "id": "6999c63e5d78",
+      "name": "Bene.G",
+      "ts": 1798041225.0
+    },
     {
       "n": 38239,
       "id": "8a6ad087f1ea",
@@ -23792,12 +23798,6 @@
       "id": "560a153374c5",
       "name": "jakob_burger",
       "ts": 1798008937.0
-    },
-    {
-      "n": 38217,
-      "id": "560a153374c5",
-      "name": "jakob_burger",
-      "ts": 1798008937.0
     }
   ],
   "speed_samples": [
@@ -23816,6 +23816,10 @@
     [
       1798040628,
       38239
+    ],
+    [
+      1798041225,
+      38240
     ]
   ]
 }
