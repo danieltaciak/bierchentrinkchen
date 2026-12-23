@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T20:43:43.004955+00:00",
+  "generated_at": "2026-12-23T20:59:50.893235+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38274,
-  "progress_pct": 3.8274,
+  "current_count": 38275,
+  "progress_pct": 3.8275,
   "num_players": 1397,
-  "total_messages": 52457,
+  "total_messages": 52458,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798058610.0,
+  "last_count_ts": 1798059578.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -336,7 +336,7 @@
       "anon_phone": "+49 152 •••• 13",
       "points": 207,
       "pct": 0.54,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
@@ -398,15 +398,15 @@
       "id": "c4fe31e13b5a",
       "name": "Felix T.",
       "anon_phone": "+49 175 •••• 96",
-      "points": 194,
+      "points": 195,
       "pct": 0.51,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 10,
       "early_counts": 3,
-      "last_ts": 1798057952.0,
+      "last_ts": 1798059578.0,
       "first_ts": 1781465577.0,
       "rank": 25
     },
@@ -22625,8 +22625,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "f32969364008",
-      "name": "Simon",
+      "id": "c4fe31e13b5a",
+      "name": "Felix T.",
       "value": 1
     },
     "biggest_message": {
@@ -23648,8 +23648,8 @@
     },
     {
       "date": "2026-12-23",
-      "count": 63,
-      "total": 38274
+      "count": 64,
+      "total": 38275
     }
   ],
   "hour_histogram": [
@@ -23674,11 +23674,17 @@
     2524,
     3280,
     3775,
-    3677,
+    3678,
     2873,
     1982
   ],
   "recent": [
+    {
+      "n": 38275,
+      "id": "c4fe31e13b5a",
+      "name": "Felix T.",
+      "ts": 1798059578.0
+    },
     {
       "n": 38274,
       "id": "f32969364008",
@@ -23792,12 +23798,6 @@
       "id": "fdc8244e9d09",
       "name": "Luis",
       "ts": 1798053191.0
-    },
-    {
-      "n": 38254,
-      "id": "a5f77afeecc6",
-      "name": "Nico",
-      "ts": 1798053162.0
     }
   ],
   "speed_samples": [
@@ -23892,6 +23892,10 @@
     [
       1798058610,
       38274
+    ],
+    [
+      1798059578,
+      38275
     ]
   ]
 }
