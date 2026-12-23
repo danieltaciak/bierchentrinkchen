@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T20:23:57.482879+00:00",
+  "generated_at": "2026-12-23T20:32:49.271143+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38269,
-  "progress_pct": 3.8269,
+  "current_count": 38270,
+  "progress_pct": 3.827,
   "num_players": 1397,
-  "total_messages": 52451,
+  "total_messages": 52452,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798057424.0,
+  "last_count_ts": 1798057952.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -48,7 +48,7 @@
       "anon_phone": "+49 152 •••• 46",
       "points": 465,
       "pct": 1.22,
-      "last24h": 4,
+      "last24h": 3,
       "longest_streak": 6,
       "assists_given": 35,
       "assists_received": 15,
@@ -398,15 +398,15 @@
       "id": "c4fe31e13b5a",
       "name": "Felix T.",
       "anon_phone": "+49 175 •••• 96",
-      "points": 193,
-      "pct": 0.5,
-      "last24h": 0,
+      "points": 194,
+      "pct": 0.51,
+      "last24h": 1,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 10,
       "early_counts": 3,
-      "last_ts": 1797773767.0,
+      "last_ts": 1798057952.0,
       "first_ts": 1781465577.0,
       "rank": 25
     },
@@ -22395,9 +22395,9 @@
       "8a6ad087f1ea",
       "73a69bdc1f9e",
       "a5f77afeecc6",
-      "7a2e949e25b3",
       "a954e7a6ce61",
       "8561b6020a64",
+      "7a2e949e25b3",
       "560a153374c5",
       "f0c3051379f9",
       "9bf6383c58eb",
@@ -22625,9 +22625,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "570c278c6216",
-      "name": "Milo",
-      "value": 2
+      "id": "c4fe31e13b5a",
+      "name": "Felix T.",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23648,8 +23648,8 @@
     },
     {
       "date": "2026-12-23",
-      "count": 58,
-      "total": 38269
+      "count": 59,
+      "total": 38270
     }
   ],
   "hour_histogram": [
@@ -23674,11 +23674,17 @@
     2524,
     3280,
     3775,
-    3673,
+    3674,
     2873,
     1982
   ],
   "recent": [
+    {
+      "n": 38270,
+      "id": "c4fe31e13b5a",
+      "name": "Felix T.",
+      "ts": 1798057952.0
+    },
     {
       "n": 38269,
       "id": "570c278c6216",
@@ -23792,12 +23798,6 @@
       "id": "8a6ad087f1ea",
       "name": "ich H.",
       "ts": 1798052539.0
-    },
-    {
-      "n": 38250,
-      "id": "3882d176c29e",
-      "name": "moritz",
-      "ts": 1798049170.0
     }
   ],
   "speed_samples": [
@@ -23876,6 +23876,10 @@
     [
       1798057424,
       38269
+    ],
+    [
+      1798057952,
+      38270
     ]
   ]
 }
