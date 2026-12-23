@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T18:06:02.337431+00:00",
+  "generated_at": "2026-12-23T18:06:32.303134+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38249,
-  "progress_pct": 3.8249,
+  "current_count": 38250,
+  "progress_pct": 3.825,
   "num_players": 1397,
-  "total_messages": 52416,
+  "total_messages": 52417,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798049149.0,
+  "last_count_ts": 1798049170.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -1819,6 +1819,22 @@
       "rank": 113
     },
     {
+      "id": "3882d176c29e",
+      "name": "moritz",
+      "anon_phone": "+49 152 •••• 53",
+      "points": 53,
+      "pct": 0.14,
+      "last24h": 2,
+      "longest_streak": 3,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 1,
+      "early_counts": 0,
+      "last_ts": 1798049170.0,
+      "first_ts": 1782503394.0,
+      "rank": 114
+    },
+    {
       "id": "65c3c630027f",
       "name": "Dom🍦",
       "anon_phone": "+49 151 •••• 02",
@@ -1832,22 +1848,6 @@
       "early_counts": 0,
       "last_ts": 1789072617.0,
       "first_ts": 1781096291.0,
-      "rank": 114
-    },
-    {
-      "id": "3882d176c29e",
-      "name": "moritz",
-      "anon_phone": "+49 152 •••• 53",
-      "points": 52,
-      "pct": 0.14,
-      "last24h": 1,
-      "longest_streak": 3,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 1,
-      "early_counts": 0,
-      "last_ts": 1798049149.0,
-      "first_ts": 1782503394.0,
       "rank": 115
     },
     {
@@ -22406,7 +22406,7 @@
       "e1682a59e246",
       "9bf6383c58eb",
       "4aa43deef3ce",
-      "f8f7a4d77f85"
+      "3882d176c29e"
     ],
     "longest_streak": [
       {
@@ -22627,7 +22627,7 @@
     "current_streak": {
       "id": "3882d176c29e",
       "name": "moritz",
-      "value": 1
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23648,8 +23648,8 @@
     },
     {
       "date": "2026-12-23",
-      "count": 38,
-      "total": 38249
+      "count": 39,
+      "total": 38250
     }
   ],
   "hour_histogram": [
@@ -23672,13 +23672,19 @@
     1387,
     1877,
     2524,
-    3279,
+    3280,
     3762,
     3667,
     2873,
     1982
   ],
   "recent": [
+    {
+      "n": 38250,
+      "id": "3882d176c29e",
+      "name": "moritz",
+      "ts": 1798049170.0
+    },
     {
       "n": 38249,
       "id": "3882d176c29e",
@@ -23792,12 +23798,6 @@
       "id": "a5f77afeecc6",
       "name": "Nico",
       "ts": 1798029872.0
-    },
-    {
-      "n": 38227,
-      "id": "a954e7a6ce61",
-      "name": "Andy",
-      "ts": 1798029739.0
     }
   ],
   "speed_samples": [
@@ -23836,6 +23836,10 @@
     [
       1798049149,
       38249
+    ],
+    [
+      1798049170,
+      38250
     ]
   ]
 }
