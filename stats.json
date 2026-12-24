@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T19:15:32.151706+00:00",
+  "generated_at": "2026-12-24T19:18:40.142071+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38377,
-  "progress_pct": 3.8377,
+  "current_count": 38378,
+  "progress_pct": 3.8378,
   "num_players": 1398,
-  "total_messages": 52620,
+  "total_messages": 52622,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798139702.0,
+  "last_count_ts": 1798139888.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -78,15 +78,15 @@
       "id": "efeced9c0950",
       "name": "Finn",
       "anon_phone": "+49 176 •••• 42",
-      "points": 424,
-      "pct": 1.1,
-      "last24h": 1,
+      "points": 425,
+      "pct": 1.11,
+      "last24h": 2,
       "longest_streak": 4,
       "assists_given": 3,
       "assists_received": 0,
       "night_counts": 65,
       "early_counts": 3,
-      "last_ts": 1798054838.0,
+      "last_ts": 1798139888.0,
       "first_ts": 1781373213.0,
       "rank": 5
     },
@@ -22420,9 +22420,9 @@
       "a954e7a6ce61",
       "4460bcf9c79c",
       "db6d81e90b74",
+      "efeced9c0950",
       "3fa8bc19359b",
-      "570c278c6216",
-      "553637e3d2b4"
+      "570c278c6216"
     ],
     "longest_streak": [
       {
@@ -22641,8 +22641,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "7c13ca02dd73",
-      "name": "Robert",
+      "id": "efeced9c0950",
+      "name": "Finn",
       "value": 1
     },
     "biggest_message": {
@@ -23669,8 +23669,8 @@
     },
     {
       "date": "2026-12-24",
-      "count": 98,
-      "total": 38377
+      "count": 99,
+      "total": 38378
     }
   ],
   "hour_histogram": [
@@ -23694,12 +23694,18 @@
     1883,
     2534,
     3289,
-    3779,
+    3780,
     3678,
     2877,
     1982
   ],
   "recent": [
+    {
+      "n": 38378,
+      "id": "efeced9c0950",
+      "name": "Finn",
+      "ts": 1798139888.0
+    },
     {
       "n": 38377,
       "id": "7c13ca02dd73",
@@ -23813,19 +23819,9 @@
       "id": "a5f77afeecc6",
       "name": "Nico",
       "ts": 1798132382.0
-    },
-    {
-      "n": 38355,
-      "id": "f52c8ea2e6d2",
-      "name": "Kevin R.",
-      "ts": 1798132378.0
     }
   ],
   "speed_samples": [
-    [
-      1798132505,
-      38357
-    ],
     [
       1798132750,
       38361
@@ -23893,6 +23889,10 @@
     [
       1798139702,
       38377
+    ],
+    [
+      1798139888,
+      38378
     ]
   ]
 }
