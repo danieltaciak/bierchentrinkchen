@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T21:29:27.782566+00:00",
+  "generated_at": "2026-12-24T21:32:49.412813+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38400,
-  "progress_pct": 3.84,
+  "current_count": 38401,
+  "progress_pct": 3.8401,
   "num_players": 1398,
-  "total_messages": 52660,
+  "total_messages": 52664,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798147749.0,
+  "last_count_ts": 1798147955.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -1118,15 +1118,15 @@
       "id": "4198299b819b",
       "name": "Moser",
       "anon_phone": "+49 151 •••• 40",
-      "points": 79,
+      "points": 80,
       "pct": 0.21,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 1,
       "assists_given": 0,
       "assists_received": 1,
       "night_counts": 6,
       "early_counts": 0,
-      "last_ts": 1796522772.0,
+      "last_ts": 1798147955.0,
       "first_ts": 1781294020.0,
       "rank": 70
     },
@@ -22641,8 +22641,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "1a6129668ba3",
-      "name": "Chris",
+      "id": "4198299b819b",
+      "name": "Moser",
       "value": 1
     },
     "biggest_message": {
@@ -23669,8 +23669,8 @@
     },
     {
       "date": "2026-12-24",
-      "count": 121,
-      "total": 38400
+      "count": 122,
+      "total": 38401
     }
   ],
   "hour_histogram": [
@@ -23696,10 +23696,16 @@
     3289,
     3786,
     3686,
-    2885,
+    2886,
     1982
   ],
   "recent": [
+    {
+      "n": 38401,
+      "id": "4198299b819b",
+      "name": "Moser",
+      "ts": 1798147955.0
+    },
     {
       "n": 38400,
       "id": "1a6129668ba3",
@@ -23813,12 +23819,6 @@
       "id": "ea324bf7d29c",
       "name": "Berno",
       "ts": 1798140967.0
-    },
-    {
-      "n": 38381,
-      "id": "ff8a86710b38",
-      "name": "TK",
-      "ts": 1798140399.0
     }
   ],
   "speed_samples": [
@@ -23897,6 +23897,10 @@
     [
       1798147749,
       38400
+    ],
+    [
+      1798147955,
+      38401
     ]
   ]
 }
