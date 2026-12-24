@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T19:07:26.656621+00:00",
+  "generated_at": "2026-12-24T19:09:05.799905+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38374,
-  "progress_pct": 3.8374,
+  "current_count": 38375,
+  "progress_pct": 3.8375,
   "num_players": 1398,
-  "total_messages": 52614,
+  "total_messages": 52616,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798139211.0,
+  "last_count_ts": 1798139332.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -270,15 +270,15 @@
       "id": "3ce6f8806201",
       "name": "Simon S.",
       "anon_phone": "+49 152 •••• 84",
-      "points": 230,
+      "points": 231,
       "pct": 0.6,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 4,
       "assists_given": 17,
       "assists_received": 15,
       "night_counts": 9,
       "early_counts": 5,
-      "last_ts": 1797713256.0,
+      "last_ts": 1798139332.0,
       "first_ts": 1781289501.0,
       "rank": 17
     },
@@ -22641,8 +22641,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "db6d81e90b74",
-      "name": "Dominik H.",
+      "id": "3ce6f8806201",
+      "name": "Simon S.",
       "value": 1
     },
     "biggest_message": {
@@ -23669,8 +23669,8 @@
     },
     {
       "date": "2026-12-24",
-      "count": 95,
-      "total": 38374
+      "count": 96,
+      "total": 38375
     }
   ],
   "hour_histogram": [
@@ -23694,12 +23694,18 @@
     1883,
     2534,
     3289,
-    3776,
+    3777,
     3678,
     2877,
     1982
   ],
   "recent": [
+    {
+      "n": 38375,
+      "id": "3ce6f8806201",
+      "name": "Simon S.",
+      "ts": 1798139332.0
+    },
     {
       "n": 38374,
       "id": "db6d81e90b74",
@@ -23813,12 +23819,6 @@
       "id": "f52c8ea2e6d2",
       "name": "Kevin R.",
       "ts": 1798132378.0
-    },
-    {
-      "n": 38352,
-      "id": "db6d81e90b74",
-      "name": "Dominik H.",
-      "ts": 1798131680.0
     }
   ],
   "speed_samples": [
@@ -23897,6 +23897,10 @@
     [
       1798139211,
       38374
+    ],
+    [
+      1798139332,
+      38375
     ]
   ]
 }
