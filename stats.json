@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T11:46:52.172306+00:00",
+  "generated_at": "2026-12-24T13:26:26.372784+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38325,
-  "progress_pct": 3.8325,
+  "current_count": 38326,
+  "progress_pct": 3.8326,
   "num_players": 1397,
-  "total_messages": 52531,
+  "total_messages": 52533,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798112786.0,
+  "last_count_ts": 1798118770.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -16,7 +16,7 @@
       "anon_phone": "+49 170 •••• 40",
       "points": 787,
       "pct": 2.05,
-      "last24h": 5,
+      "last24h": 2,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
@@ -48,7 +48,7 @@
       "anon_phone": "+49 152 •••• 46",
       "points": 466,
       "pct": 1.22,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 6,
       "assists_given": 35,
       "assists_received": 15,
@@ -192,7 +192,7 @@
       "anon_phone": "+49 151 •••• 37",
       "points": 277,
       "pct": 0.72,
-      "last24h": 3,
+      "last24h": 1,
       "longest_streak": 6,
       "assists_given": 0,
       "assists_received": 0,
@@ -606,15 +606,15 @@
       "id": "4460bcf9c79c",
       "name": "Lance",
       "anon_phone": "+49 152 •••• 66",
-      "points": 144,
+      "points": 145,
       "pct": 0.38,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 14,
       "early_counts": 1,
-      "last_ts": 1798112786.0,
+      "last_ts": 1798118770.0,
       "first_ts": 1781198140.0,
       "rank": 38
     },
@@ -2048,7 +2048,7 @@
       "anon_phone": "+49 173 •••• 95",
       "points": 44,
       "pct": 0.11,
-      "last24h": 5,
+      "last24h": 3,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
@@ -12416,7 +12416,7 @@
       "anon_phone": "+49 151 •••• 92",
       "points": 5,
       "pct": 0.01,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 1,
       "assists_given": 0,
       "assists_received": 0,
@@ -22394,19 +22394,19 @@
     "last_24h": [
       "8a6ad087f1ea",
       "8561b6020a64",
-      "a954e7a6ce61",
-      "a5f77afeecc6",
       "c4fe31e13b5a",
       "df6424fbdeef",
       "aa0156afe213",
-      "73a69bdc1f9e",
+      "a954e7a6ce61",
       "553637e3d2b4",
       "9bf6383c58eb",
-      "7a2e949e25b3",
       "f32969364008",
+      "a5f77afeecc6",
       "4aa43deef3ce",
       "3882d176c29e",
-      "3fa8bc19359b"
+      "3fa8bc19359b",
+      "570c278c6216",
+      "4460bcf9c79c"
     ],
     "longest_streak": [
       {
@@ -22627,7 +22627,7 @@
     "current_streak": {
       "id": "4460bcf9c79c",
       "name": "Lance",
-      "value": 1
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23653,8 +23653,8 @@
     },
     {
       "date": "2026-12-24",
-      "count": 46,
-      "total": 38325
+      "count": 47,
+      "total": 38326
     }
   ],
   "hour_histogram": [
@@ -23672,7 +23672,7 @@
     464,
     697,
     785,
-    944,
+    945,
     992,
     1387,
     1877,
@@ -23684,6 +23684,12 @@
     1982
   ],
   "recent": [
+    {
+      "n": 38326,
+      "id": "4460bcf9c79c",
+      "name": "Lance",
+      "ts": 1798118770.0
+    },
     {
       "n": 38325,
       "id": "4460bcf9c79c",
@@ -23797,43 +23803,9 @@
       "id": "c4fe31e13b5a",
       "name": "Felix T.",
       "ts": 1798071888.0
-    },
-    {
-      "n": 38284,
-      "id": "8561b6020a64",
-      "name": "Daniel W.",
-      "ts": 1798070548.0
     }
   ],
   "speed_samples": [
-    [
-      1798105594,
-      38315
-    ],
-    [
-      1798107013,
-      38316
-    ],
-    [
-      1798107217,
-      38317
-    ],
-    [
-      1798108864,
-      38318
-    ],
-    [
-      1798108864,
-      38319
-    ],
-    [
-      1798110461,
-      38320
-    ],
-    [
-      1798111504,
-      38321
-    ],
     [
       1798111883,
       38322
@@ -23849,6 +23821,10 @@
     [
       1798112786,
       38325
+    ],
+    [
+      1798118770,
+      38326
     ]
   ]
 }
