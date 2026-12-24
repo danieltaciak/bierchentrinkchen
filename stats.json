@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T16:17:47.614610+00:00",
+  "generated_at": "2026-12-24T16:28:29.173254+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38347,
-  "progress_pct": 3.8347,
+  "current_count": 38348,
+  "progress_pct": 3.8348,
   "num_players": 1398,
-  "total_messages": 52570,
+  "total_messages": 52574,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798129035.0,
+  "last_count_ts": 1798129676.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -971,6 +971,22 @@
       "rank": 60
     },
     {
+      "id": "db6d81e90b74",
+      "name": "Dominik H.",
+      "anon_phone": "+49 162 •••• 23",
+      "points": 93,
+      "pct": 0.24,
+      "last24h": 2,
+      "longest_streak": 3,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 0,
+      "early_counts": 0,
+      "last_ts": 1798129676.0,
+      "first_ts": 1783622148.0,
+      "rank": 61
+    },
+    {
       "id": "97897748b637",
       "name": "Raphi",
       "anon_phone": "+49 151 •••• 11",
@@ -984,22 +1000,6 @@
       "early_counts": 0,
       "last_ts": 1792777363.0,
       "first_ts": 1782295163.0,
-      "rank": 61
-    },
-    {
-      "id": "db6d81e90b74",
-      "name": "Dominik H.",
-      "anon_phone": "+49 162 •••• 23",
-      "points": 92,
-      "pct": 0.24,
-      "last24h": 1,
-      "longest_streak": 3,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 0,
-      "early_counts": 0,
-      "last_ts": 1798052564.0,
-      "first_ts": 1783622148.0,
       "rank": 62
     },
     {
@@ -22422,7 +22422,7 @@
       "a5f77afeecc6",
       "4aa43deef3ce",
       "3882d176c29e",
-      "3fa8bc19359b"
+      "db6d81e90b74"
     ],
     "longest_streak": [
       {
@@ -22641,9 +22641,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "88cbb286e4a5",
-      "name": "PUMUCKL1312#7719094",
-      "value": 2
+      "id": "db6d81e90b74",
+      "name": "Dominik H.",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23669,8 +23669,8 @@
     },
     {
       "date": "2026-12-24",
-      "count": 68,
-      "total": 38347
+      "count": 69,
+      "total": 38348
     }
   ],
   "hour_histogram": [
@@ -23691,7 +23691,7 @@
     951,
     997,
     1392,
-    1879,
+    1880,
     2524,
     3280,
     3775,
@@ -23700,6 +23700,12 @@
     1982
   ],
   "recent": [
+    {
+      "n": 38348,
+      "id": "db6d81e90b74",
+      "name": "Dominik H.",
+      "ts": 1798129676.0
+    },
     {
       "n": 38347,
       "id": "88cbb286e4a5",
@@ -23813,12 +23819,6 @@
       "id": "4460bcf9c79c",
       "name": "Lance",
       "ts": 1798118770.0
-    },
-    {
-      "n": 38325,
-      "id": "4460bcf9c79c",
-      "name": "Lance",
-      "ts": 1798112786.0
     }
   ],
   "speed_samples": [
@@ -23849,6 +23849,10 @@
     [
       1798129035,
       38347
+    ],
+    [
+      1798129676,
+      38348
     ]
   ]
 }
