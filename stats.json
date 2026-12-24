@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T11:25:21.222584+00:00",
+  "generated_at": "2026-12-24T11:31:58.174022+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38321,
-  "progress_pct": 3.8321,
+  "current_count": 38322,
+  "progress_pct": 3.8322,
   "num_players": 1397,
-  "total_messages": 52527,
+  "total_messages": 52528,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798111504.0,
+  "last_count_ts": 1798111883.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -2107,6 +2107,22 @@
       "rank": 131
     },
     {
+      "id": "a954e7a6ce61",
+      "name": "Andy",
+      "anon_phone": "+49 173 •••• 95",
+      "points": 43,
+      "pct": 0.11,
+      "last24h": 4,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 0,
+      "early_counts": 0,
+      "last_ts": 1798111883.0,
+      "first_ts": 1781198282.0,
+      "rank": 132
+    },
+    {
       "id": "3c78a4db262f",
       "name": "dMi",
       "anon_phone": "+49 176 •••• 60",
@@ -2120,7 +2136,7 @@
       "early_counts": 0,
       "last_ts": 1795004136.0,
       "first_ts": 1781772656.0,
-      "rank": 132
+      "rank": 133
     },
     {
       "id": "236b75edd620",
@@ -2136,7 +2152,7 @@
       "early_counts": 0,
       "last_ts": 1787943395.0,
       "first_ts": 1781222722.0,
-      "rank": 133
+      "rank": 134
     },
     {
       "id": "7713abfa927e",
@@ -2152,7 +2168,7 @@
       "early_counts": 2,
       "last_ts": 1786200740.0,
       "first_ts": 1781292925.0,
-      "rank": 134
+      "rank": 135
     },
     {
       "id": "547556283acb",
@@ -2168,7 +2184,7 @@
       "early_counts": 0,
       "last_ts": 1788606013.0,
       "first_ts": 1780943086.0,
-      "rank": 135
+      "rank": 136
     },
     {
       "id": "43140b6a3d00",
@@ -2184,22 +2200,6 @@
       "early_counts": 0,
       "last_ts": 1786458982.0,
       "first_ts": 1781371137.0,
-      "rank": 136
-    },
-    {
-      "id": "a954e7a6ce61",
-      "name": "Andy",
-      "anon_phone": "+49 173 •••• 95",
-      "points": 42,
-      "pct": 0.11,
-      "last24h": 3,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 0,
-      "early_counts": 0,
-      "last_ts": 1798037778.0,
-      "first_ts": 1781198282.0,
       "rank": 137
     },
     {
@@ -22396,9 +22396,9 @@
       "8561b6020a64",
       "a5f77afeecc6",
       "c4fe31e13b5a",
+      "a954e7a6ce61",
       "df6424fbdeef",
       "aa0156afe213",
-      "a954e7a6ce61",
       "73a69bdc1f9e",
       "553637e3d2b4",
       "9bf6383c58eb",
@@ -22625,8 +22625,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "fb974dc80aff",
-      "name": "Johanna",
+      "id": "a954e7a6ce61",
+      "name": "Andy",
       "value": 1
     },
     "biggest_message": {
@@ -23653,8 +23653,8 @@
     },
     {
       "date": "2026-12-24",
-      "count": 42,
-      "total": 38321
+      "count": 43,
+      "total": 38322
     }
   ],
   "hour_histogram": [
@@ -23670,7 +23670,7 @@
     198,
     310,
     464,
-    693,
+    694,
     785,
     944,
     992,
@@ -23684,6 +23684,12 @@
     1982
   ],
   "recent": [
+    {
+      "n": 38322,
+      "id": "a954e7a6ce61",
+      "name": "Andy",
+      "ts": 1798111883.0
+    },
     {
       "n": 38321,
       "id": "fb974dc80aff",
@@ -23797,19 +23803,9 @@
       "id": "c4fe31e13b5a",
       "name": "Felix T.",
       "ts": 1798069123.0
-    },
-    {
-      "n": 38280,
-      "id": "8561b6020a64",
-      "name": "Daniel W.",
-      "ts": 1798068125.0
     }
   ],
   "speed_samples": [
-    [
-      1798104393,
-      38290
-    ],
     [
       1798105441,
       38313
@@ -23845,6 +23841,10 @@
     [
       1798111504,
       38321
+    ],
+    [
+      1798111883,
+      38322
     ]
   ]
 }
