@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T12:36:58.217266+00:00",
+  "generated_at": "2026-12-25T12:52:56.032469+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38442,
-  "progress_pct": 3.8442,
+  "current_count": 38444,
+  "progress_pct": 3.8444,
   "num_players": 1398,
-  "total_messages": 52755,
+  "total_messages": 52763,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798202195.0,
+  "last_count_ts": 1798203145.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -1243,6 +1243,22 @@
       "rank": 77
     },
     {
+      "id": "c03ae4e7c448",
+      "name": "Yannik",
+      "anon_phone": "+49 151 •••• 50",
+      "points": 76,
+      "pct": 0.2,
+      "last24h": 3,
+      "longest_streak": 2,
+      "assists_given": 1,
+      "assists_received": 0,
+      "night_counts": 3,
+      "early_counts": 0,
+      "last_ts": 1798203145.0,
+      "first_ts": 1782230703.0,
+      "rank": 78
+    },
+    {
       "id": "cdac8116e93e",
       "name": "Hännsn",
       "anon_phone": "+49 176 •••• 42",
@@ -1256,22 +1272,6 @@
       "early_counts": 0,
       "last_ts": 1794422816.0,
       "first_ts": 1781451292.0,
-      "rank": 78
-    },
-    {
-      "id": "c03ae4e7c448",
-      "name": "Yannik",
-      "anon_phone": "+49 151 •••• 50",
-      "points": 74,
-      "pct": 0.19,
-      "last24h": 1,
-      "longest_streak": 2,
-      "assists_given": 1,
-      "assists_received": 0,
-      "night_counts": 3,
-      "early_counts": 0,
-      "last_ts": 1798148502.0,
-      "first_ts": 1782230703.0,
       "rank": 79
     },
     {
@@ -22418,11 +22418,11 @@
       "db6d81e90b74",
       "8a6ad087f1ea",
       "ff8a86710b38",
+      "c03ae4e7c448",
       "9bf6383c58eb",
       "4460bcf9c79c",
       "88dc236346c4",
-      "06ef1dbdad22",
-      "a5f77afeecc6"
+      "06ef1dbdad22"
     ],
     "longest_streak": [
       {
@@ -22641,9 +22641,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "6c18c41e5d47",
-      "name": "Ecke",
-      "value": 1
+      "id": "c03ae4e7c448",
+      "name": "Yannik",
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23674,8 +23674,8 @@
     },
     {
       "date": "2026-12-25",
-      "count": 23,
-      "total": 38442
+      "count": 25,
+      "total": 38444
     }
   ],
   "hour_histogram": [
@@ -23692,7 +23692,7 @@
     311,
     468,
     702,
-    788,
+    790,
     951,
     997,
     1392,
@@ -23705,6 +23705,18 @@
     1988
   ],
   "recent": [
+    {
+      "n": 38444,
+      "id": "c03ae4e7c448",
+      "name": "Yannik",
+      "ts": 1798203145.0
+    },
+    {
+      "n": 38443,
+      "id": "c03ae4e7c448",
+      "name": "Yannik",
+      "ts": 1798203144.0
+    },
     {
       "n": 38442,
       "id": "6c18c41e5d47",
@@ -23812,25 +23824,9 @@
       "id": "9bf6383c58eb",
       "name": "Nico",
       "ts": 1798159183.0
-    },
-    {
-      "n": 38421,
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "ts": 1798158541.0
-    },
-    {
-      "n": 38420,
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "ts": 1798158502.0
     }
   ],
   "speed_samples": [
-    [
-      1798195632,
-      38433
-    ],
     [
       1798196017,
       38434
@@ -23866,6 +23862,14 @@
     [
       1798202195,
       38442
+    ],
+    [
+      1798203144,
+      38443
+    ],
+    [
+      1798203145,
+      38444
     ]
   ]
 }
