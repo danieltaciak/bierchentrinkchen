@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T20:07:25.887067+00:00",
+  "generated_at": "2026-12-25T20:12:12.626567+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38510,
-  "progress_pct": 3.851,
+  "current_count": 38511,
+  "progress_pct": 3.8511,
   "num_players": 1400,
-  "total_messages": 52889,
+  "total_messages": 52891,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798229224.0,
+  "last_count_ts": 1798229508.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -254,15 +254,15 @@
       "id": "764f33f39eb0",
       "name": "Maxi",
       "anon_phone": "+49 151 •••• 99",
-      "points": 234,
+      "points": 235,
       "pct": 0.61,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 2,
       "assists_given": 9,
       "assists_received": 12,
       "night_counts": 26,
       "early_counts": 4,
-      "last_ts": 1798136210.0,
+      "last_ts": 1798229508.0,
       "first_ts": 1781284254.0,
       "rank": 16
     },
@@ -22673,8 +22673,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
+      "id": "764f33f39eb0",
+      "name": "Maxi",
       "value": 1
     },
     "biggest_message": {
@@ -23706,8 +23706,8 @@
     },
     {
       "date": "2026-12-25",
-      "count": 91,
-      "total": 38510
+      "count": 92,
+      "total": 38511
     }
   ],
   "hour_histogram": [
@@ -23732,11 +23732,17 @@
     2539,
     3301,
     3800,
-    3691,
+    3692,
     2892,
     1988
   ],
   "recent": [
+    {
+      "n": 38511,
+      "id": "764f33f39eb0",
+      "name": "Maxi",
+      "ts": 1798229508.0
+    },
     {
       "n": 38510,
       "id": "8a6ad087f1ea",
@@ -23850,12 +23856,6 @@
       "id": "8c19ca275648",
       "name": "Henrik H.",
       "ts": 1798225559.0
-    },
-    {
-      "n": 38491,
-      "id": "4aa43deef3ce",
-      "name": "Tobi",
-      "ts": 1798225151.0
     }
   ],
   "speed_samples": [
@@ -23982,6 +23982,10 @@
     [
       1798229224,
       38510
+    ],
+    [
+      1798229508,
+      38511
     ]
   ]
 }
