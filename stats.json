@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T03:14:50.658293+00:00",
+  "generated_at": "2026-12-25T09:56:59.927311+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38428,
-  "progress_pct": 3.8428,
+  "current_count": 38429,
+  "progress_pct": 3.8429,
   "num_players": 1398,
-  "total_messages": 52727,
+  "total_messages": 52729,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798168474.0,
+  "last_count_ts": 1798192607.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -48,7 +48,7 @@
       "anon_phone": "+49 152 •••• 46",
       "points": 467,
       "pct": 1.22,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 6,
       "assists_given": 35,
       "assists_received": 15,
@@ -768,7 +768,7 @@
       "anon_phone": "+49 173 •••• 00",
       "points": 115,
       "pct": 0.3,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 6,
       "assists_given": 0,
       "assists_received": 0,
@@ -1360,7 +1360,7 @@
       "anon_phone": "+49 151 •••• 55",
       "points": 71,
       "pct": 0.18,
-      "last24h": 4,
+      "last24h": 3,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
@@ -1995,6 +1995,22 @@
       "rank": 124
     },
     {
+      "id": "a954e7a6ce61",
+      "name": "Andy",
+      "anon_phone": "+49 173 •••• 95",
+      "points": 46,
+      "pct": 0.12,
+      "last24h": 4,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 0,
+      "early_counts": 0,
+      "last_ts": 1798192607.0,
+      "first_ts": 1781198282.0,
+      "rank": 125
+    },
+    {
       "id": "521def43c8ab",
       "name": "josef",
       "anon_phone": "+49 176 •••• 88",
@@ -2008,7 +2024,7 @@
       "early_counts": 3,
       "last_ts": 1788340624.0,
       "first_ts": 1780951557.0,
-      "rank": 125
+      "rank": 126
     },
     {
       "id": "fb2fe35b5239",
@@ -2024,22 +2040,6 @@
       "early_counts": 1,
       "last_ts": 1796143888.0,
       "first_ts": 1789242148.0,
-      "rank": 126
-    },
-    {
-      "id": "a954e7a6ce61",
-      "name": "Andy",
-      "anon_phone": "+49 173 •••• 95",
-      "points": 45,
-      "pct": 0.12,
-      "last24h": 3,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 0,
-      "early_counts": 0,
-      "last_ts": 1798121289.0,
-      "first_ts": 1781198282.0,
       "rank": 127
     },
     {
@@ -5248,7 +5248,7 @@
       "anon_phone": "+49 176 •••• 04",
       "points": 19,
       "pct": 0.05,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 1,
       "assists_given": 0,
       "assists_received": 0,
@@ -22413,16 +22413,16 @@
       "29a1c5fbe7db",
       "f52c8ea2e6d2",
       "4d0b20d139e6",
-      "aa0156afe213",
       "8a6ad087f1ea",
-      "8561b6020a64",
       "a954e7a6ce61",
+      "8561b6020a64",
+      "aa0156afe213",
       "4460bcf9c79c",
       "db6d81e90b74",
       "9bf6383c58eb",
-      "6548cd1b6eae",
-      "7a2e949e25b3",
-      "88dc236346c4"
+      "88dc236346c4",
+      "06ef1dbdad22",
+      "a5f77afeecc6"
     ],
     "longest_streak": [
       {
@@ -22641,8 +22641,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "9bf6383c58eb",
-      "name": "Nico",
+      "id": "a954e7a6ce61",
+      "name": "Andy",
       "value": 1
     },
     "biggest_message": {
@@ -23674,8 +23674,8 @@
     },
     {
       "date": "2026-12-25",
-      "count": 9,
-      "total": 38428
+      "count": 10,
+      "total": 38429
     }
   ],
   "hour_histogram": [
@@ -23689,7 +23689,7 @@
     85,
     173,
     198,
-    310,
+    311,
     464,
     697,
     785,
@@ -23705,6 +23705,12 @@
     1988
   ],
   "recent": [
+    {
+      "n": 38429,
+      "id": "a954e7a6ce61",
+      "name": "Andy",
+      "ts": 1798192607.0
+    },
     {
       "n": 38428,
       "id": "9bf6383c58eb",
@@ -23818,26 +23824,12 @@
       "id": "4d0b20d139e6",
       "name": "Markus",
       "ts": 1798148412.0
-    },
-    {
-      "n": 38401,
-      "id": "4198299b819b",
-      "name": "Moser",
-      "ts": 1798147955.0
     }
   ],
   "speed_samples": [
     [
-      1798164523,
-      38424
-    ],
-    [
-      1798165224,
-      38427
-    ],
-    [
-      1798168474,
-      38428
+      1798192607,
+      38429
     ]
   ]
 }
