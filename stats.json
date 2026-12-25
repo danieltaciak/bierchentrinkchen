@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T19:39:26.345123+00:00",
+  "generated_at": "2026-12-25T19:42:02.058355+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38503,
-  "progress_pct": 3.8503,
+  "current_count": 38504,
+  "progress_pct": 3.8504,
   "num_players": 1400,
-  "total_messages": 52879,
+  "total_messages": 52880,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798227552.0,
+  "last_count_ts": 1798227709.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -334,15 +334,15 @@
       "id": "2e95be7bb9ea",
       "name": "Luis",
       "anon_phone": "+49 152 •••• 13",
-      "points": 208,
+      "points": 209,
       "pct": 0.54,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 7,
       "early_counts": 2,
-      "last_ts": 1798130505.0,
+      "last_ts": 1798227709.0,
       "first_ts": 1781200389.0,
       "rank": 21
     },
@@ -22673,8 +22673,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
+      "id": "2e95be7bb9ea",
+      "name": "Luis",
       "value": 1
     },
     "biggest_message": {
@@ -23706,8 +23706,8 @@
     },
     {
       "date": "2026-12-25",
-      "count": 84,
-      "total": 38503
+      "count": 85,
+      "total": 38504
     }
   ],
   "hour_histogram": [
@@ -23731,12 +23731,18 @@
     1889,
     2539,
     3301,
-    3798,
+    3799,
     3686,
     2892,
     1988
   ],
   "recent": [
+    {
+      "n": 38504,
+      "id": "2e95be7bb9ea",
+      "name": "Luis",
+      "ts": 1798227709.0
+    },
     {
       "n": 38503,
       "id": "8a6ad087f1ea",
@@ -23850,12 +23856,6 @@
       "id": "8a6ad087f1ea",
       "name": "ich H.",
       "ts": 1798223936.0
-    },
-    {
-      "n": 38484,
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "ts": 1798223892.0
     }
   ],
   "speed_samples": [
@@ -23962,6 +23962,10 @@
     [
       1798227552,
       38503
+    ],
+    [
+      1798227709,
+      38504
     ]
   ]
 }
