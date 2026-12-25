@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T22:01:18.710107+00:00",
+  "generated_at": "2026-12-25T22:02:19.393937+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38545,
-  "progress_pct": 3.8545,
+  "current_count": 38546,
+  "progress_pct": 3.8546,
   "num_players": 1401,
-  "total_messages": 52950,
+  "total_messages": 52951,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798236061.0,
+  "last_count_ts": 1798236118.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -1531,6 +1531,22 @@
       "rank": 95
     },
     {
+      "id": "2e70915ef43b",
+      "name": "Toni",
+      "anon_phone": "+49 173 •••• 00",
+      "points": 64,
+      "pct": 0.17,
+      "last24h": 3,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 5,
+      "early_counts": 2,
+      "last_ts": 1798236118.0,
+      "first_ts": 1781362641.0,
+      "rank": 96
+    },
+    {
       "id": "4b68beda9a45",
       "name": "Felix S.",
       "anon_phone": "+49 175 •••• 21",
@@ -1544,22 +1560,6 @@
       "early_counts": 1,
       "last_ts": 1786733866.0,
       "first_ts": 1781894983.0,
-      "rank": 96
-    },
-    {
-      "id": "2e70915ef43b",
-      "name": "Toni",
-      "anon_phone": "+49 173 •••• 00",
-      "points": 63,
-      "pct": 0.16,
-      "last24h": 2,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 5,
-      "early_counts": 2,
-      "last_ts": 1798233555.0,
-      "first_ts": 1781362641.0,
       "rank": 97
     },
     {
@@ -22689,9 +22689,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "f9de38e24098",
-      "name": "Niklas",
-      "value": 2
+      "id": "2e70915ef43b",
+      "name": "Toni",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23722,8 +23722,8 @@
     },
     {
       "date": "2026-12-25",
-      "count": 126,
-      "total": 38545
+      "count": 127,
+      "total": 38546
     }
   ],
   "hour_histogram": [
@@ -23750,9 +23750,15 @@
     3800,
     3701,
     2915,
-    1990
+    1991
   ],
   "recent": [
+    {
+      "n": 38546,
+      "id": "2e70915ef43b",
+      "name": "Toni",
+      "ts": 1798236118.0
+    },
     {
       "n": 38545,
       "id": "f9de38e24098",
@@ -23866,12 +23872,6 @@
       "id": "2e70915ef43b",
       "name": "Toni",
       "ts": 1798233555.0
-    },
-    {
-      "n": 38526,
-      "id": "9bf6383c58eb",
-      "name": "Nico",
-      "ts": 1798233439.0
     }
   ],
   "speed_samples": [
@@ -24026,6 +24026,10 @@
     [
       1798236061,
       38545
+    ],
+    [
+      1798236118,
+      38546
     ]
   ]
 }
