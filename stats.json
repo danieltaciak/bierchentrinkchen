@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T18:07:09.119913+00:00",
+  "generated_at": "2026-12-26T18:10:53.701827+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38608,
-  "progress_pct": 3.8608,
+  "current_count": 38609,
+  "progress_pct": 3.8609,
   "num_players": 1403,
-  "total_messages": 53058,
+  "total_messages": 53060,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798308412.0,
+  "last_count_ts": 1798308628.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -238,15 +238,15 @@
       "id": "553637e3d2b4",
       "name": "Linus K.",
       "anon_phone": "+49 176 •••• 96",
-      "points": 242,
+      "points": 243,
       "pct": 0.63,
-      "last24h": 2,
+      "last24h": 3,
       "longest_streak": 5,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 34,
       "early_counts": 0,
-      "last_ts": 1798300300.0,
+      "last_ts": 1798308628.0,
       "first_ts": 1782747846.0,
       "rank": 15
     },
@@ -22721,8 +22721,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "ff2a05453c6a",
-      "name": "Tobi",
+      "id": "553637e3d2b4",
+      "name": "Linus K.",
       "value": 1
     },
     "biggest_message": {
@@ -23759,8 +23759,8 @@
     },
     {
       "date": "2026-12-26",
-      "count": 49,
-      "total": 38608
+      "count": 50,
+      "total": 38609
     }
   ],
   "hour_histogram": [
@@ -23783,13 +23783,19 @@
     1409,
     1896,
     2545,
-    3303,
+    3304,
     3800,
     3701,
     2915,
     2004
   ],
   "recent": [
+    {
+      "n": 38609,
+      "id": "553637e3d2b4",
+      "name": "Linus K.",
+      "ts": 1798308628.0
+    },
     {
       "n": 38608,
       "id": "ff2a05453c6a",
@@ -23903,12 +23909,6 @@
       "id": "58413db8c2ff",
       "name": "Johannes B.",
       "ts": 1798299319.0
-    },
-    {
-      "n": 38587,
-      "id": "7c13ca02dd73",
-      "name": "Robert",
-      "ts": 1798299116.0
     }
   ],
   "speed_samples": [
@@ -23971,6 +23971,10 @@
     [
       1798308412,
       38608
+    ],
+    [
+      1798308628,
+      38609
     ]
   ]
 }
