@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T21:15:39.587256+00:00",
+  "generated_at": "2026-12-26T21:20:31.162958+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38634,
-  "progress_pct": 3.8634,
+  "current_count": 38638,
+  "progress_pct": 3.8638,
   "num_players": 1403,
-  "total_messages": 53099,
+  "total_messages": 53100,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798319716.0,
+  "last_count_ts": 1798320012.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -32,7 +32,7 @@
       "anon_phone": "+49 160 •••• 36",
       "points": 681,
       "pct": 1.76,
-      "last24h": 3,
+      "last24h": 2,
       "longest_streak": 5,
       "assists_given": 2,
       "assists_received": 2,
@@ -272,7 +272,7 @@
       "anon_phone": "+49 152 •••• 84",
       "points": 234,
       "pct": 0.61,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 4,
       "assists_given": 17,
       "assists_received": 15,
@@ -363,6 +363,22 @@
       "rank": 22
     },
     {
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "anon_phone": "+49 157 •••• 67",
+      "points": 206,
+      "pct": 0.53,
+      "last24h": 3,
+      "longest_streak": 6,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 11,
+      "early_counts": 0,
+      "last_ts": 1798320012.0,
+      "first_ts": 1781390565.0,
+      "rank": 23
+    },
+    {
       "id": "115bd3930d45",
       "name": "Fabi",
       "anon_phone": "+49 175 •••• 16",
@@ -376,22 +392,6 @@
       "early_counts": 5,
       "last_ts": 1786744365.0,
       "first_ts": 1781896196.0,
-      "rank": 23
-    },
-    {
-      "id": "ff8a86710b38",
-      "name": "TK",
-      "anon_phone": "+49 157 •••• 67",
-      "points": 204,
-      "pct": 0.53,
-      "last24h": 1,
-      "longest_streak": 6,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 11,
-      "early_counts": 0,
-      "last_ts": 1798289237.0,
-      "first_ts": 1781390565.0,
       "rank": 24
     },
     {
@@ -1472,7 +1472,7 @@
       "anon_phone": "+49 173 •••• 00",
       "points": 67,
       "pct": 0.17,
-      "last24h": 5,
+      "last24h": 4,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
@@ -22483,24 +22483,24 @@
       "74c46f04e647",
       "2e95be7bb9ea",
       "5f45182377dd",
-      "115bd3930d45",
       "ff8a86710b38",
+      "115bd3930d45",
       "c4fe31e13b5a"
     ],
     "last_24h": [
       "06ef1dbdad22",
       "752e318e6854",
-      "2e70915ef43b",
       "8a6ad087f1ea",
       "b4c5dace35d9",
       "6c18c41e5d47",
+      "2e70915ef43b",
       "29a1c5fbe7db",
       "f0c3051379f9",
-      "9bf6383c58eb",
       "254befc24813",
       "632ab0078657",
       "73a69bdc1f9e",
       "7a2e949e25b3",
+      "ff8a86710b38",
       "a954e7a6ce61",
       "553637e3d2b4"
     ],
@@ -22721,9 +22721,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "29a1c5fbe7db",
-      "name": "Tanja🌺",
-      "value": 1
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23759,8 +23759,8 @@
     },
     {
       "date": "2026-12-26",
-      "count": 75,
-      "total": 38634
+      "count": 79,
+      "total": 38638
     }
   ],
   "hour_histogram": [
@@ -23786,10 +23786,22 @@
     3312,
     3803,
     3709,
-    2920,
+    2922,
     2004
   ],
   "recent": [
+    {
+      "n": 38638,
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "ts": 1798320012.0
+    },
+    {
+      "n": 38637,
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "ts": 1798320012.0
+    },
     {
       "n": 38634,
       "id": "29a1c5fbe7db",
@@ -23897,18 +23909,6 @@
       "id": "f0c3051379f9",
       "name": "raphi",
       "ts": 1798311319.0
-    },
-    {
-      "n": 38616,
-      "id": "f0c3051379f9",
-      "name": "raphi",
-      "ts": 1798311318.0
-    },
-    {
-      "n": 38615,
-      "id": "7a2e949e25b3",
-      "name": "Johnny",
-      "ts": 1798310633.0
     }
   ],
   "speed_samples": [
@@ -23975,6 +23975,14 @@
     [
       1798319716,
       38634
+    ],
+    [
+      1798320012,
+      38637
+    ],
+    [
+      1798320012,
+      38638
     ]
   ]
 }
