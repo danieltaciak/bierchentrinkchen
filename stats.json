@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T09:59:35.487026+00:00",
+  "generated_at": "2026-12-26T10:50:38.521763+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38568,
-  "progress_pct": 3.8568,
+  "current_count": 38569,
+  "progress_pct": 3.8569,
   "num_players": 1401,
-  "total_messages": 52989,
+  "total_messages": 52992,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798279159.0,
+  "last_count_ts": 1798282224.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -462,15 +462,15 @@
       "id": "a84987d66bdc",
       "name": "Fincenths",
       "anon_phone": "+49 151 •••• 82",
-      "points": 171,
-      "pct": 0.44,
-      "last24h": 0,
+      "points": 172,
+      "pct": 0.45,
+      "last24h": 1,
       "longest_streak": 5,
       "assists_given": 10,
       "assists_received": 7,
       "night_counts": 8,
       "early_counts": 1,
-      "last_ts": 1797701391.0,
+      "last_ts": 1798282224.0,
       "first_ts": 1781197357.0,
       "rank": 29
     },
@@ -2880,7 +2880,7 @@
       "anon_phone": "+49 170 •••• 55",
       "points": 34,
       "pct": 0.09,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 1,
       "assists_given": 0,
       "assists_received": 0,
@@ -4384,7 +4384,7 @@
       "anon_phone": "+49 157 •••• 82",
       "points": 23,
       "pct": 0.06,
-      "last24h": 4,
+      "last24h": 2,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
@@ -22462,7 +22462,6 @@
       "c03ae4e7c448",
       "2e70915ef43b",
       "29a1c5fbe7db",
-      "f9de38e24098",
       "8561b6020a64",
       "6c18c41e5d47",
       "8c19ca275648",
@@ -22470,7 +22469,8 @@
       "06ef1dbdad22",
       "a954e7a6ce61",
       "752e318e6854",
-      "9402191cc685"
+      "9402191cc685",
+      "a5f77afeecc6"
     ],
     "longest_streak": [
       {
@@ -22689,9 +22689,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "7a2e949e25b3",
-      "name": "Johnny",
-      "value": 2
+      "id": "a84987d66bdc",
+      "name": "Fincenths",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23727,8 +23727,8 @@
     },
     {
       "date": "2026-12-26",
-      "count": 9,
-      "total": 38568
+      "count": 10,
+      "total": 38569
     }
   ],
   "hour_histogram": [
@@ -23743,7 +23743,7 @@
     173,
     198,
     313,
-    468,
+    469,
     702,
     791,
     959,
@@ -23758,6 +23758,12 @@
     2004
   ],
   "recent": [
+    {
+      "n": 38569,
+      "id": "a84987d66bdc",
+      "name": "Fincenths",
+      "ts": 1798282224.0
+    },
     {
       "n": 38568,
       "id": "7a2e949e25b3",
@@ -23871,12 +23877,6 @@
       "id": "8c19ca275648",
       "name": "Henrik H.",
       "ts": 1798236948.0
-    },
-    {
-      "n": 38548,
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "ts": 1798236659.0
     }
   ],
   "speed_samples": [
@@ -23887,6 +23887,10 @@
     [
       1798279159,
       38568
+    ],
+    [
+      1798282224,
+      38569
     ]
   ]
 }
