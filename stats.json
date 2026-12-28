@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T00:06:31.908039+00:00",
+  "generated_at": "2026-12-28T00:12:57.191321+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38718,
-  "progress_pct": 3.8718,
+  "current_count": 38719,
+  "progress_pct": 3.8719,
   "num_players": 1403,
-  "total_messages": 53213,
+  "total_messages": 53215,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798416364.0,
+  "last_count_ts": 1798416755.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -46,15 +46,15 @@
       "id": "7a2e949e25b3",
       "name": "Johnny",
       "anon_phone": "+49 152 •••• 46",
-      "points": 472,
+      "points": 473,
       "pct": 1.22,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 6,
       "assists_given": 35,
       "assists_received": 15,
-      "night_counts": 55,
+      "night_counts": 56,
       "early_counts": 5,
-      "last_ts": 1798378857.0,
+      "last_ts": 1798416755.0,
       "first_ts": 1781196449.0,
       "rank": 3
     },
@@ -304,7 +304,7 @@
       "anon_phone": "+49 157 •••• 67",
       "points": 219,
       "pct": 0.57,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 6,
       "assists_given": 0,
       "assists_received": 0,
@@ -22495,9 +22495,9 @@
       "642fea6fd359",
       "b4c5dace35d9",
       "e0eeeafbeb46",
-      "ff8a86710b38",
       "553637e3d2b4",
       "db2804e5be32",
+      "7a2e949e25b3",
       "3ce6f8806201",
       "73a69bdc1f9e",
       "df6424fbdeef",
@@ -22637,7 +22637,7 @@
       {
         "id": "7a2e949e25b3",
         "name": "Johnny",
-        "value": 55
+        "value": 56
       },
       {
         "id": "115bd3930d45",
@@ -22721,8 +22721,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "e3bf5719b998",
-      "name": "WastlSepp",
+      "id": "7a2e949e25b3",
+      "name": "Johnny",
       "value": 1
     },
     "biggest_message": {
@@ -23769,13 +23769,13 @@
     },
     {
       "date": "2026-12-28",
-      "count": 1,
-      "total": 38718
+      "count": 2,
+      "total": 38719
     }
   ],
   "hour_histogram": [
     1175,
-    701,
+    702,
     371,
     258,
     115,
@@ -23800,6 +23800,12 @@
     2011
   ],
   "recent": [
+    {
+      "n": 38719,
+      "id": "7a2e949e25b3",
+      "name": "Johnny",
+      "ts": 1798416755.0
+    },
     {
       "n": 38718,
       "id": "e3bf5719b998",
@@ -23913,18 +23919,16 @@
       "id": "09c07f101695",
       "name": "Annika",
       "ts": 1798393836.0
-    },
-    {
-      "n": 38699,
-      "id": "7e26820c799b",
-      "name": "Fabian",
-      "ts": 1798393667.0
     }
   ],
   "speed_samples": [
     [
       1798416364,
       38718
+    ],
+    [
+      1798416755,
+      38719
     ]
   ]
 }
