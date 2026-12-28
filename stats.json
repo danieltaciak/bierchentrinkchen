@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T12:00:59.216899+00:00",
+  "generated_at": "2026-12-28T12:26:21.889558+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38729,
-  "progress_pct": 3.8729,
+  "current_count": 38730,
+  "progress_pct": 3.873,
   "num_players": 1403,
-  "total_messages": 53229,
+  "total_messages": 53230,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798459228.0,
+  "last_count_ts": 1798460766.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -32,7 +32,7 @@
       "anon_phone": "+49 160 •••• 36",
       "points": 682,
       "pct": 1.76,
-      "last24h": 1,
+      "last24h": 0,
       "longest_streak": 5,
       "assists_given": 2,
       "assists_received": 2,
@@ -3339,6 +3339,22 @@
       "rank": 208
     },
     {
+      "id": "752e318e6854",
+      "name": "Basti",
+      "anon_phone": "+49 175 •••• 19",
+      "points": 30,
+      "pct": 0.08,
+      "last24h": 6,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 1,
+      "early_counts": 3,
+      "last_ts": 1798460766.0,
+      "first_ts": 1781809376.0,
+      "rank": 209
+    },
+    {
       "id": "bf389eac8a69",
       "name": "Bastian K.",
       "anon_phone": "+49 151 •••• 33",
@@ -3352,7 +3368,7 @@
       "early_counts": 1,
       "last_ts": 1782582653.0,
       "first_ts": 1782245474.0,
-      "rank": 209
+      "rank": 210
     },
     {
       "id": "c9eb9d0c0725",
@@ -3368,7 +3384,7 @@
       "early_counts": 0,
       "last_ts": 1789805424.0,
       "first_ts": 1781115751.0,
-      "rank": 210
+      "rank": 211
     },
     {
       "id": "858a46884967",
@@ -3384,7 +3400,7 @@
       "early_counts": 0,
       "last_ts": 1787514573.0,
       "first_ts": 1781031546.0,
-      "rank": 211
+      "rank": 212
     },
     {
       "id": "7edc788364aa",
@@ -3400,7 +3416,7 @@
       "early_counts": 2,
       "last_ts": 1796518372.0,
       "first_ts": 1782760754.0,
-      "rank": 212
+      "rank": 213
     },
     {
       "id": "5eb334258084",
@@ -3416,7 +3432,7 @@
       "early_counts": 1,
       "last_ts": 1786281741.0,
       "first_ts": 1783366927.0,
-      "rank": 213
+      "rank": 214
     },
     {
       "id": "58bf82e69af8",
@@ -3432,22 +3448,6 @@
       "early_counts": 0,
       "last_ts": 1796170063.0,
       "first_ts": 1789074402.0,
-      "rank": 214
-    },
-    {
-      "id": "752e318e6854",
-      "name": "Basti",
-      "anon_phone": "+49 175 •••• 19",
-      "points": 29,
-      "pct": 0.07,
-      "last24h": 5,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 1,
-      "early_counts": 3,
-      "last_ts": 1798454674.0,
-      "first_ts": 1781809376.0,
       "rank": 215
     },
     {
@@ -22488,8 +22488,8 @@
       "c4fe31e13b5a"
     ],
     "last_24h": [
-      "a954e7a6ce61",
       "752e318e6854",
+      "a954e7a6ce61",
       "632ab0078657",
       "a5f77afeecc6",
       "3ce6f8806201",
@@ -22721,9 +22721,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8d791dd5d387",
-      "name": "Pascal",
-      "value": 2
+      "id": "752e318e6854",
+      "name": "Basti",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23769,8 +23769,8 @@
     },
     {
       "date": "2026-12-28",
-      "count": 12,
-      "total": 38729
+      "count": 13,
+      "total": 38730
     }
   ],
   "hour_histogram": [
@@ -23787,7 +23787,7 @@
     314,
     475,
     708,
-    796,
+    797,
     965,
     1014,
     1415,
@@ -23800,6 +23800,12 @@
     2011
   ],
   "recent": [
+    {
+      "n": 38730,
+      "id": "752e318e6854",
+      "name": "Basti",
+      "ts": 1798460766.0
+    },
     {
       "n": 38729,
       "id": "8d791dd5d387",
@@ -23913,12 +23919,6 @@
       "id": "e0eeeafbeb46",
       "name": "Markus W.",
       "ts": 1798403148.0
-    },
-    {
-      "n": 38710,
-      "id": "b4c5dace35d9",
-      "name": "Crazy #.",
-      "ts": 1798403039.0
     }
   ],
   "speed_samples": [
@@ -23941,6 +23941,10 @@
     [
       1798459228,
       38729
+    ],
+    [
+      1798460766,
+      38730
     ]
   ]
 }
