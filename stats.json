@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T14:20:55.886832+00:00",
+  "generated_at": "2026-12-28T14:50:05.642769+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38739,
-  "progress_pct": 3.8739,
+  "current_count": 38740,
+  "progress_pct": 3.874,
   "num_players": 1403,
-  "total_messages": 53240,
+  "total_messages": 53241,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798467635.0,
+  "last_count_ts": 1798469394.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -1616,7 +1616,7 @@
       "anon_phone": "+49 173 •••• 95",
       "points": 61,
       "pct": 0.16,
-      "last24h": 5,
+      "last24h": 4,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
@@ -3243,6 +3243,22 @@
       "rank": 202
     },
     {
+      "id": "752e318e6854",
+      "name": "Basti",
+      "anon_phone": "+49 175 •••• 19",
+      "points": 31,
+      "pct": 0.08,
+      "last24h": 7,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 1,
+      "early_counts": 3,
+      "last_ts": 1798469394.0,
+      "first_ts": 1781809376.0,
+      "rank": 203
+    },
+    {
       "id": "67e0cf6d00cd",
       "name": "David S.",
       "anon_phone": "+49 162 •••• 26",
@@ -3256,7 +3272,7 @@
       "early_counts": 0,
       "last_ts": 1785702517.0,
       "first_ts": 1781981172.0,
-      "rank": 203
+      "rank": 204
     },
     {
       "id": "38ce79a459de",
@@ -3272,7 +3288,7 @@
       "early_counts": 2,
       "last_ts": 1798198105.0,
       "first_ts": 1781373376.0,
-      "rank": 204
+      "rank": 205
     },
     {
       "id": "4743c0a929a2",
@@ -3288,7 +3304,7 @@
       "early_counts": 2,
       "last_ts": 1791393114.0,
       "first_ts": 1782297905.0,
-      "rank": 205
+      "rank": 206
     },
     {
       "id": "7c13ca02dd73",
@@ -3304,7 +3320,7 @@
       "early_counts": 0,
       "last_ts": 1798302587.0,
       "first_ts": 1781460858.0,
-      "rank": 206
+      "rank": 207
     },
     {
       "id": "e0fc4724f6c2",
@@ -3320,7 +3336,7 @@
       "early_counts": 0,
       "last_ts": 1782772536.0,
       "first_ts": 1781903831.0,
-      "rank": 207
+      "rank": 208
     },
     {
       "id": "71b7ccbb82a6",
@@ -3336,22 +3352,6 @@
       "early_counts": 0,
       "last_ts": 1781817676.0,
       "first_ts": 1781110892.0,
-      "rank": 208
-    },
-    {
-      "id": "752e318e6854",
-      "name": "Basti",
-      "anon_phone": "+49 175 •••• 19",
-      "points": 30,
-      "pct": 0.08,
-      "last24h": 6,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 1,
-      "early_counts": 3,
-      "last_ts": 1798460766.0,
-      "first_ts": 1781809376.0,
       "rank": 209
     },
     {
@@ -22721,8 +22721,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8c19ca275648",
-      "name": "Henrik H.",
+      "id": "752e318e6854",
+      "name": "Basti",
       "value": 1
     },
     "biggest_message": {
@@ -23769,8 +23769,8 @@
     },
     {
       "date": "2026-12-28",
-      "count": 22,
-      "total": 38739
+      "count": 23,
+      "total": 38740
     }
   ],
   "hour_histogram": [
@@ -23789,7 +23789,7 @@
     708,
     800,
     968,
-    1017,
+    1018,
     1415,
     1902,
     2554,
@@ -23800,6 +23800,12 @@
     2011
   ],
   "recent": [
+    {
+      "n": 38740,
+      "id": "752e318e6854",
+      "name": "Basti",
+      "ts": 1798469394.0
+    },
     {
       "n": 38739,
       "id": "8c19ca275648",
@@ -23913,27 +23919,9 @@
       "id": "3ce6f8806201",
       "name": "Simon S.",
       "ts": 1798418228.0
-    },
-    {
-      "n": 38720,
-      "id": "ffffb6c4106a",
-      "name": "Samu",
-      "ts": 1798417120.0
     }
   ],
   "speed_samples": [
-    [
-      1798460766,
-      38730
-    ],
-    [
-      1798460812,
-      38731
-    ],
-    [
-      1798461982,
-      38732
-    ],
     [
       1798462757,
       38733
@@ -23961,6 +23949,10 @@
     [
       1798467635,
       38739
+    ],
+    [
+      1798469394,
+      38740
     ]
   ]
 }
