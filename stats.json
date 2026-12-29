@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T19:25:35.803440+00:00",
+  "generated_at": "2026-12-29T19:32:20.279328+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38845,
-  "progress_pct": 3.8845,
+  "current_count": 38846,
+  "progress_pct": 3.8846,
   "num_players": 1404,
-  "total_messages": 53415,
+  "total_messages": 53417,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798572315.0,
+  "last_count_ts": 1798572726.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -558,15 +558,15 @@
       "id": "4cf6b703c434",
       "name": "Tom H.",
       "anon_phone": "+49 151 •••• 05",
-      "points": 152,
+      "points": 153,
       "pct": 0.39,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 5,
       "assists_given": 8,
       "assists_received": 8,
       "night_counts": 5,
       "early_counts": 5,
-      "last_ts": 1798484733.0,
+      "last_ts": 1798572726.0,
       "first_ts": 1781375272.0,
       "rank": 35
     },
@@ -22737,8 +22737,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "7b758a066b60",
-      "name": "Sebastian",
+      "id": "4cf6b703c434",
+      "name": "Tom H.",
       "value": 1
     },
     "biggest_message": {
@@ -23790,8 +23790,8 @@
     },
     {
       "date": "2026-12-29",
-      "count": 60,
-      "total": 38845
+      "count": 61,
+      "total": 38846
     }
   ],
   "hour_histogram": [
@@ -23815,12 +23815,18 @@
     1907,
     2569,
     3335,
-    3815,
+    3816,
     3726,
     2931,
     2014
   ],
   "recent": [
+    {
+      "n": 38846,
+      "id": "4cf6b703c434",
+      "name": "Tom H.",
+      "ts": 1798572726.0
+    },
     {
       "n": 38845,
       "id": "7b758a066b60",
@@ -23934,19 +23940,9 @@
       "id": "e3bf5719b998",
       "name": "WastlSepp",
       "ts": 1798566171.0
-    },
-    {
-      "n": 38825,
-      "id": "47705cdd2b2d",
-      "name": "Timo",
-      "ts": 1798565593.0
     }
   ],
   "speed_samples": [
-    [
-      1798565366,
-      38824
-    ],
     [
       1798565593,
       38825
@@ -24026,6 +24022,10 @@
     [
       1798572315,
       38845
+    ],
+    [
+      1798572726,
+      38846
     ]
   ]
 }
