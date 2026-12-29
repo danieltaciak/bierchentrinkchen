@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T18:15:48.239031+00:00",
+  "generated_at": "2026-12-29T18:24:15.484188+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38830,
-  "progress_pct": 3.883,
+  "current_count": 38831,
+  "progress_pct": 3.8831,
   "num_players": 1403,
-  "total_messages": 53387,
+  "total_messages": 53389,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798568124.0,
+  "last_count_ts": 1798568633.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -510,15 +510,15 @@
       "id": "8c19ca275648",
       "name": "Henrik H.",
       "anon_phone": "+49 151 •••• 72",
-      "points": 158,
+      "points": 159,
       "pct": 0.41,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 7,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 6,
       "early_counts": 0,
-      "last_ts": 1798467635.0,
+      "last_ts": 1798568633.0,
       "first_ts": 1782321593.0,
       "rank": 32
     },
@@ -22721,8 +22721,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
+      "id": "8c19ca275648",
+      "name": "Henrik H.",
       "value": 1
     },
     "biggest_message": {
@@ -23774,8 +23774,8 @@
     },
     {
       "date": "2026-12-29",
-      "count": 45,
-      "total": 38830
+      "count": 46,
+      "total": 38831
     }
   ],
   "hour_histogram": [
@@ -23798,13 +23798,19 @@
     1425,
     1907,
     2569,
-    3324,
+    3325,
     3812,
     3726,
     2931,
     2014
   ],
   "recent": [
+    {
+      "n": 38831,
+      "id": "8c19ca275648",
+      "name": "Henrik H.",
+      "ts": 1798568633.0
+    },
     {
       "n": 38830,
       "id": "8a6ad087f1ea",
@@ -23918,19 +23924,9 @@
       "id": "8a6ad087f1ea",
       "name": "ich H.",
       "ts": 1798558495.0
-    },
-    {
-      "n": 38811,
-      "id": "7a2e949e25b3",
-      "name": "Johnny",
-      "ts": 1798557556.0
     }
   ],
   "speed_samples": [
-    [
-      1798561261,
-      38814
-    ],
     [
       1798561749,
       38815
@@ -23994,6 +23990,10 @@
     [
       1798568124,
       38830
+    ],
+    [
+      1798568633,
+      38831
     ]
   ]
 }
