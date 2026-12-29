@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T18:48:20.086525+00:00",
+  "generated_at": "2026-12-29T18:55:50.188336+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38840,
-  "progress_pct": 3.884,
+  "current_count": 38841,
+  "progress_pct": 3.8841,
   "num_players": 1404,
-  "total_messages": 53407,
+  "total_messages": 53409,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798570076.0,
+  "last_count_ts": 1798570532.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -366,15 +366,15 @@
       "id": "5f45182377dd",
       "name": "Helle",
       "anon_phone": "+49 175 •••• 10",
-      "points": 209,
+      "points": 210,
       "pct": 0.54,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 1,
       "early_counts": 2,
-      "last_ts": 1798556188.0,
+      "last_ts": 1798570532.0,
       "first_ts": 1784649623.0,
       "rank": 23
     },
@@ -22737,8 +22737,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "db2804e5be32",
-      "name": "Marius K.",
+      "id": "5f45182377dd",
+      "name": "Helle",
       "value": 1
     },
     "biggest_message": {
@@ -23790,8 +23790,8 @@
     },
     {
       "date": "2026-12-29",
-      "count": 55,
-      "total": 38840
+      "count": 56,
+      "total": 38841
     }
   ],
   "hour_histogram": [
@@ -23814,13 +23814,19 @@
     1425,
     1907,
     2569,
-    3333,
+    3334,
     3812,
     3726,
     2931,
     2014
   ],
   "recent": [
+    {
+      "n": 38841,
+      "id": "5f45182377dd",
+      "name": "Helle",
+      "ts": 1798570532.0
+    },
     {
       "n": 38840,
       "id": "db2804e5be32",
@@ -23934,19 +23940,9 @@
       "id": "db6d81e90b74",
       "name": "Dominik H.",
       "ts": 1798564644.0
-    },
-    {
-      "n": 38820,
-      "id": "db6d81e90b74",
-      "name": "Dominik H.",
-      "ts": 1798564644.0
     }
   ],
   "speed_samples": [
-    [
-      1798563329,
-      38816
-    ],
     [
       1798564527,
       38817
@@ -24038,6 +24034,10 @@
     [
       1798570076,
       38840
+    ],
+    [
+      1798570532,
+      38841
     ]
   ]
 }
