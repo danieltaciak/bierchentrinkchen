@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T19:32:50.157427+00:00",
+  "generated_at": "2026-12-29T19:33:28.095641+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38847,
-  "progress_pct": 3.8847,
+  "current_count": 38848,
+  "progress_pct": 3.8848,
   "num_players": 1404,
-  "total_messages": 53418,
+  "total_messages": 53420,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798572751.0,
+  "last_count_ts": 1798572792.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -46,15 +46,15 @@
       "id": "7a2e949e25b3",
       "name": "Johnny",
       "anon_phone": "+49 152 •••• 46",
-      "points": 475,
-      "pct": 1.22,
-      "last24h": 1,
+      "points": 476,
+      "pct": 1.23,
+      "last24h": 2,
       "longest_streak": 6,
       "assists_given": 35,
       "assists_received": 15,
       "night_counts": 56,
       "early_counts": 5,
-      "last_ts": 1798557556.0,
+      "last_ts": 1798572792.0,
       "first_ts": 1781196449.0,
       "rank": 3
     },
@@ -22737,8 +22737,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "a76e132d3db3",
-      "name": "Florian M.",
+      "id": "7a2e949e25b3",
+      "name": "Johnny",
       "value": 1
     },
     "biggest_message": {
@@ -23790,8 +23790,8 @@
     },
     {
       "date": "2026-12-29",
-      "count": 62,
-      "total": 38847
+      "count": 63,
+      "total": 38848
     }
   ],
   "hour_histogram": [
@@ -23815,12 +23815,18 @@
     1907,
     2569,
     3335,
-    3817,
+    3818,
     3726,
     2931,
     2014
   ],
   "recent": [
+    {
+      "n": 38848,
+      "id": "7a2e949e25b3",
+      "name": "Johnny",
+      "ts": 1798572792.0
+    },
     {
       "n": 38847,
       "id": "a76e132d3db3",
@@ -23934,12 +23940,6 @@
       "id": "e1682a59e246",
       "name": "Fabiii",
       "ts": 1798566699.0
-    },
-    {
-      "n": 38827,
-      "id": "3ce6f8806201",
-      "name": "Simon S.",
-      "ts": 1798566176.0
     }
   ],
   "speed_samples": [
@@ -24030,6 +24030,10 @@
     [
       1798572751,
       38847
+    ],
+    [
+      1798572792,
+      38848
     ]
   ]
 }
