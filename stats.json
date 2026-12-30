@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T20:29:18.315243+00:00",
+  "generated_at": "2026-12-30T20:33:41.078747+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38952,
-  "progress_pct": 3.8952,
+  "current_count": 38954,
+  "progress_pct": 3.8954,
   "num_players": 1404,
-  "total_messages": 53579,
+  "total_messages": 53581,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798662535.0,
+  "last_count_ts": 1798662799.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -1035,6 +1035,22 @@
       "rank": 64
     },
     {
+      "id": "d6c5978b929b",
+      "name": "Jonas K.",
+      "anon_phone": "+49 152 •••• 33",
+      "points": 89,
+      "pct": 0.23,
+      "last24h": 2,
+      "longest_streak": 4,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 4,
+      "early_counts": 3,
+      "last_ts": 1798662799.0,
+      "first_ts": 1781347225.0,
+      "rank": 65
+    },
+    {
       "id": "5e0359616cc8",
       "name": "Franz",
       "anon_phone": "+49 152 •••• 30",
@@ -1048,7 +1064,7 @@
       "early_counts": 0,
       "last_ts": 1796153835.0,
       "first_ts": 1781289269.0,
-      "rank": 65
+      "rank": 66
     },
     {
       "id": "732c638fc2fc",
@@ -1064,7 +1080,7 @@
       "early_counts": 2,
       "last_ts": 1798378142.0,
       "first_ts": 1781204574.0,
-      "rank": 66
+      "rank": 67
     },
     {
       "id": "8d791dd5d387",
@@ -1080,22 +1096,6 @@
       "early_counts": 2,
       "last_ts": 1798638761.0,
       "first_ts": 1781809476.0,
-      "rank": 67
-    },
-    {
-      "id": "d6c5978b929b",
-      "name": "Jonas K.",
-      "anon_phone": "+49 152 •••• 33",
-      "points": 87,
-      "pct": 0.22,
-      "last24h": 0,
-      "longest_streak": 4,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 4,
-      "early_counts": 3,
-      "last_ts": 1795621784.0,
-      "first_ts": 1781347225.0,
       "rank": 68
     },
     {
@@ -1920,7 +1920,7 @@
       "anon_phone": "+49 171 •••• 67",
       "points": 49,
       "pct": 0.13,
-      "last24h": 2,
+      "last24h": 1,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
@@ -22517,8 +22517,8 @@
       "6c18c41e5d47",
       "9b2127152bcd",
       "fdc8244e9d09",
-      "fb2fe35b5239",
-      "7a2e949e25b3"
+      "7a2e949e25b3",
+      "3ce6f8806201"
     ],
     "longest_streak": [
       {
@@ -22737,8 +22737,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "7c13ca02dd73",
-      "name": "Robert",
+      "id": "d6c5978b929b",
+      "name": "Jonas K.",
       "value": 2
     },
     "biggest_message": {
@@ -23795,8 +23795,8 @@
     },
     {
       "date": "2026-12-30",
-      "count": 86,
-      "total": 38952
+      "count": 88,
+      "total": 38954
     }
   ],
   "hour_histogram": [
@@ -23821,11 +23821,23 @@
     2575,
     3353,
     3829,
-    3738,
+    3740,
     2932,
     2015
   ],
   "recent": [
+    {
+      "n": 38954,
+      "id": "d6c5978b929b",
+      "name": "Jonas K.",
+      "ts": 1798662799.0
+    },
+    {
+      "n": 38953,
+      "id": "d6c5978b929b",
+      "name": "Jonas K.",
+      "ts": 1798662799.0
+    },
     {
       "n": 38952,
       "id": "7c13ca02dd73",
@@ -23933,18 +23945,6 @@
       "id": "e0ccca3f241a",
       "name": "Markus",
       "ts": 1798654936.0
-    },
-    {
-      "n": 38934,
-      "id": "9bf6383c58eb",
-      "name": "Nico",
-      "ts": 1798654895.0
-    },
-    {
-      "n": 38933,
-      "id": "61b01bd3a63d",
-      "name": "Sergei U.",
-      "ts": 1798654791.0
     }
   ],
   "speed_samples": [
@@ -24007,6 +24007,14 @@
     [
       1798662535,
       38952
+    ],
+    [
+      1798662799,
+      38953
+    ],
+    [
+      1798662799,
+      38954
     ]
   ]
 }
