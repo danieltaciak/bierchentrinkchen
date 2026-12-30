@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T08:49:48.588501+00:00",
+  "generated_at": "2026-12-30T09:11:40.612749+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38876,
-  "progress_pct": 3.8876,
+  "current_count": 38877,
+  "progress_pct": 3.8877,
   "num_players": 1404,
-  "total_messages": 53476,
+  "total_messages": 53477,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798620572.0,
+  "last_count_ts": 1798621877.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -463,7 +463,7 @@
       "name": "Fincenths",
       "anon_phone": "+49 151 •••• 82",
       "points": 173,
-      "pct": 0.45,
+      "pct": 0.44,
       "last24h": 0,
       "longest_streak": 5,
       "assists_given": 10,
@@ -2683,6 +2683,22 @@
       "rank": 167
     },
     {
+      "id": "752e318e6854",
+      "name": "Basti",
+      "anon_phone": "+49 175 •••• 19",
+      "points": 36,
+      "pct": 0.09,
+      "last24h": 2,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 1,
+      "early_counts": 3,
+      "last_ts": 1798621877.0,
+      "first_ts": 1781809376.0,
+      "rank": 168
+    },
+    {
       "id": "901fbff0c4d9",
       "name": "consti",
       "anon_phone": "+49 151 •••• 79",
@@ -2696,7 +2712,7 @@
       "early_counts": 0,
       "last_ts": 1786649446.0,
       "first_ts": 1781371483.0,
-      "rank": 168
+      "rank": 169
     },
     {
       "id": "462480e81eb7",
@@ -2712,7 +2728,7 @@
       "early_counts": 0,
       "last_ts": 1798137065.0,
       "first_ts": 1782586884.0,
-      "rank": 169
+      "rank": 170
     },
     {
       "id": "1e4ae878fbd7",
@@ -2728,7 +2744,7 @@
       "early_counts": 0,
       "last_ts": 1798308911.0,
       "first_ts": 1781284458.0,
-      "rank": 170
+      "rank": 171
     },
     {
       "id": "cfdba79b3c19",
@@ -2744,7 +2760,7 @@
       "early_counts": 1,
       "last_ts": 1795721125.0,
       "first_ts": 1781457822.0,
-      "rank": 171
+      "rank": 172
     },
     {
       "id": "78e3076859f2",
@@ -2760,7 +2776,7 @@
       "early_counts": 0,
       "last_ts": 1792271817.0,
       "first_ts": 1781895252.0,
-      "rank": 172
+      "rank": 173
     },
     {
       "id": "ffffb6c4106a",
@@ -2776,22 +2792,6 @@
       "early_counts": 0,
       "last_ts": 1798481437.0,
       "first_ts": 1788419991.0,
-      "rank": 173
-    },
-    {
-      "id": "752e318e6854",
-      "name": "Basti",
-      "anon_phone": "+49 175 •••• 19",
-      "points": 35,
-      "pct": 0.09,
-      "last24h": 1,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 1,
-      "early_counts": 3,
-      "last_ts": 1798556506.0,
-      "first_ts": 1781809376.0,
       "rank": 174
     },
     {
@@ -22516,9 +22516,9 @@
       "4d0b20d139e6",
       "8561b6020a64",
       "5f45182377dd",
+      "752e318e6854",
       "db6d81e90b74",
-      "a68b3a67866a",
-      "47705cdd2b2d"
+      "a68b3a67866a"
     ],
     "longest_streak": [
       {
@@ -22737,8 +22737,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "544f5d661c10",
-      "name": "Lukas",
+      "id": "752e318e6854",
+      "name": "Basti",
       "value": 1
     },
     "biggest_message": {
@@ -23795,8 +23795,8 @@
     },
     {
       "date": "2026-12-30",
-      "count": 10,
-      "total": 38876
+      "count": 11,
+      "total": 38877
     }
   ],
   "hour_histogram": [
@@ -23810,7 +23810,7 @@
     86,
     177,
     202,
-    315,
+    316,
     482,
     708,
     800,
@@ -23826,6 +23826,12 @@
     2015
   ],
   "recent": [
+    {
+      "n": 38877,
+      "id": "752e318e6854",
+      "name": "Basti",
+      "ts": 1798621877.0
+    },
     {
       "n": 38876,
       "id": "544f5d661c10",
@@ -23939,12 +23945,6 @@
       "id": "2e95be7bb9ea",
       "name": "Luis",
       "ts": 1798576454.0
-    },
-    {
-      "n": 38857,
-      "id": "a954e7a6ce61",
-      "name": "Andy",
-      "ts": 1798576426.0
     }
   ],
   "speed_samples": [
@@ -23967,6 +23967,10 @@
     [
       1798620572,
       38876
+    ],
+    [
+      1798621877,
+      38877
     ]
   ]
 }
