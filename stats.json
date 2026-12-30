@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T20:59:32.604870+00:00",
+  "generated_at": "2026-12-30T21:01:04.892882+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38960,
-  "progress_pct": 3.896,
+  "current_count": 38961,
+  "progress_pct": 3.8961,
   "num_players": 1404,
-  "total_messages": 53590,
+  "total_messages": 53592,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798664359.0,
+  "last_count_ts": 1798664447.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -270,15 +270,15 @@
       "id": "8561b6020a64",
       "name": "Daniel W.",
       "anon_phone": "+49 171 •••• 23",
-      "points": 241,
+      "points": 242,
       "pct": 0.62,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 22,
       "early_counts": 1,
-      "last_ts": 1798660494.0,
+      "last_ts": 1798664447.0,
       "first_ts": 1784041780.0,
       "rank": 17
     },
@@ -22737,9 +22737,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "7c13ca02dd73",
-      "name": "Robert",
-      "value": 2
+      "id": "8561b6020a64",
+      "name": "Daniel W.",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23795,8 +23795,8 @@
     },
     {
       "date": "2026-12-30",
-      "count": 94,
-      "total": 38960
+      "count": 95,
+      "total": 38961
     }
   ],
   "hour_histogram": [
@@ -23822,10 +23822,16 @@
     3353,
     3829,
     3746,
-    2932,
+    2933,
     2015
   ],
   "recent": [
+    {
+      "n": 38961,
+      "id": "8561b6020a64",
+      "name": "Daniel W.",
+      "ts": 1798664447.0
+    },
     {
       "n": 38960,
       "id": "7c13ca02dd73",
@@ -23939,12 +23945,6 @@
       "id": "9bf6383c58eb",
       "name": "Nico",
       "ts": 1798656015.0
-    },
-    {
-      "n": 38941,
-      "id": "254befc24813",
-      "name": "Janic",
-      "ts": 1798655909.0
     }
   ],
   "speed_samples": [
@@ -24011,6 +24011,10 @@
     [
       1798664359,
       38960
+    ],
+    [
+      1798664447,
+      38961
     ]
   ]
 }
