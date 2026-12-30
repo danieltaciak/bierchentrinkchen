@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T20:36:45.210644+00:00",
+  "generated_at": "2026-12-30T20:45:57.993212+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38955,
-  "progress_pct": 3.8955,
+  "current_count": 38957,
+  "progress_pct": 3.8957,
   "num_players": 1404,
-  "total_messages": 53583,
+  "total_messages": 53586,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798662983.0,
+  "last_count_ts": 1798663522.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -1134,15 +1134,15 @@
       "id": "c03ae4e7c448",
       "name": "Yannik",
       "anon_phone": "+49 151 •••• 50",
-      "points": 82,
-      "pct": 0.21,
-      "last24h": 0,
+      "points": 84,
+      "pct": 0.22,
+      "last24h": 2,
       "longest_streak": 2,
       "assists_given": 5,
       "assists_received": 0,
       "night_counts": 3,
       "early_counts": 0,
-      "last_ts": 1798488195.0,
+      "last_ts": 1798663522.0,
       "first_ts": 1782230703.0,
       "rank": 71
     },
@@ -22737,9 +22737,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "73a69bdc1f9e",
-      "name": "Dominikz",
-      "value": 1
+      "id": "c03ae4e7c448",
+      "name": "Yannik",
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23795,8 +23795,8 @@
     },
     {
       "date": "2026-12-30",
-      "count": 89,
-      "total": 38955
+      "count": 91,
+      "total": 38957
     }
   ],
   "hour_histogram": [
@@ -23821,11 +23821,23 @@
     2575,
     3353,
     3829,
-    3741,
+    3743,
     2932,
     2015
   ],
   "recent": [
+    {
+      "n": 38957,
+      "id": "c03ae4e7c448",
+      "name": "Yannik",
+      "ts": 1798663522.0
+    },
+    {
+      "n": 38956,
+      "id": "c03ae4e7c448",
+      "name": "Yannik",
+      "ts": 1798663521.0
+    },
     {
       "n": 38955,
       "id": "73a69bdc1f9e",
@@ -23933,41 +23945,9 @@
       "id": "752e318e6854",
       "name": "Basti",
       "ts": 1798655814.0
-    },
-    {
-      "n": 38937,
-      "id": "5f45182377dd",
-      "name": "Helle",
-      "ts": 1798655316.0
-    },
-    {
-      "n": 38936,
-      "id": "e0ccca3f241a",
-      "name": "Markus",
-      "ts": 1798654936.0
     }
   ],
   "speed_samples": [
-    [
-      1798655814,
-      38938
-    ],
-    [
-      1798655881,
-      38939
-    ],
-    [
-      1798655897,
-      38940
-    ],
-    [
-      1798655909,
-      38941
-    ],
-    [
-      1798656015,
-      38942
-    ],
     [
       1798656892,
       38943
@@ -24019,6 +23999,14 @@
     [
       1798662983,
       38955
+    ],
+    [
+      1798663521,
+      38956
+    ],
+    [
+      1798663522,
+      38957
     ]
   ]
 }
