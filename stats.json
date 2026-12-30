@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T18:09:39.622536+00:00",
+  "generated_at": "2026-12-30T18:12:45.027901+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38928,
-  "progress_pct": 3.8928,
+  "current_count": 38929,
+  "progress_pct": 3.8929,
   "num_players": 1404,
-  "total_messages": 53541,
+  "total_messages": 53542,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798654167.0,
+  "last_count_ts": 1798654347.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -2459,6 +2459,22 @@
       "rank": 153
     },
     {
+      "id": "752e318e6854",
+      "name": "Basti",
+      "anon_phone": "+49 175 •••• 19",
+      "points": 39,
+      "pct": 0.1,
+      "last24h": 4,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 1,
+      "early_counts": 3,
+      "last_ts": 1798654347.0,
+      "first_ts": 1781809376.0,
+      "rank": 154
+    },
+    {
       "id": "adf50432d328",
       "name": "Kiste",
       "anon_phone": "+49 170 •••• 93",
@@ -2472,7 +2488,7 @@
       "early_counts": 0,
       "last_ts": 1786825850.0,
       "first_ts": 1781894093.0,
-      "rank": 154
+      "rank": 155
     },
     {
       "id": "5b0ddf8fe545",
@@ -2488,7 +2504,7 @@
       "early_counts": 0,
       "last_ts": 1795821039.0,
       "first_ts": 1781100768.0,
-      "rank": 155
+      "rank": 156
     },
     {
       "id": "d63db1480311",
@@ -2504,7 +2520,7 @@
       "early_counts": 0,
       "last_ts": 1796404003.0,
       "first_ts": 1781988734.0,
-      "rank": 156
+      "rank": 157
     },
     {
       "id": "7d1629769e21",
@@ -2520,22 +2536,6 @@
       "early_counts": 4,
       "last_ts": 1783579942.0,
       "first_ts": 1781270323.0,
-      "rank": 157
-    },
-    {
-      "id": "752e318e6854",
-      "name": "Basti",
-      "anon_phone": "+49 175 •••• 19",
-      "points": 38,
-      "pct": 0.1,
-      "last24h": 3,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 1,
-      "early_counts": 3,
-      "last_ts": 1798638321.0,
-      "first_ts": 1781809376.0,
       "rank": 158
     },
     {
@@ -22509,12 +22509,12 @@
       "544f5d661c10",
       "2e95be7bb9ea",
       "a12a9752d04f",
+      "752e318e6854",
       "0ffd6461b847",
       "dd5da912a67c",
       "df6424fbdeef",
       "fb2fe35b5239",
       "7a2e949e25b3",
-      "752e318e6854",
       "9b2127152bcd",
       "fdc8244e9d09",
       "8c19ca275648",
@@ -22737,8 +22737,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "2e95be7bb9ea",
-      "name": "Luis",
+      "id": "752e318e6854",
+      "name": "Basti",
       "value": 1
     },
     "biggest_message": {
@@ -23795,8 +23795,8 @@
     },
     {
       "date": "2026-12-30",
-      "count": 62,
-      "total": 38928
+      "count": 63,
+      "total": 38929
     }
   ],
   "hour_histogram": [
@@ -23819,13 +23819,19 @@
     1429,
     1910,
     2575,
-    3337,
+    3338,
     3823,
     3736,
     2932,
     2015
   ],
   "recent": [
+    {
+      "n": 38929,
+      "id": "752e318e6854",
+      "name": "Basti",
+      "ts": 1798654347.0
+    },
     {
       "n": 38928,
       "id": "2e95be7bb9ea",
@@ -23939,12 +23945,6 @@
       "id": "326da965bffa",
       "name": "X",
       "ts": 1798639841.0
-    },
-    {
-      "n": 38904,
-      "id": "6c18c41e5d47",
-      "name": "Ecke",
-      "ts": 1798639184.0
     }
   ],
   "speed_samples": [
@@ -23983,6 +23983,10 @@
     [
       1798654167,
       38928
+    ],
+    [
+      1798654347,
+      38929
     ]
   ]
 }
