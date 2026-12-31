@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T11:29:49.887152+00:00",
+  "generated_at": "2026-12-31T12:14:18.821369+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 38992,
-  "progress_pct": 3.8992,
+  "current_count": 38994,
+  "progress_pct": 3.8994,
   "num_players": 1404,
-  "total_messages": 53641,
+  "total_messages": 53643,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798716577.0,
+  "last_count_ts": 1798719243.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -302,15 +302,15 @@
       "id": "ff8a86710b38",
       "name": "TK",
       "anon_phone": "+49 157 •••• 67",
-      "points": 219,
-      "pct": 0.56,
-      "last24h": 0,
+      "points": 221,
+      "pct": 0.57,
+      "last24h": 2,
       "longest_streak": 6,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 21,
       "early_counts": 0,
-      "last_ts": 1798332233.0,
+      "last_ts": 1798719243.0,
       "first_ts": 1781390565.0,
       "rank": 19
     },
@@ -1312,7 +1312,7 @@
       "anon_phone": "+49 157 •••• 14",
       "points": 72,
       "pct": 0.18,
-      "last24h": 3,
+      "last24h": 0,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
@@ -2416,7 +2416,7 @@
       "anon_phone": "+49 175 •••• 19",
       "points": 40,
       "pct": 0.1,
-      "last24h": 4,
+      "last24h": 3,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
@@ -2688,7 +2688,7 @@
       "anon_phone": "+49 176 •••• 25",
       "points": 37,
       "pct": 0.09,
-      "last24h": 9,
+      "last24h": 7,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 2,
@@ -4688,7 +4688,7 @@
       "anon_phone": "+49 152 •••• 04",
       "points": 21,
       "pct": 0.05,
-      "last24h": 3,
+      "last24h": 2,
       "longest_streak": 1,
       "assists_given": 0,
       "assists_received": 0,
@@ -22504,21 +22504,21 @@
       "c4fe31e13b5a"
     ],
     "last_24h": [
-      "326da965bffa",
       "73a69bdc1f9e",
+      "326da965bffa",
       "9bf6383c58eb",
       "8561b6020a64",
-      "752e318e6854",
       "0ffd6461b847",
       "dd5da912a67c",
       "fdc8244e9d09",
       "b4c5dace35d9",
       "7c13ca02dd73",
-      "6c18c41e5d47",
-      "9b2127152bcd",
       "8d791dd5d387",
       "544f5d661c10",
-      "3ce6f8806201"
+      "752e318e6854",
+      "3ce6f8806201",
+      "6c18c41e5d47",
+      "2e95be7bb9ea"
     ],
     "longest_streak": [
       {
@@ -22737,9 +22737,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "8d791dd5d387",
-      "name": "Pascal",
-      "value": 1
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "value": 2
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23800,8 +23800,8 @@
     },
     {
       "date": "2026-12-31",
-      "count": 26,
-      "total": 38992
+      "count": 28,
+      "total": 38994
     }
   ],
   "hour_histogram": [
@@ -23818,7 +23818,7 @@
     322,
     483,
     712,
-    810,
+    812,
     977,
     1029,
     1429,
@@ -23831,6 +23831,18 @@
     2015
   ],
   "recent": [
+    {
+      "n": 38994,
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "ts": 1798719243.0
+    },
+    {
+      "n": 38993,
+      "id": "ff8a86710b38",
+      "name": "TK",
+      "ts": 1798719231.0
+    },
     {
       "n": 38992,
       "id": "8d791dd5d387",
@@ -23938,25 +23950,9 @@
       "id": "b4c5dace35d9",
       "name": "Crazy #.",
       "ts": 1798664715.0
-    },
-    {
-      "n": 38961,
-      "id": "8561b6020a64",
-      "name": "Daniel W.",
-      "ts": 1798664447.0
-    },
-    {
-      "n": 38960,
-      "id": "7c13ca02dd73",
-      "name": "Robert",
-      "ts": 1798664359.0
     }
   ],
   "speed_samples": [
-    [
-      1798710677,
-      38990
-    ],
     [
       1798716157,
       38991
@@ -23964,6 +23960,14 @@
     [
       1798716577,
       38992
+    ],
+    [
+      1798719231,
+      38993
+    ],
+    [
+      1798719243,
+      38994
     ]
   ]
 }
