@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T23:40:42.871217+00:00",
+  "generated_at": "2026-12-31T23:45:26.621167+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39216,
-  "progress_pct": 3.9216,
+  "current_count": 39217,
+  "progress_pct": 3.9217,
   "num_players": 1406,
-  "total_messages": 53895,
+  "total_messages": 53896,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798760401.0,
+  "last_count_ts": 1798760714.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -574,15 +574,15 @@
       "id": "4cf6b703c434",
       "name": "Tom H.",
       "anon_phone": "+49 151 •••• 05",
-      "points": 155,
+      "points": 156,
       "pct": 0.4,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 5,
       "assists_given": 8,
       "assists_received": 8,
-      "night_counts": 5,
+      "night_counts": 6,
       "early_counts": 5,
-      "last_ts": 1798746398.0,
+      "last_ts": 1798760714.0,
       "first_ts": 1781375272.0,
       "rank": 36
     },
@@ -22769,8 +22769,8 @@
       "end_n": 39194
     },
     "current_streak": {
-      "id": "db6d81e90b74",
-      "name": "Dominik H.",
+      "id": "4cf6b703c434",
+      "name": "Tom H.",
       "value": 1
     },
     "biggest_message": {
@@ -23837,12 +23837,12 @@
     },
     {
       "date": "2027-01-01",
-      "count": 5,
-      "total": 39216
+      "count": 6,
+      "total": 39217
     }
   ],
   "hour_histogram": [
-    1186,
+    1187,
     712,
     376,
     260,
@@ -23868,6 +23868,12 @@
     2063
   ],
   "recent": [
+    {
+      "n": 39217,
+      "id": "4cf6b703c434",
+      "name": "Tom H.",
+      "ts": 1798760714.0
+    },
     {
       "n": 39216,
       "id": "db6d81e90b74",
@@ -23981,12 +23987,6 @@
       "id": "06ef1dbdad22",
       "name": "Selin",
       "ts": 1798755553.0
-    },
-    {
-      "n": 39195,
-      "id": "7a2e949e25b3",
-      "name": "Johnny",
-      "ts": 1798755373.0
     }
   ],
   "speed_samples": [
@@ -24221,6 +24221,10 @@
     [
       1798760401,
       39216
+    ],
+    [
+      1798760714,
+      39217
     ]
   ]
 }
