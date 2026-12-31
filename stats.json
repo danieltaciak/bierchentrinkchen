@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T18:24:15.048048+00:00",
+  "generated_at": "2026-12-31T18:26:22.928091+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39071,
-  "progress_pct": 3.9071,
+  "current_count": 39072,
+  "progress_pct": 3.9072,
   "num_players": 1406,
-  "total_messages": 53740,
+  "total_messages": 53743,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798741437.0,
+  "last_count_ts": 1798741557.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -446,15 +446,15 @@
       "id": "a84987d66bdc",
       "name": "Fincenths",
       "anon_phone": "+49 151 •••• 82",
-      "points": 174,
+      "points": 175,
       "pct": 0.45,
-      "last24h": 1,
+      "last24h": 2,
       "longest_streak": 5,
       "assists_given": 10,
       "assists_received": 7,
       "night_counts": 8,
       "early_counts": 1,
-      "last_ts": 1798737929.0,
+      "last_ts": 1798741557.0,
       "first_ts": 1781197357.0,
       "rank": 28
     },
@@ -22769,8 +22769,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "b24539a93d86",
-      "name": "Dany",
+      "id": "a84987d66bdc",
+      "name": "Fincenths",
       "value": 1
     },
     "biggest_message": {
@@ -23832,8 +23832,8 @@
     },
     {
       "date": "2026-12-31",
-      "count": 105,
-      "total": 39071
+      "count": 106,
+      "total": 39072
     }
   ],
   "hour_histogram": [
@@ -23856,13 +23856,19 @@
     1447,
     1922,
     2598,
-    3361,
+    3362,
     3829,
     3746,
     2938,
     2015
   ],
   "recent": [
+    {
+      "n": 39072,
+      "id": "a84987d66bdc",
+      "name": "Fincenths",
+      "ts": 1798741557.0
+    },
     {
       "n": 39071,
       "id": "b24539a93d86",
@@ -23976,12 +23982,6 @@
       "id": "c26530109827",
       "name": "Alexander",
       "ts": 1798738460.0
-    },
-    {
-      "n": 39052,
-      "id": "4d0b20d139e6",
-      "name": "Markus",
-      "ts": 1798738278.0
     }
   ],
   "speed_samples": [
@@ -24148,6 +24148,10 @@
     [
       1798741437,
       39071
+    ],
+    [
+      1798741557,
+      39072
     ]
   ]
 }
