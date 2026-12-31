@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T21:03:55.860581+00:00",
+  "generated_at": "2026-12-31T21:12:02.021501+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39142,
-  "progress_pct": 3.9142,
+  "current_count": 39143,
+  "progress_pct": 3.9143,
   "num_players": 1406,
-  "total_messages": 53824,
+  "total_messages": 53826,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798751022.0,
+  "last_count_ts": 1798751488.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -496,7 +496,7 @@
       "anon_phone": "+420 775 •••• 23",
       "points": 161,
       "pct": 0.41,
-      "last24h": 6,
+      "last24h": 5,
       "longest_streak": 2,
       "assists_given": 0,
       "assists_received": 0,
@@ -2459,6 +2459,22 @@
       "rank": 153
     },
     {
+      "id": "d63db1480311",
+      "name": "Max",
+      "anon_phone": "+49 151 •••• 43",
+      "points": 40,
+      "pct": 0.1,
+      "last24h": 1,
+      "longest_streak": 3,
+      "assists_given": 4,
+      "assists_received": 2,
+      "night_counts": 1,
+      "early_counts": 0,
+      "last_ts": 1798751488.0,
+      "first_ts": 1781988734.0,
+      "rank": 154
+    },
+    {
       "id": "e8afab0e587c",
       "name": "noah",
       "anon_phone": "+49 152 •••• 01",
@@ -2472,7 +2488,7 @@
       "early_counts": 1,
       "last_ts": 1792148475.0,
       "first_ts": 1781283125.0,
-      "rank": 154
+      "rank": 155
     },
     {
       "id": "adf50432d328",
@@ -2488,7 +2504,7 @@
       "early_counts": 0,
       "last_ts": 1786825850.0,
       "first_ts": 1781894093.0,
-      "rank": 155
+      "rank": 156
     },
     {
       "id": "5b0ddf8fe545",
@@ -2504,22 +2520,6 @@
       "early_counts": 0,
       "last_ts": 1795821039.0,
       "first_ts": 1781100768.0,
-      "rank": 156
-    },
-    {
-      "id": "d63db1480311",
-      "name": "Max",
-      "anon_phone": "+49 151 •••• 43",
-      "points": 39,
-      "pct": 0.1,
-      "last24h": 0,
-      "longest_streak": 3,
-      "assists_given": 4,
-      "assists_received": 2,
-      "night_counts": 1,
-      "early_counts": 0,
-      "last_ts": 1796404003.0,
-      "first_ts": 1781988734.0,
       "rank": 157
     },
     {
@@ -22541,11 +22541,11 @@
       "73a69bdc1f9e",
       "9402191cc685",
       "43f80d1fb098",
-      "b4c5dace35d9",
       "29a1c5fbe7db",
       "06ef1dbdad22",
       "9b2127152bcd",
       "df6424fbdeef",
+      "b4c5dace35d9",
       "4d0b20d139e6",
       "8d791dd5d387",
       "c4fe31e13b5a",
@@ -22769,8 +22769,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "29a1c5fbe7db",
-      "name": "Tanja🌺",
+      "id": "d63db1480311",
+      "name": "Max",
       "value": 1
     },
     "biggest_message": {
@@ -23832,8 +23832,8 @@
     },
     {
       "date": "2026-12-31",
-      "count": 176,
-      "total": 39142
+      "count": 177,
+      "total": 39143
     }
   ],
   "hour_histogram": [
@@ -23859,10 +23859,16 @@
     3381,
     3849,
     3773,
-    2941,
+    2942,
     2015
   ],
   "recent": [
+    {
+      "n": 39143,
+      "id": "d63db1480311",
+      "name": "Max",
+      "ts": 1798751488.0
+    },
     {
       "n": 39142,
       "id": "29a1c5fbe7db",
@@ -23976,23 +23982,9 @@
       "id": "db6d81e90b74",
       "name": "Dominik H.",
       "ts": 1798748976.0
-    },
-    {
-      "n": 39122,
-      "id": "b4c5dace35d9",
-      "name": "Crazy #.",
-      "ts": 1798748967.0
     }
   ],
   "speed_samples": [
-    [
-      1798743834,
-      39095
-    ],
-    [
-      1798744264,
-      39096
-    ],
     [
       1798744336,
       39097
@@ -24172,6 +24164,10 @@
     [
       1798751022,
       39142
+    ],
+    [
+      1798751488,
+      39143
     ]
   ]
 }
