@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T18:19:56.340896+00:00",
+  "generated_at": "2026-12-31T18:21:34.867822+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39068,
-  "progress_pct": 3.9068,
+  "current_count": 39070,
+  "progress_pct": 3.907,
   "num_players": 1406,
-  "total_messages": 53734,
+  "total_messages": 53738,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798741175.0,
+  "last_count_ts": 1798741275.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -30,15 +30,15 @@
       "id": "9bf6383c58eb",
       "name": "Nico",
       "anon_phone": "+49 160 •••• 36",
-      "points": 689,
-      "pct": 1.76,
-      "last24h": 5,
+      "points": 690,
+      "pct": 1.77,
+      "last24h": 6,
       "longest_streak": 5,
       "assists_given": 2,
       "assists_received": 2,
       "night_counts": 139,
       "early_counts": 10,
-      "last_ts": 1798736702.0,
+      "last_ts": 1798741275.0,
       "first_ts": 1781357961.0,
       "rank": 2
     },
@@ -1119,7 +1119,7 @@
       "name": "Philipp",
       "anon_phone": "+49 151 •••• 62",
       "points": 84,
-      "pct": 0.22,
+      "pct": 0.21,
       "last24h": 0,
       "longest_streak": 2,
       "assists_given": 0,
@@ -1135,7 +1135,7 @@
       "name": "Yannik",
       "anon_phone": "+49 151 •••• 50",
       "points": 84,
-      "pct": 0.22,
+      "pct": 0.21,
       "last24h": 2,
       "longest_streak": 2,
       "assists_given": 5,
@@ -1803,6 +1803,22 @@
       "rank": 112
     },
     {
+      "id": "416d585e4acc",
+      "name": "Marlin",
+      "anon_phone": "+43 660 •••• 89",
+      "points": 54,
+      "pct": 0.14,
+      "last24h": 1,
+      "longest_streak": 2,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 1,
+      "early_counts": 0,
+      "last_ts": 1798741263.0,
+      "first_ts": 1781184000.0,
+      "rank": 113
+    },
+    {
       "id": "74ff2108d346",
       "name": "Martin",
       "anon_phone": "+49 175 •••• 30",
@@ -1816,22 +1832,6 @@
       "early_counts": 0,
       "last_ts": 1797623177.0,
       "first_ts": 1790017864.0,
-      "rank": 113
-    },
-    {
-      "id": "416d585e4acc",
-      "name": "Marlin",
-      "anon_phone": "+43 660 •••• 89",
-      "points": 53,
-      "pct": 0.14,
-      "last24h": 0,
-      "longest_streak": 2,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 1,
-      "early_counts": 0,
-      "last_ts": 1797106900.0,
-      "first_ts": 1781184000.0,
       "rank": 114
     },
     {
@@ -22769,8 +22769,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "790fdf69b5c8",
-      "name": "Adrian",
+      "id": "9bf6383c58eb",
+      "name": "Nico",
       "value": 1
     },
     "biggest_message": {
@@ -23832,8 +23832,8 @@
     },
     {
       "date": "2026-12-31",
-      "count": 102,
-      "total": 39068
+      "count": 104,
+      "total": 39070
     }
   ],
   "hour_histogram": [
@@ -23856,13 +23856,25 @@
     1447,
     1922,
     2598,
-    3358,
+    3360,
     3829,
     3746,
     2938,
     2015
   ],
   "recent": [
+    {
+      "n": 39070,
+      "id": "9bf6383c58eb",
+      "name": "Nico",
+      "ts": 1798741275.0
+    },
+    {
+      "n": 39069,
+      "id": "416d585e4acc",
+      "name": "Marlin",
+      "ts": 1798741263.0
+    },
     {
       "n": 39068,
       "id": "790fdf69b5c8",
@@ -23970,18 +23982,6 @@
       "id": "4d0b20d139e6",
       "name": "Markus",
       "ts": 1798738278.0
-    },
-    {
-      "n": 39050,
-      "id": "a84987d66bdc",
-      "name": "Fincenths",
-      "ts": 1798737929.0
-    },
-    {
-      "n": 39049,
-      "id": "ff8a86710b38",
-      "name": "TK",
-      "ts": 1798737682.0
     }
   ],
   "speed_samples": [
@@ -24136,6 +24136,14 @@
     [
       1798741175,
       39068
+    ],
+    [
+      1798741263,
+      39069
+    ],
+    [
+      1798741275,
+      39070
     ]
   ]
 }
