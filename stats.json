@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T22:26:48.982661+00:00",
+  "generated_at": "2026-12-31T22:32:17.370497+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39200,
-  "progress_pct": 3.92,
+  "current_count": 39202,
+  "progress_pct": 3.9202,
   "num_players": 1406,
-  "total_messages": 53858,
+  "total_messages": 53859,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798755985.0,
+  "last_count_ts": 1798756314.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -623,7 +623,7 @@
       "name": "Lance",
       "anon_phone": "+49 152 •••• 66",
       "points": 147,
-      "pct": 0.38,
+      "pct": 0.37,
       "last24h": 0,
       "longest_streak": 3,
       "assists_given": 0,
@@ -1966,15 +1966,15 @@
       "id": "4d809a6d040a",
       "name": "Anna B.",
       "anon_phone": "+49 170 •••• 42",
-      "points": 47,
+      "points": 48,
       "pct": 0.12,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 13,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 6,
       "early_counts": 14,
-      "last_ts": 1796169548.0,
+      "last_ts": 1798756314.0,
       "first_ts": 1784314465.0,
       "rank": 123
     },
@@ -22769,8 +22769,8 @@
       "end_n": 39194
     },
     "current_streak": {
-      "id": "db2804e5be32",
-      "name": "Marius K.",
+      "id": "4d809a6d040a",
+      "name": "Anna B.",
       "value": 1
     },
     "biggest_message": {
@@ -23832,8 +23832,8 @@
     },
     {
       "date": "2026-12-31",
-      "count": 234,
-      "total": 39200
+      "count": 236,
+      "total": 39202
     }
   ],
   "hour_histogram": [
@@ -23860,9 +23860,15 @@
     3849,
     3773,
     2960,
-    2054
+    2055
   ],
   "recent": [
+    {
+      "n": 39202,
+      "id": "4d809a6d040a",
+      "name": "Anna B.",
+      "ts": 1798756314.0
+    },
     {
       "n": 39200,
       "id": "db2804e5be32",
@@ -23976,27 +23982,9 @@
       "id": "8561b6020a64",
       "name": "Daniel W.",
       "ts": 1798755113.0
-    },
-    {
-      "n": 39181,
-      "id": "8561b6020a64",
-      "name": "Daniel W.",
-      "ts": 1798755113.0
     }
   ],
   "speed_samples": [
-    [
-      1798748967,
-      39122
-    ],
-    [
-      1798748976,
-      39123
-    ],
-    [
-      1798749028,
-      39124
-    ],
     [
       1798749588,
       39125
@@ -24296,6 +24284,10 @@
     [
       1798755985,
       39200
+    ],
+    [
+      1798756314,
+      39202
     ]
   ]
 }
