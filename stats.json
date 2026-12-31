@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T16:49:22.391312+00:00",
+  "generated_at": "2026-12-31T16:57:43.062370+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39039,
-  "progress_pct": 3.9039,
+  "current_count": 39040,
+  "progress_pct": 3.904,
   "num_players": 1404,
-  "total_messages": 53697,
+  "total_messages": 53698,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798735750.0,
+  "last_count_ts": 1798736236.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -398,15 +398,15 @@
       "id": "c4fe31e13b5a",
       "name": "Felix T.",
       "anon_phone": "+49 175 •••• 96",
-      "points": 198,
+      "points": 199,
       "pct": 0.51,
-      "last24h": 0,
+      "last24h": 1,
       "longest_streak": 4,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 13,
       "early_counts": 3,
-      "last_ts": 1798074653.0,
+      "last_ts": 1798736236.0,
       "first_ts": 1781465577.0,
       "rank": 25
     },
@@ -22737,9 +22737,9 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "ff8a86710b38",
-      "name": "TK",
-      "value": 2
+      "id": "c4fe31e13b5a",
+      "name": "Felix T.",
+      "value": 1
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23800,8 +23800,8 @@
     },
     {
       "date": "2026-12-31",
-      "count": 73,
-      "total": 39039
+      "count": 74,
+      "total": 39040
     }
   ],
   "hour_histogram": [
@@ -23822,7 +23822,7 @@
     984,
     1036,
     1447,
-    1921,
+    1922,
     2575,
     3353,
     3829,
@@ -23831,6 +23831,12 @@
     2015
   ],
   "recent": [
+    {
+      "n": 39040,
+      "id": "c4fe31e13b5a",
+      "name": "Felix T.",
+      "ts": 1798736236.0
+    },
     {
       "n": 39039,
       "id": "ff8a86710b38",
@@ -23944,12 +23950,6 @@
       "id": "ff8a86710b38",
       "name": "TK",
       "ts": 1798730798.0
-    },
-    {
-      "n": 39020,
-      "id": "ff8a86710b38",
-      "name": "TK",
-      "ts": 1798730789.0
     }
   ],
   "speed_samples": [
@@ -24068,6 +24068,10 @@
     [
       1798735750,
       39039
+    ],
+    [
+      1798736236,
+      39040
     ]
   ]
 }
