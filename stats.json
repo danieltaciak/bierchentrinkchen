@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T17:21:53.128445+00:00",
+  "generated_at": "2026-12-31T17:25:42.799747+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39049,
-  "progress_pct": 3.9049,
+  "current_count": 39050,
+  "progress_pct": 3.905,
   "num_players": 1404,
-  "total_messages": 53708,
+  "total_messages": 53712,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798737682.0,
+  "last_count_ts": 1798737929.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -443,6 +443,22 @@
       "rank": 27
     },
     {
+      "id": "a84987d66bdc",
+      "name": "Fincenths",
+      "anon_phone": "+49 151 •••• 82",
+      "points": 174,
+      "pct": 0.45,
+      "last24h": 1,
+      "longest_streak": 5,
+      "assists_given": 10,
+      "assists_received": 7,
+      "night_counts": 8,
+      "early_counts": 1,
+      "last_ts": 1798737929.0,
+      "first_ts": 1781197357.0,
+      "rank": 28
+    },
+    {
       "id": "81baf6634942",
       "name": "Samu",
       "anon_phone": "+49 179 •••• 09",
@@ -456,22 +472,6 @@
       "early_counts": 0,
       "last_ts": 1791663665.0,
       "first_ts": 1781353223.0,
-      "rank": 28
-    },
-    {
-      "id": "a84987d66bdc",
-      "name": "Fincenths",
-      "anon_phone": "+49 151 •••• 82",
-      "points": 173,
-      "pct": 0.44,
-      "last24h": 0,
-      "longest_streak": 5,
-      "assists_given": 10,
-      "assists_received": 7,
-      "night_counts": 8,
-      "early_counts": 1,
-      "last_ts": 1798292402.0,
-      "first_ts": 1781197357.0,
       "rank": 29
     },
     {
@@ -22737,8 +22737,8 @@
       "end_n": 35442
     },
     "current_streak": {
-      "id": "ff8a86710b38",
-      "name": "TK",
+      "id": "a84987d66bdc",
+      "name": "Fincenths",
       "value": 1
     },
     "biggest_message": {
@@ -23800,8 +23800,8 @@
     },
     {
       "date": "2026-12-31",
-      "count": 83,
-      "total": 39049
+      "count": 84,
+      "total": 39050
     }
   ],
   "hour_histogram": [
@@ -23823,7 +23823,7 @@
     1036,
     1447,
     1922,
-    2584,
+    2585,
     3353,
     3829,
     3746,
@@ -23831,6 +23831,12 @@
     2015
   ],
   "recent": [
+    {
+      "n": 39050,
+      "id": "a84987d66bdc",
+      "name": "Fincenths",
+      "ts": 1798737929.0
+    },
     {
       "n": 39049,
       "id": "ff8a86710b38",
@@ -23944,12 +23950,6 @@
       "id": "29a1c5fbe7db",
       "name": "Tanja🌺",
       "ts": 1798734794.0
-    },
-    {
-      "n": 39030,
-      "id": "ff8a86710b38",
-      "name": "TK",
-      "ts": 1798733208.0
     }
   ],
   "speed_samples": [
@@ -24076,6 +24076,10 @@
     [
       1798737682,
       39049
+    ],
+    [
+      1798737929,
+      39050
     ]
   ]
 }
