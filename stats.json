@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T01:24:30.888665+00:00",
+  "generated_at": "2027-01-01T01:26:38.856495+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39249,
-  "progress_pct": 3.9249,
+  "current_count": 39250,
+  "progress_pct": 3.925,
   "num_players": 1406,
-  "total_messages": 53933,
+  "total_messages": 53935,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798766637.0,
+  "last_count_ts": 1798766769.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -430,15 +430,15 @@
       "id": "b24539a93d86",
       "name": "Dany",
       "anon_phone": "+49 160 •••• 83",
-      "points": 180,
+      "points": 181,
       "pct": 0.46,
-      "last24h": 4,
+      "last24h": 5,
       "longest_streak": 2,
       "assists_given": 13,
       "assists_received": 11,
-      "night_counts": 11,
+      "night_counts": 12,
       "early_counts": 0,
-      "last_ts": 1798760171.0,
+      "last_ts": 1798766769.0,
       "first_ts": 1781804661.0,
       "rank": 27
     },
@@ -22549,8 +22549,8 @@
       "7a2e949e25b3",
       "4d0b20d139e6",
       "c4fe31e13b5a",
-      "8d791dd5d387",
-      "cec25393509e"
+      "b24539a93d86",
+      "8d791dd5d387"
     ],
     "longest_streak": [
       {
@@ -22769,8 +22769,8 @@
       "end_n": 39194
     },
     "current_streak": {
-      "id": "4cf6b703c434",
-      "name": "Tom H.",
+      "id": "b24539a93d86",
+      "name": "Dany",
       "value": 1
     },
     "biggest_message": {
@@ -23837,14 +23837,14 @@
     },
     {
       "date": "2027-01-01",
-      "count": 38,
-      "total": 39249
+      "count": 39,
+      "total": 39250
     }
   ],
   "hour_histogram": [
     1194,
     722,
-    382,
+    383,
     260,
     115,
     83,
@@ -23868,6 +23868,12 @@
     2063
   ],
   "recent": [
+    {
+      "n": 39250,
+      "id": "b24539a93d86",
+      "name": "Dany",
+      "ts": 1798766769.0
+    },
     {
       "n": 39249,
       "id": "4cf6b703c434",
@@ -23981,12 +23987,6 @@
       "id": "73a69bdc1f9e",
       "name": "Dominikz",
       "ts": 1798761486.0
-    },
-    {
-      "n": 39221,
-      "id": "73a69bdc1f9e",
-      "name": "Dominikz",
-      "ts": 1798761486.0
     }
   ],
   "speed_samples": [
@@ -24097,6 +24097,10 @@
     [
       1798766637,
       39249
+    ],
+    [
+      1798766769,
+      39250
     ]
   ]
 }
