@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T17:41:03.982522+00:00",
+  "generated_at": "2027-01-01T17:49:05.445698+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39288,
-  "progress_pct": 3.9288,
+  "current_count": 39291,
+  "progress_pct": 3.9291,
   "num_players": 1406,
-  "total_messages": 53990,
+  "total_messages": 53991,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798825250.0,
+  "last_count_ts": 1798825732.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -208,7 +208,7 @@
       "anon_phone": "+49 171 •••• 23",
       "points": 293,
       "pct": 0.75,
-      "last24h": 46,
+      "last24h": 44,
       "longest_streak": 32,
       "assists_given": 0,
       "assists_received": 0,
@@ -1163,6 +1163,22 @@
       "rank": 72
     },
     {
+      "id": "9b2127152bcd",
+      "name": "Moritz",
+      "anon_phone": "+49 157 •••• 14",
+      "points": 81,
+      "pct": 0.21,
+      "last24h": 9,
+      "longest_streak": 5,
+      "assists_given": 0,
+      "assists_received": 0,
+      "night_counts": 2,
+      "early_counts": 0,
+      "last_ts": 1798825732.0,
+      "first_ts": 1784325764.0,
+      "rank": 73
+    },
+    {
       "id": "4198299b819b",
       "name": "Moser",
       "anon_phone": "+49 151 •••• 40",
@@ -1176,7 +1192,7 @@
       "early_counts": 0,
       "last_ts": 1798147955.0,
       "first_ts": 1781294020.0,
-      "rank": 73
+      "rank": 74
     },
     {
       "id": "dfb57c03463c",
@@ -1192,22 +1208,6 @@
       "early_counts": 0,
       "last_ts": 1793393975.0,
       "first_ts": 1783615054.0,
-      "rank": 74
-    },
-    {
-      "id": "9b2127152bcd",
-      "name": "Moritz",
-      "anon_phone": "+49 157 •••• 14",
-      "points": 78,
-      "pct": 0.2,
-      "last24h": 6,
-      "longest_streak": 5,
-      "assists_given": 0,
-      "assists_received": 0,
-      "night_counts": 2,
-      "early_counts": 0,
-      "last_ts": 1798743178.0,
-      "first_ts": 1784325764.0,
       "rank": 75
     },
     {
@@ -22539,10 +22539,10 @@
       "8561b6020a64",
       "ff8a86710b38",
       "73a69bdc1f9e",
+      "9b2127152bcd",
       "9402191cc685",
       "7a2e949e25b3",
       "c4fe31e13b5a",
-      "9b2127152bcd",
       "b24539a93d86",
       "b4c5dace35d9",
       "06ef1dbdad22",
@@ -22769,9 +22769,9 @@
       "end_n": 39194
     },
     "current_streak": {
-      "id": "4d0b20d139e6",
-      "name": "Markus",
-      "value": 1
+      "id": "9b2127152bcd",
+      "name": "Moritz",
+      "value": 3
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23837,8 +23837,8 @@
     },
     {
       "date": "2027-01-01",
-      "count": 77,
-      "total": 39288
+      "count": 80,
+      "total": 39291
     }
   ],
   "hour_histogram": [
@@ -23860,7 +23860,7 @@
     1037,
     1452,
     1923,
-    2601,
+    2604,
     3381,
     3849,
     3773,
@@ -23868,6 +23868,24 @@
     2063
   ],
   "recent": [
+    {
+      "n": 39291,
+      "id": "9b2127152bcd",
+      "name": "Moritz",
+      "ts": 1798825732.0
+    },
+    {
+      "n": 39290,
+      "id": "9b2127152bcd",
+      "name": "Moritz",
+      "ts": 1798825732.0
+    },
+    {
+      "n": 39289,
+      "id": "9b2127152bcd",
+      "name": "Moritz",
+      "ts": 1798825732.0
+    },
     {
       "n": 39288,
       "id": "4d0b20d139e6",
@@ -23969,24 +23987,6 @@
       "id": "42049aaa6d7a",
       "name": "Marc",
       "ts": 1798802129.0
-    },
-    {
-      "n": 39266,
-      "id": "08510cd25776",
-      "name": "Christoph H.",
-      "ts": 1798796444.0
-    },
-    {
-      "n": 39265,
-      "id": "c4fe31e13b5a",
-      "name": "Felix T.",
-      "ts": 1798792277.0
-    },
-    {
-      "n": 39264,
-      "id": "c4fe31e13b5a",
-      "name": "Felix T.",
-      "ts": 1798786456.0
     }
   ],
   "speed_samples": [
@@ -24021,6 +24021,18 @@
     [
       1798825250,
       39288
+    ],
+    [
+      1798825732,
+      39289
+    ],
+    [
+      1798825732,
+      39290
+    ],
+    [
+      1798825732,
+      39291
     ]
   ]
 }
