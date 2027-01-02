@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-02T17:00:06.458878+00:00",
+  "generated_at": "2027-01-02T17:02:49.833512+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39316,
-  "progress_pct": 3.9316,
+  "current_count": 39317,
+  "progress_pct": 3.9317,
   "num_players": 1406,
-  "total_messages": 54038,
+  "total_messages": 54042,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798909175.0,
+  "last_count_ts": 1798909351.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -139,6 +139,22 @@
       "rank": 8
     },
     {
+      "id": "8a6ad087f1ea",
+      "name": "ich H.",
+      "anon_phone": "+49 176 •••• 10",
+      "points": 334,
+      "pct": 0.85,
+      "last24h": 5,
+      "longest_streak": 10,
+      "assists_given": 1,
+      "assists_received": 0,
+      "night_counts": 47,
+      "early_counts": 3,
+      "last_ts": 1798909351.0,
+      "first_ts": 1781470164.0,
+      "rank": 9
+    },
+    {
       "id": "29a1c5fbe7db",
       "name": "Tanja🌺",
       "anon_phone": "+49 171 •••• 23",
@@ -152,22 +168,6 @@
       "early_counts": 1,
       "last_ts": 1798756863.0,
       "first_ts": 1786729391.0,
-      "rank": 9
-    },
-    {
-      "id": "8a6ad087f1ea",
-      "name": "ich H.",
-      "anon_phone": "+49 176 •••• 10",
-      "points": 333,
-      "pct": 0.85,
-      "last24h": 4,
-      "longest_streak": 10,
-      "assists_given": 1,
-      "assists_received": 0,
-      "night_counts": 47,
-      "early_counts": 3,
-      "last_ts": 1798909175.0,
-      "first_ts": 1781470164.0,
       "rank": 10
     },
     {
@@ -22517,8 +22517,8 @@
       "06ef1dbdad22",
       "c93ed700000f",
       "21ab33dbbddf",
-      "29a1c5fbe7db",
       "8a6ad087f1ea",
+      "29a1c5fbe7db",
       "73a69bdc1f9e",
       "df6424fbdeef",
       "8561b6020a64",
@@ -22771,7 +22771,7 @@
     "current_streak": {
       "id": "8a6ad087f1ea",
       "name": "ich H.",
-      "value": 2
+      "value": 3
     },
     "biggest_message": {
       "id": "60a53d25c862",
@@ -23842,8 +23842,8 @@
     },
     {
       "date": "2027-01-02",
-      "count": 18,
-      "total": 39316
+      "count": 19,
+      "total": 39317
     }
   ],
   "hour_histogram": [
@@ -23865,7 +23865,7 @@
     1038,
     1453,
     1933,
-    2605,
+    2606,
     3382,
     3850,
     3776,
@@ -23873,6 +23873,12 @@
     2064
   ],
   "recent": [
+    {
+      "n": 39317,
+      "id": "8a6ad087f1ea",
+      "name": "ich H.",
+      "ts": 1798909351.0
+    },
     {
       "n": 39316,
       "id": "8a6ad087f1ea",
@@ -23986,12 +23992,6 @@
       "id": "a5f77afeecc6",
       "name": "Nico",
       "ts": 1798836569.0
-    },
-    {
-      "n": 39296,
-      "id": "f0c3051379f9",
-      "name": "raphi",
-      "ts": 1798835903.0
     }
   ],
   "speed_samples": [
@@ -24038,6 +24038,10 @@
     [
       1798909175,
       39316
+    ],
+    [
+      1798909351,
+      39317
     ]
   ]
 }
