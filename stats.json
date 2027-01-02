@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-02T20:39:38.482482+00:00",
+  "generated_at": "2027-01-02T20:46:40.280773+00:00",
   "timezone": "Europe/Berlin",
   "group_name": "1 Million leckere Bierle",
   "target": 1000000,
-  "current_count": 39350,
-  "progress_pct": 3.935,
+  "current_count": 39351,
+  "progress_pct": 3.9351,
   "num_players": 1406,
-  "total_messages": 54097,
+  "total_messages": 54098,
   "first_count_ts": 1780938428.0,
-  "last_count_ts": 1798922366.0,
+  "last_count_ts": 1798922779.0,
   "players": [
     {
       "id": "a5f77afeecc6",
@@ -190,15 +190,15 @@
       "id": "df6424fbdeef",
       "name": "Daniel",
       "anon_phone": "+49 163 •••• 57",
-      "points": 308,
-      "pct": 0.78,
-      "last24h": 0,
+      "points": 309,
+      "pct": 0.79,
+      "last24h": 1,
       "longest_streak": 3,
       "assists_given": 0,
       "assists_received": 0,
       "night_counts": 14,
       "early_counts": 1,
-      "last_ts": 1798757037.0,
+      "last_ts": 1798922779.0,
       "first_ts": 1781452642.0,
       "rank": 12
     },
@@ -22769,8 +22769,8 @@
       "end_n": 39194
     },
     "current_streak": {
-      "id": "8c19ca275648",
-      "name": "Henrik H.",
+      "id": "df6424fbdeef",
+      "name": "Daniel",
       "value": 1
     },
     "biggest_message": {
@@ -23842,8 +23842,8 @@
     },
     {
       "date": "2027-01-02",
-      "count": 52,
-      "total": 39350
+      "count": 53,
+      "total": 39351
     }
   ],
   "hour_histogram": [
@@ -23868,11 +23868,17 @@
     2617,
     3384,
     3861,
-    3783,
+    3784,
     2960,
     2064
   ],
   "recent": [
+    {
+      "n": 39351,
+      "id": "df6424fbdeef",
+      "name": "Daniel",
+      "ts": 1798922779.0
+    },
     {
       "n": 39350,
       "id": "8c19ca275648",
@@ -23986,12 +23992,6 @@
       "id": "8561b6020a64",
       "name": "Daniel W.",
       "ts": 1798914619.0
-    },
-    {
-      "n": 39329,
-      "id": "a5f77afeecc6",
-      "name": "Nico",
-      "ts": 1798914251.0
     }
   ],
   "speed_samples": [
@@ -24066,6 +24066,10 @@
     [
       1798922366,
       39350
+    ],
+    [
+      1798922779,
+      39351
     ]
   ]
 }
